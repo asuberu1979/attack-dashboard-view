@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>攻撃観測ダッシュボード（試作 v0）｜公開フィード集約表示</title>
+<style>
+  :root{
+    --bg:#07090f; --panel:#0e1320; --panel2:#111827; --line:#1f2a44;
+    --text:#e8edf7; --muted:#8b98b4; --ssh:#ff4d5e; --telnet:#ff9f43; --accent:#39c2ff;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--bg); color:var(--text); font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif; padding:18px;}
+  header{max-width:1280px; margin:0 auto 14px;}
+  h1{font-size:22px; letter-spacing:.04em;}
+  h1 .tag{font-size:11px; color:#0b0f18; background:var(--accent); border-radius:4px; padding:2px 7px; vertical-align:middle; margin-left:8px; font-weight:700;}
+  .sub{color:var(--muted); font-size:12.5px; margin-top:5px; line-height:1.6;}
+  .counters{max-width:1280px; margin:0 auto 14px; display:grid; grid-template-columns:repeat(4,1fr); gap:10px;}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:13px 15px;}
+  .card .label{font-size:11.5px; color:var(--muted); line-height:1.5;}
+  .card .value{font-size:27px; font-weight:800; margin-top:3px; font-variant-numeric:tabular-nums;}
+  .card .note{font-size:11px; color:var(--muted); margin-top:2px;}
+  .value.ssh{color:var(--ssh);} .value.telnet{color:var(--telnet);}
+  main{max-width:1280px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr); gap:10px;}
+  .globe-wrap{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px; position:relative;}
+  .globe-wrap h2, .side h2{font-size:13.5px; color:var(--muted); font-weight:600; letter-spacing:.05em; margin:2px 4px 8px;}
+  #globe{width:100%; height:auto; display:block; cursor:grab;}
+  #globe:active{cursor:grabbing;}
+  .legend{display:flex; gap:16px; font-size:12px; color:var(--muted); padding:6px 4px 2px; flex-wrap:wrap;}
+  .legend .dot{display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px;}
+  .btn{position:absolute; top:10px; right:12px; background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:6px; font-size:11.5px; padding:5px 10px; cursor:pointer;}
+  .toolbar{display:flex; gap:6px; padding:0 4px 8px; flex-wrap:wrap; align-items:center;}
+  .tbtn{background:var(--panel2); color:var(--muted); border:1px solid var(--line); border-radius:6px; font-size:12px; padding:5px 12px; cursor:pointer;}
+  .tbtn.active{color:#0b0f18; background:var(--accent); font-weight:700; border-color:var(--accent);}
+  .tbtn.zoom{font-size:14px; padding:4px 12px; color:var(--text);}
+  .toolbar .sep{flex:1;}
+  .side{display:flex; flex-direction:column; gap:10px;}
+  .box{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 14px;}
+  .bar-row{display:grid; grid-template-columns:86px 1fr 74px; align-items:center; gap:8px; font-size:12px; margin:6px 0;}
+  .bar-track{background:#1a2338; border-radius:4px; height:9px; overflow:hidden;}
+  .bar-fill{height:100%; background:var(--accent); border-radius:4px;}
+  .bar-fill.p22,.bar-fill.p2222{background:var(--ssh);} .bar-fill.p23{background:var(--telnet);}
+  .bar-num{text-align:right; font-variant-numeric:tabular-nums; color:var(--muted);}
+  .country-row{display:flex; justify-content:space-between; font-size:12.5px; padding:5px 0; border-bottom:1px dashed #1a2338;}
+  .country-row:last-child{border-bottom:none;}
+  .country-row .n{font-variant-numeric:tabular-nums;}
+  .country-row .split{color:var(--muted); font-size:11px; margin-left:6px;}
+  .trends{max-width:1280px; margin:10px auto 0; display:grid; grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr); gap:10px;}
+  .daybars{display:flex; align-items:flex-end; gap:5px; height:118px; padding-top:6px;}
+  .day{flex:1; display:flex; flex-direction:column; align-items:center; gap:5px; height:100%; justify-content:flex-end;}
+  .day .dbar{width:100%; max-width:30px; background:var(--accent); border-radius:3px 3px 0 0; min-height:3px;}
+  .day.partial .dbar{background:repeating-linear-gradient(45deg,#39c2ff,#39c2ff 4px,#1d5f86 4px,#1d5f86 8px);}
+  .day .dlabel{font-size:9.5px; color:var(--muted); writing-mode:vertical-rl; height:44px;}
+  .change-item{font-size:12.5px; padding:5px 0; border-bottom:1px dashed #1a2338; line-height:1.55;}
+  .change-item:last-child{border-bottom:none;}
+  .up{color:#ff7a85;} .down{color:#6fd68a;} .newc{color:var(--accent);}
+  .inputs{max-width:1280px; margin:10px auto 0; display:grid; grid-template-columns:repeat(3,1fr); gap:10px;}
+  .inputs .box{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 14px;}
+  .inputs h2{font-size:13.5px; color:var(--muted); font-weight:600; letter-spacing:.05em; margin:2px 4px 8px;}
+  .cred{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.3px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  .inputs-head{max-width:1280px; margin:16px auto 0;}
+  .inputs-head h2{font-size:15px;}
+  .inputs-head .sub{margin-top:3px;}
+  @media (max-width:900px){ .inputs{grid-template-columns:1fr;} .trends{grid-template-columns:1fr;} }
+  .latest{max-width:1280px; margin:10px auto 0; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 14px;}
+  .latest h2{font-size:13.5px; color:var(--muted); font-weight:600; letter-spacing:.05em; margin-bottom:8px;}
+  .latest-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:2px 22px;}
+  .latest-item{font-size:11.8px; padding:4px 0; border-bottom:1px dashed #16203a; display:flex; gap:8px; align-items:baseline; white-space:nowrap; overflow:hidden;}
+  .proto{font-weight:700; font-size:10.5px; padding:1px 5px; border-radius:3px; color:#0b0f18; flex:none;}
+  .proto.SSH{background:var(--ssh);} .proto.Telnet{background:var(--telnet);}
+  .latest-item .t{color:var(--muted); font-variant-numeric:tabular-nums;}
+  .latest-item .as{color:var(--muted); overflow:hidden; text-overflow:ellipsis;}
+  footer{max-width:1280px; margin:14px auto 4px; color:var(--muted); font-size:11.5px; line-height:1.8; border-top:1px solid var(--line); padding-top:10px;}
+  footer a{color:var(--accent);}
+  @media (max-width:900px){
+    .counters{grid-template-columns:repeat(2,1fr);}
+    main{grid-template-columns:1fr;}
+    .latest-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>攻撃観測ダッシュボード<span class="tag">試作 v0</span></h1>
+  <p class="sub">公開フィード（他者の観測網）の実データを、国単位に集約して表示する試作です。自分たちの観測網のデータではありません。<br>
+  データ対象期間（DataPlane）: <span id="period"></span> ／ 生成: <span id="generated"></span></p>
+</header>
+
+<section class="counters">
+  <div class="card"><div class="label">直近7日に観測された攻撃元IP（SSH＋Telnet）</div><div class="value" id="c-total">-</div><div class="note">DataPlane.org 集計・<span id="c-countries">-</span>か国</div></div>
+  <div class="card"><div class="label">うち SSHログイン試行</div><div class="value ssh" id="c-ssh">-</div><div class="note">ポート22へのパスワード認証試行</div></div>
+  <div class="card"><div class="label">うち Telnetログイン試行</div><div class="value telnet" id="c-telnet">-</div><div class="note">ポート23へのログイン試行</div></div>
+  <div class="card"><div class="label">本日の全世界の報告件数（DShield）</div><div class="value" id="c-daily">-</div><div class="note"><span id="c-daily-note">-</span></div></div>
+</section>
+
+<main>
+  <div class="globe-wrap">
+    <h2 id="globe-title">発生国 → 日本（表示上の集約点）への弧</h2>
+    <button class="btn" id="reset-view">日本中心に戻す</button>
+    <div class="toolbar">
+      <button class="tbtn active" id="mode-country">国モード</button>
+      <button class="tbtn" id="mode-city">都市モード（ぼかし）</button>
+      <span class="sep"></span>
+      <button class="tbtn zoom" id="zoom-out">−</button>
+      <button class="tbtn zoom" id="zoom-in">＋</button>
+    </div>
+    <svg id="globe" viewBox="0 0 640 640" role="img" aria-label="攻撃の発生国から日本へ弧を描く地球儀"></svg>
+    <div class="legend">
+      <span><span class="dot" style="background:var(--ssh)"></span>SSHが多数の国</span>
+      <span><span class="dot" style="background:var(--telnet)"></span>Telnetが多数の国</span>
+      <span>弧の太さ＝観測IP数の対数スケール ／ ドラッグで回転、ホイールと＋−で拡大縮小 ／ 弧にカーソルを合わせると内訳</span>
+    </div>
+  </div>
+  <div class="side">
+    <div class="box">
+      <h2>狙われている入口 Top10（DShield・本日途中経過）</h2>
+      <div id="topports"></div>
+    </div>
+    <div class="box">
+      <h2>発生国 Top10（DataPlane・直近7日）</h2>
+      <div id="topcountries"></div>
+    </div>
+    <div class="box">
+      <h2>発生都市 Top12（集計のみ・地球儀ではぼかし表示）</h2>
+      <div id="topcities"></div>
+    </div>
+  </div>
+</main>
+
+<section class="trends">
+  <div class="box">
+    <h2>報告件数の推移・過去14日（DShield日次サマリ）</h2>
+    <div class="daybars" id="daybars"></div>
+    <p class="sub" id="fullday-note" style="margin-top:6px;"></p>
+  </div>
+  <div class="box">
+    <h2>変化（前回スナップショット比）</h2>
+    <div id="changes"></div>
+  </div>
+</section>
+
+<div class="inputs-head">
+  <h2>攻撃者の「入力」を覗く</h2>
+  <p class="sub" id="inputs-note">-</p>
+</div>
+<section class="inputs">
+  <div class="box"><h2>試されたユーザー名 Top10</h2><div id="top-users"></div></div>
+  <div class="box"><h2>試されたパスワード Top10</h2><div id="top-passwords"></div></div>
+  <div class="box"><h2>組み合わせ Top8</h2><div id="top-pairs"></div></div>
+</section>
+
+<section class="latest">
+  <h2>最新の観測（lastseen が新しい順・IPは末尾を伏せています）</h2>
+  <div class="latest-grid" id="latest"></div>
+</section>
+
+<footer>
+  <p><strong>読み方の注意</strong>：線1本＝攻撃1件ではありません。集約表示です。国名・都市名は通信の経由地・観測上の位置を示すもので、攻撃者の所在地を示すものではありません。都市はIPアドレスの割当情報からの推定で、プロバイダの拠点に寄るなど誤差が大きいため、発生場所は意図的にぼかして表示しています（初期表示は国単位、都市モードでも座標をずらした地域表示）。弧の宛先（日本）は表示上の集約点で、個別の標的を示すものではありません。公開フィードは標的側の位置を公開していないため、宛先を細かく描くことはできません。</p>
+  <p>出典：DataPlane.org（sshpwauth / telnetlogin、非商用利用の範囲で集約表示）／ SANS Technology Institute, Internet Storm Center, https://isc.sans.edu （DShield：日次集計・入口別統計・SSH試行ログ）／ <a href="https://db-ip.com/">IP Geolocation by DB-IP</a>（IP→国の照合）／ GeoLite2 City（都市推定、MaxMind）</p>
+  <p>この試作は公開フィードの集約表示であり、表示内容は各フィードの観測範囲に依存します。網羅的な「世界の攻撃の全量」ではありません。</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script>
+const SNAPSHOT = __SNAPSHOT_JSON__;
+const TRENDS = __TRENDS_JSON__;
+const fmt = n => n.toLocaleString("ja-JP");
+const sign = n => (n > 0 ? "+" : "") + fmt(n);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const signPct = n => n === null || n === undefined ? "" : `（${n > 0 ? "+" : ""}${n}%）`;
+
+document.getElementById("period").textContent = (SNAPSHOT.dataplane_period_utc || "-") + " (UTC)";
+document.getElementById("generated").textContent = SNAPSHOT.generated_at_jst;
+document.getElementById("c-total").textContent = fmt(SNAPSHOT.totals.observed_ips_7d);
+document.getElementById("c-countries").textContent = SNAPSHOT.totals.countries;
+document.getElementById("c-ssh").textContent = fmt(SNAPSHOT.totals.ssh_ips);
+document.getElementById("c-telnet").textContent = fmt(SNAPSHOT.totals.telnet_ips);
+document.getElementById("c-daily").textContent = fmt(SNAPSHOT.dshield_daily.records);
+document.getElementById("c-daily-note").textContent =
+  SNAPSHOT.dshield_daily.date + " ／ 観測ソース " + fmt(SNAPSHOT.dshield_daily.sources) + " ／ 標的 " + fmt(SNAPSHOT.dshield_daily.targets);
+
+const maxRecords = Math.max(...SNAPSHOT.topports.map(p => p.records));
+document.getElementById("topports").innerHTML = SNAPSHOT.topports.map(p => `
+  <div class="bar-row">
+    <div>${p.port} <span style="color:var(--muted)">${p.service}</span></div>
+    <div class="bar-track"><div class="bar-fill p${p.port}" style="width:${(p.records / maxRecords * 100).toFixed(1)}%"></div></div>
+    <div class="bar-num">${fmt(p.records)}</div>
+  </div>`).join("");
+
+document.getElementById("topcountries").innerHTML = SNAPSHOT.top_countries.map((c, i) => `
+  <div class="country-row">
+    <div>${i + 1}. ${c.name} <span class="split">SSH ${fmt(c.ssh)} / Telnet ${fmt(c.telnet)}</span></div>
+    <div class="n">${fmt(c.total)}</div>
+  </div>`).join("");
+
+document.getElementById("topcities").innerHTML = (SNAPSHOT.top_cities || []).map((c, i) => `
+  <div class="country-row">
+    <div>${i + 1}. ${c.city} <span class="split">${c.country}</span></div>
+    <div class="n">${fmt(c.total)}</div>
+  </div>`).join("");
+
+// ---- 推移と変化 ----
+(function renderTrends() {
+  const series = TRENDS.daily_series || [];
+  const todayStr = SNAPSHOT.dshield_daily.date;
+  if (series.length) {
+    const max = Math.max(...series.map(r => r.records));
+    document.getElementById("daybars").innerHTML = series.map(r => `
+      <div class="day ${r.date === todayStr ? "partial" : ""}" title="${r.date}：${fmt(r.records)}件">
+        <div class="dbar" style="height:${Math.max(3, r.records / max * 100)}%"></div>
+        <div class="dlabel">${r.date.slice(5)}${r.date === todayStr ? " 途中" : ""}</div>
+      </div>`).join("");
+  }
+  const fd = TRENDS.last_full_day;
+  if (fd) {
+    document.getElementById("fullday-note").textContent =
+      `直近の完了日 ${fd.date}：報告 ${fmt(fd.records)}件（前日比 ${fd.records_delta_pct > 0 ? "+" : ""}${fd.records_delta_pct}%）／ 観測ソース ${fmt(fd.sources)}（同 ${fd.sources_delta_pct > 0 ? "+" : ""}${fd.sources_delta_pct}%）`;
+  }
+  const pc = TRENDS.prev_compare;
+  const box = document.getElementById("changes");
+  if (!pc) {
+    box.innerHTML = `<div class="change-item">基準スナップショットを保存しました（${TRENDS.baseline_at || "-"}）。次回の更新から、ここに変化が出ます。蓄積中：${TRENDS.snapshot_count || 1}件</div>`;
+    return;
+  }
+  const items = [];
+  items.push(`<div class="change-item">観測IP総数（7日窓） <span class="${pc.total_delta >= 0 ? "up" : "down"}">${sign(pc.total_delta)}</span> <span style="color:var(--muted)">／ ${pc.prev_at} → ${pc.now_at}</span></div>`);
+  for (const g of pc.gains) items.push(`<div class="change-item">急増：${g.name} <span class="up">${sign(g.delta)}</span>${signPct(g.pct)}</div>`);
+  for (const g of pc.drops) items.push(`<div class="change-item">減少：${g.name} <span class="down">${sign(g.delta)}</span>${signPct(g.pct)}</div>`);
+  for (const c of pc.new_countries) items.push(`<div class="change-item">新規出現：<span class="newc">${c.name}</span>（${fmt(c.total)}件）</div>`);
+  for (const p of pc.port_changes) {
+    if (p.kind === "new_rank_in") items.push(`<div class="change-item">入口Top10入り：<span class="newc">${p.port} ${p.service}</span>（${p.rank}位）</div>`);
+    else if (p.kind === "rank_out") items.push(`<div class="change-item">入口Top10外へ：${p.port} ${p.service}（前回${p.rank}位）</div>`);
+    else items.push(`<div class="change-item">入口順位変動：${p.port} ${p.service} ${p.from}位 → ${p.to}位</div>`);
+  }
+  box.innerHTML = items.join("") || `<div class="change-item">前回から目立った変化はありません</div>`;
+})();
+
+// ---- 攻撃者の入力 ----
+(function renderInputs() {
+  const inp = SNAPSHOT.inputs;
+  if (!inp) {
+    document.getElementById("inputs-note").textContent = "データ未取得です。次回更新で取得します。";
+    return;
+  }
+  document.getElementById("inputs-note").textContent =
+    `${inp.date} の1日で、DShieldのハニーポット群（Cowrie）が受けたSSHログイン試行 ${fmt(inp.attempts)} 件の集計です。攻撃者が入力した文字列そのもので、実在ユーザーの認証情報ではありません。表示可能な文字列のみを集計しています（バイナリやコマンド混入は除外）。`;
+  const rows = list => list.map((r, i) => `
+    <div class="country-row"><div class="cred">${i + 1}. ${esc(r.label)}</div><div class="n">${fmt(r.count)}</div></div>`).join("");
+  document.getElementById("top-users").innerHTML = rows(inp.top_users.map(r => ({ label: r.value, count: r.count })));
+  document.getElementById("top-passwords").innerHTML = rows(inp.top_passwords.map(r => ({ label: r.value, count: r.count })));
+  document.getElementById("top-pairs").innerHTML = rows(inp.top_pairs.map(r => ({ label: `${r.user} ／ ${r.password}`, count: r.count })));
+})();
+
+document.getElementById("latest").innerHTML = SNAPSHOT.latest.map(e => `
+  <div class="latest-item">
+    <span class="proto ${e.proto}">${e.proto}</span>
+    <span class="t">${e.time_jst}</span>
+    <span>${esc(e.country)}</span>
+    <span>${esc(e.ip_masked)}</span>
+    <span class="as">${esc(e.asname)}</span>
+  </div>`).join("");
+
+// ---- 地球儀 ----
+const width = 640, height = 640;
+const svg = d3.select("#globe");
+const projection = d3.geoOrthographic().scale(300).translate([width / 2, height / 2]).clipAngle(90);
+const path = d3.geoPath(projection);
+const JP = [SNAPSHOT.japan.lon, SNAPSHOT.japan.lat];
+const HOME_ROTATE = [-JP[0], -20];
+projection.rotate(HOME_ROTATE);
+
+const defs = svg.append("defs");
+const oceanGrad = defs.append("radialGradient").attr("id", "ocean").attr("cx", "38%").attr("cy", "34%");
+oceanGrad.append("stop").attr("offset", "0%").attr("stop-color", "#16263f");
+oceanGrad.append("stop").attr("offset", "100%").attr("stop-color", "#0a1220");
+const softBlur = defs.append("filter").attr("id", "softblur").attr("x", "-80%").attr("y", "-80%").attr("width", "260%").attr("height", "260%");
+softBlur.append("feGaussianBlur").attr("stdDeviation", "3.2");
+
+const oceanCircle = svg.append("circle").attr("id", "ocean-circle").attr("cx", width / 2).attr("cy", height / 2).attr("r", 300).attr("fill", "url(#ocean)");
+const gLand = svg.append("g"), gSrc = svg.append("g"), gArc = svg.append("g"), gDot = svg.append("g"), gMark = svg.append("g");
+const graticule = d3.geoGraticule10();
+const gratPath = svg.insert("path", "g").attr("fill", "none").attr("stroke", "#22345a").attr("stroke-width", 0.4);
+
+function toArc(a, label) {
+  return {
+    ...a, label,
+    color: a.ssh > a.telnet ? "#ff4d5e" : "#ff9f43",
+    interp: d3.geoInterpolate([a.lon, a.lat], JP),
+    width: 0.7 + Math.log10(a.total) * 0.75,
+    speed: 0.12 + Math.random() * 0.25,
+    offset: Math.random(),
+  };
+}
+const countryArcs = SNAPSHOT.arcs.slice().sort((a, b) => b.total - a.total).slice(0, 40)
+  .map(a => toArc(a, `${a.name}：${fmt(a.total)}件（SSH ${fmt(a.ssh)} / Telnet ${fmt(a.telnet)}）`));
+// 都市モードは発生場所を特定しないよう、座標に決定的なジッタ（±約2度）を加えてぼかす
+function jitter(seedStr, range) {
+  let h = 0;
+  for (let i = 0; i < seedStr.length; i++) h = (h * 31 + seedStr.charCodeAt(i)) >>> 0;
+  return ((h % 2000) / 1000 - 1) * range;
+}
+const cityArcs = (SNAPSHOT.city_arcs || [])
+  .map(a => toArc(
+    { ...a, lat: a.lat + jitter(a.city + a.cc, 2.0), lon: a.lon + jitter(a.cc + a.city, 2.6) },
+    `${a.country}（都市はぼかし表示）：${fmt(a.total)}件（SSH ${fmt(a.ssh)} / Telnet ${fmt(a.telnet)}）`));
+let arcData = countryArcs;
+let dots = null;
+
+let land = null;
+function render() {
+  oceanCircle.attr("r", projection.scale());
+  gratPath.attr("d", path(graticule));
+  if (land) gLand.selectAll("path").attr("d", path);
+  gArc.selectAll("path").attr("d", d => {
+    const pts = d3.range(0, 1.001, 0.04).map(t => d.interp(t));
+    return path({ type: "LineString", coordinates: pts });
+  });
+  const center = projection.invert([width / 2, height / 2]);
+  gSrc.selectAll("circle").each(function (d) {
+    const coord = [d.lon, d.lat];
+    const xy = projection(coord);
+    const visible = xy && center && d3.geoDistance(coord, center) < Math.PI / 2 - 0.02;
+    d3.select(this).attr("cx", xy ? xy[0] : -20).attr("cy", xy ? xy[1] : -20).attr("opacity", visible ? 0.4 : 0);
+  });
+  const jp = projection(JP);
+  gMark.selectAll("circle.core").data(jp ? [jp] : []).join("circle")
+    .attr("class", "core").attr("cx", d => d[0]).attr("cy", d => d[1]).attr("r", 4.5).attr("fill", "#39c2ff");
+  gMark.selectAll("text").data(jp ? [jp] : []).join("text")
+    .attr("x", d => d[0] + 9).attr("y", d => d[1] + 4).attr("fill", "#cfe6ff").attr("font-size", "13px").attr("font-weight", "700")
+    .text("日本（集約点）");
+}
+
+fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")
+  .then(r => r.json())
+  .then(world => {
+    land = topojson.feature(world, world.objects.countries);
+    gLand.selectAll("path").data(land.features).join("path")
+      .attr("fill", "#1d2c47").attr("stroke", "#31497a").attr("stroke-width", 0.4);
+    render();
+  })
+  .catch(() => { render(); });
+
+function buildArcs() {
+  const paths = gArc.selectAll("path").data(arcData).join("path")
+    .attr("fill", "none")
+    .attr("stroke", d => d.color)
+    .attr("stroke-width", d => d.width)
+    .attr("stroke-opacity", 0.55)
+    .attr("stroke-linecap", "round");
+  paths.selectAll("title").remove();
+  paths.append("title").text(d => d.label);
+  gSrc.selectAll("circle").data(arcData).join("circle")
+    .attr("r", 10).attr("fill", d => d.color).attr("fill-opacity", 0.4).attr("filter", "url(#softblur)");
+  dots = gDot.selectAll("circle").data(arcData).join("circle")
+    .attr("r", 2.4).attr("fill", d => d.color).attr("fill-opacity", 0.95);
+  render();
+}
+buildArcs();
+
+const pulse = gMark.append("circle").attr("fill", "none").attr("stroke", "#39c2ff");
+let t0 = performance.now();
+d3.timer(now => {
+  const t = (now - t0) / 1000;
+  if (!dots) return;
+  dots.each(function (d) {
+    const p = (t * d.speed + d.offset) % 1;
+    const coord = d.interp(p);
+    const xy = projection(coord);
+    const visible = d3.geoDistance(coord, projection.invert([width / 2, height / 2])) < Math.PI / 2 - 0.02;
+    d3.select(this).attr("cx", xy ? xy[0] : -10).attr("cy", xy ? xy[1] : -10).attr("opacity", visible && xy ? 1 : 0);
+  });
+  const jp = projection(JP);
+  if (jp) {
+    const r = 6 + (t % 1.6) / 1.6 * 16;
+    pulse.attr("cx", jp[0]).attr("cy", jp[1]).attr("r", r).attr("stroke-opacity", 0.7 * (1 - (t % 1.6) / 1.6));
+  }
+});
+
+let last = null;
+svg.call(d3.drag()
+  .on("start", e => { last = [e.x, e.y]; })
+  .on("drag", e => {
+    if (!last) return;
+    const r = projection.rotate();
+    projection.rotate([r[0] + (e.x - last[0]) * 0.25, Math.max(-60, Math.min(60, r[1] - (e.y - last[1]) * 0.25))]);
+    last = [e.x, e.y];
+    render();
+  })
+  .on("end", () => { last = null; }));
+
+document.getElementById("reset-view").addEventListener("click", () => {
+  projection.rotate(HOME_ROTATE);
+  zoom = 1;
+  projection.scale(BASE_SCALE);
+  render();
+});
+
+// ---- ズーム ----
+const BASE_SCALE = 300;
+let zoom = 1;
+function applyZoom() {
+  projection.scale(BASE_SCALE * zoom);
+  render();
+}
+function setZoom(z) {
+  zoom = Math.max(1, Math.min(6, z));
+  applyZoom();
+}
+document.getElementById("zoom-in").addEventListener("click", () => setZoom(zoom * 1.4));
+document.getElementById("zoom-out").addEventListener("click", () => setZoom(zoom / 1.4));
+svg.on("wheel", e => {
+  e.preventDefault();
+  setZoom(zoom * (e.deltaY < 0 ? 1.12 : 0.89));
+});
+svg.on("dblclick", () => setZoom(zoom * 1.5));
+
+// ---- 国／都市モード切替 ----
+function setMode(mode) {
+  arcData = mode === "city" && cityArcs.length ? cityArcs : countryArcs;
+  document.getElementById("mode-city").classList.toggle("active", mode === "city");
+  document.getElementById("mode-country").classList.toggle("active", mode !== "city");
+  document.getElementById("globe-title").textContent =
+    mode === "city" ? "発生地域（ぼかし） → 日本（表示上の集約点）への弧" : "発生国 → 日本（表示上の集約点）への弧";
+  buildArcs();
+}
+document.getElementById("mode-city").addEventListener("click", () => setMode("city"));
+document.getElementById("mode-country").addEventListener("click", () => setMode("country"));
+if (!cityArcs.length) setMode("country");
+</script>
+</body>
+</html>

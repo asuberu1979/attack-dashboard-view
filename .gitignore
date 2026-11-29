@@ -1,0 +1,7 @@
+data/
+cache/
+.venv/
+__pycache__/
+update.log
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*

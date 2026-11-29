@@ -1,0 +1,106 @@
+{
+ "snapshot_count": 6,
+ "daily_series": [
+  {
+   "date": "2026-11-16",
+   "records": 20120698,
+   "sources": 169742,
+   "targets": 1146
+  },
+  {
+   "date": "2026-11-17",
+   "records": 17551114,
+   "sources": 188250,
+   "targets": 1161
+  },
+  {
+   "date": "2026-11-18",
+   "records": 17702849,
+   "sources": 172330,
+   "targets": 1234
+  },
+  {
+   "date": "2026-11-19",
+   "records": 18434578,
+   "sources": 176778,
+   "targets": 1241
+  },
+  {
+   "date": "2026-11-20",
+   "records": 18210553,
+   "sources": 181748,
+   "targets": 1143
+  },
+  {
+   "date": "2026-11-21",
+   "records": 18063902,
+   "sources": 201918,
+   "targets": 833
+  },
+  {
+   "date": "2026-11-22",
+   "records": 19574483,
+   "sources": 218004,
+   "targets": 837
+  },
+  {
+   "date": "2026-11-23",
+   "records": 19879728,
+   "sources": 173111,
+   "targets": 1223
+  },
+  {
+   "date": "2026-11-24",
+   "records": 19037568,
+   "sources": 164026,
+   "targets": 1080
+  },
+  {
+   "date": "2026-11-25",
+   "records": 18887150,
+   "sources": 185580,
+   "targets": 1092
+  },
+  {
+   "date": "2026-11-26",
+   "records": 20353522,
+   "sources": 189210,
+   "targets": 1150
+  },
+  {
+   "date": "2026-11-27",
+   "records": 20177262,
+   "sources": 175858,
+   "targets": 977
+  },
+  {
+   "date": "2026-11-28",
+   "records": 20496848,
+   "sources": 172098,
+   "targets": 803
+  },
+  {
+   "date": "2026-11-29",
+   "records": 12886007,
+   "sources": 160990,
+   "targets": 488
+  }
+ ],
+ "last_full_day": {
+  "date": "2026-11-28",
+  "records": 20496848,
+  "records_delta_pct": 1.6,
+  "sources": 172098,
+  "sources_delta_pct": -2.1
+ },
+ "prev_compare": {
+  "prev_at": "2026-11-30 07:53 JST",
+  "now_at": "2026-11-30 08:00 JST",
+  "total_delta": 0,
+  "gains": [],
+  "drops": [],
+  "new_countries": [],
+  "gone_countries": [],
+  "port_changes": []
+ }
+}
