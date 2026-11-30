@@ -29,16 +29,16 @@ jobs:
         run: pip install maxminddb
 
       - name: Download city database (GeoLite2-City mirror)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p cache
-          url=$(curl -s https://api.github.com/repos/P3TERX/GeoLite.mmdb/releases/latest \
-            | jq -r '.assets[] | select(.name=="GeoLite2-City.mmdb") | .browser_download_url')
-          if [ -n "$url" ] && [ "$url" != "null" ]; then
-            curl -L --fail -o cache/GeoLite2-City.mmdb "$url" \
-              || echo "::warning::city DB download failed, continuing without it"
-          else
-            echo "::warning::city DB URL not resolved, continuing without it"
-          fi
+          gh release download --repo P3TERX/GeoLite.mmdb \
+            --pattern 'GeoLite2-City.mmdb' --dir cache \
+            || curl -L --fail -o cache/GeoLite2-City.mmdb \
+              https://github.com/P3TERX/GeoLite.mmdb/releases/download/2026.11.28/GeoLite2-City.mmdb \
+            || echo "::warning::city DB download failed, continuing without it"
+          ls -la cache || true
 
       - name: Fetch and build
         run: |
