@@ -1,0 +1,60 @@
+name: Update dashboard
+
+# 6時間おき（UTC 00:15/06:15/12:15/18:15 = JST 09:15/15:15/21:15/03:15）に
+# 公開フィードを取得・集約して、snapshot と index.html を自動更新する。
+on:
+  schedule:
+    - cron: '15 0,6,12,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependency
+        run: pip install maxminddb
+
+      - name: Download city database (GeoLite2-City mirror)
+        run: |
+          mkdir -p cache
+          url=$(curl -s https://api.github.com/repos/P3TERX/GeoLite.mmdb/releases/latest \
+            | jq -r '.assets[] | select(.name=="GeoLite2-City.mmdb") | .browser_download_url')
+          if [ -n "$url" ] && [ "$url" != "null" ]; then
+            curl -L --fail -o cache/GeoLite2-City.mmdb "$url" \
+              || echo "::warning::city DB download failed, continuing without it"
+          else
+            echo "::warning::city DB URL not resolved, continuing without it"
+          fi
+
+      - name: Fetch and build
+        run: |
+          python fetcher.py --fetch
+          python analyze.py
+          python prune.py
+          python build.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshot.json trends.json history index.html
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "自動更新 $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
