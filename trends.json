@@ -1,12 +1,6 @@
 {
- "snapshot_count": 14,
+ "snapshot_count": 15,
  "daily_series": [
-  {
-   "date": "2026-11-22",
-   "records": 19574483,
-   "sources": 218004,
-   "targets": 837
-  },
   {
    "date": "2026-11-23",
    "records": 19879728,
@@ -75,151 +69,188 @@
   },
   {
    "date": "2026-12-04",
-   "records": 18981428,
-   "sources": 166850,
-   "targets": 1013
+   "records": 19033567,
+   "sources": 166963,
+   "targets": 1019
   },
   {
    "date": "2026-12-05",
-   "records": 8381452,
-   "sources": 109246,
-   "targets": 1023
+   "records": 16434918,
+   "sources": 152922,
+   "targets": 1361
+  },
+  {
+   "date": "2026-12-06",
+   "records": 1111599,
+   "sources": 44617,
+   "targets": 327
   }
  ],
  "last_full_day": {
-  "date": "2026-12-04",
-  "records": 18981428,
-  "records_delta_pct": -9.6,
-  "sources": 166850,
-  "sources_delta_pct": -3.2
+  "date": "2026-12-05",
+  "records": 16434918,
+  "records_delta_pct": -13.7,
+  "sources": 152922,
+  "sources_delta_pct": -8.4
  },
  "prev_compare": {
-  "prev_at": "2026-12-05 16:42 JST",
-  "now_at": "2026-12-06 05:27 JST",
-  "total_delta": -159,
+  "prev_at": "2026-12-06 05:27 JST",
+  "now_at": "2026-12-06 16:28 JST",
+  "total_delta": -1029,
   "gains": [
    {
-    "cc": "PK",
-    "name": "パキスタン",
-    "delta": 46,
-    "now": 4430,
-    "before": 4384,
-    "pct": 1.0
+    "cc": "BE",
+    "name": "ベルギー",
+    "delta": 10,
+    "now": 428,
+    "before": 418,
+    "pct": 2.4
    },
    {
-    "cc": "ID",
-    "name": "インドネシア",
-    "delta": 32,
-    "now": 879,
-    "before": 847,
-    "pct": 3.8
+    "cc": "HU",
+    "name": "ハンガリー",
+    "delta": 5,
+    "now": 122,
+    "before": 117,
+    "pct": 4.3
    },
    {
-    "cc": "GB",
-    "name": "イギリス",
-    "delta": 21,
-    "now": 1735,
-    "before": 1714,
-    "pct": 1.2
+    "cc": "KG",
+    "name": "キルギス",
+    "delta": 5,
+    "now": 36,
+    "before": 31,
+    "pct": 16.1
    },
    {
-    "cc": "RU",
-    "name": "ロシア",
-    "delta": 20,
-    "now": 4402,
-    "before": 4382,
-    "pct": 0.5
+    "cc": "BH",
+    "name": "バーレーン",
+    "delta": 4,
+    "now": 21,
+    "before": 17,
+    "pct": 23.5
    },
    {
-    "cc": "MY",
-    "name": "マレーシア",
-    "delta": 15,
-    "now": 729,
-    "before": 714,
-    "pct": 2.1
+    "cc": "MX",
+    "name": "メキシコ",
+    "delta": 3,
+    "now": 912,
+    "before": 909,
+    "pct": 0.3
    }
   ],
   "drops": [
    {
-    "cc": "IR",
-    "name": "イラン",
-    "delta": -60,
-    "now": 750,
-    "before": 810,
-    "pct": -7.4
+    "cc": "US",
+    "name": "アメリカ",
+    "delta": -131,
+    "now": 4458,
+    "before": 4589,
+    "pct": -2.9
    },
    {
-    "cc": "KR",
-    "name": "韓国",
-    "delta": -32,
-    "now": 1189,
-    "before": 1221,
-    "pct": -2.6
+    "cc": "CN",
+    "name": "中国",
+    "delta": -96,
+    "now": 13280,
+    "before": 13376,
+    "pct": -0.7
    },
    {
-    "cc": "VE",
-    "name": "ベネズエラ",
-    "delta": -26,
-    "now": 320,
-    "before": 346,
-    "pct": -7.5
+    "cc": "BR",
+    "name": "ブラジル",
+    "delta": -89,
+    "now": 2563,
+    "before": 2652,
+    "pct": -3.4
    }
   ],
   "new_countries": [
    {
-    "cc": "PG",
-    "name": "パプアニューギニア",
+    "cc": "GF",
+    "name": "GF",
+    "total": 1
+   },
+   {
+    "cc": "AI",
+    "name": "AI",
     "total": 1
    }
   ],
   "gone_countries": [],
   "port_changes": [
    {
-    "port": 80,
-    "service": "HTTP",
+    "port": 22,
+    "service": "SSH",
     "kind": "rank",
-    "from": 6,
-    "to": 5
+    "from": 3,
+    "to": 2
    },
    {
-    "port": 8080,
-    "service": "HTTP-alt",
+    "port": 23,
+    "service": "Telnet",
     "kind": "rank",
-    "from": 5,
-    "to": 6
+    "from": 2,
+    "to": 3
+   },
+   {
+    "port": 2323,
+    "service": "port 2323",
+    "kind": "new_rank_in",
+    "rank": 4
    },
    {
     "port": 16767,
     "service": "port 16767",
     "kind": "rank",
-    "from": 9,
-    "to": 7
-   },
-   {
-    "port": 8000,
-    "service": "HTTP-alt",
-    "kind": "rank",
     "from": 7,
-    "to": 8
+    "to": 5
    },
    {
-    "port": 9000,
-    "service": "HTTP-alt",
+    "port": 2222,
+    "service": "SSH-alt",
     "kind": "rank",
-    "from": 8,
-    "to": 9
+    "from": 4,
+    "to": 6
+   },
+   {
+    "port": 80,
+    "service": "HTTP",
+    "kind": "rank",
+    "from": 5,
+    "to": 7
    },
    {
     "port": 123,
     "service": "NTP",
-    "kind": "new_rank_in",
-    "rank": 10
+    "kind": "rank",
+    "from": 10,
+    "to": 8
    },
    {
-    "port": 7547,
-    "service": "port 7547",
+    "port": 137,
+    "service": "port 137",
+    "kind": "new_rank_in",
+    "rank": 9
+   },
+   {
+    "port": 8080,
+    "service": "HTTP-alt",
+    "kind": "rank",
+    "from": 6,
+    "to": 10
+   },
+   {
+    "port": 8000,
+    "service": "HTTP-alt",
     "kind": "rank_out",
-    "rank": 10
+    "rank": 8
+   },
+   {
+    "port": 9000,
+    "service": "HTTP-alt",
+    "kind": "rank_out",
+    "rank": 9
    }
   ]
  }
