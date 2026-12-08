@@ -164,921 +164,718 @@
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script>
 const SNAPSHOT = {
- "generated_at_jst": "2026-12-07 17:03 JST",
- "dataplane_period_utc": "2026-11-30 07:00 - 2026-12-07 07:00",
+ "generated_at_jst": "2026-12-08 10:57 JST",
+ "dataplane_period_utc": "2026-12-01 01:00 - 2026-12-08 01:00",
  "totals": {
-  "observed_ips_7d": 57748,
-  "ssh_ips": 11731,
-  "telnet_ips": 46017,
+  "observed_ips_7d": 57889,
+  "ssh_ips": 11969,
+  "telnet_ips": 45920,
   "countries": 189,
-  "unknown_country": 5
+  "unknown_country": 32
  },
  "dshield_daily": {
-  "date": "2026-12-07",
-  "records": 1041334,
-  "sources": 33978,
-  "targets": 350
+  "date": "2026-12-08",
+  "records": 3161,
+  "sources": 1335,
+  "targets": 1
  },
- "topports": [
-  {
-   "rank": 1,
-   "port": 22,
-   "service": "SSH",
-   "records": 102076,
-   "sources": 3830,
-   "targets": 253
-  },
-  {
-   "rank": 2,
-   "port": 23,
-   "service": "Telnet",
-   "records": 66166,
-   "sources": 2008,
-   "targets": 251
-  },
-  {
-   "rank": 3,
-   "port": 443,
-   "service": "HTTPS",
-   "records": 45066,
-   "sources": 3822,
-   "targets": 235
-  },
-  {
-   "rank": 4,
-   "port": 8080,
-   "service": "HTTP-alt",
-   "records": 30741,
-   "sources": 1382,
-   "targets": 233
-  },
-  {
-   "rank": 5,
-   "port": 2222,
-   "service": "SSH-alt",
-   "records": 26198,
-   "sources": 1725,
-   "targets": 228
-  },
-  {
-   "rank": 6,
-   "port": 8000,
-   "service": "HTTP-alt",
-   "records": 24743,
-   "sources": 956,
-   "targets": 233
-  },
-  {
-   "rank": 7,
-   "port": 9000,
-   "service": "HTTP-alt",
-   "records": 23538,
-   "sources": 579,
-   "targets": 195
-  },
-  {
-   "rank": 8,
-   "port": 80,
-   "service": "HTTP",
-   "records": 22061,
-   "sources": 1523,
-   "targets": 231
-  },
-  {
-   "rank": 9,
-   "port": 7547,
-   "service": "port 7547",
-   "records": 19327,
-   "sources": 419,
-   "targets": 176
-  },
-  {
-   "rank": 10,
-   "port": 5555,
-   "service": "port 5555",
-   "records": 13635,
-   "sources": 421,
-   "targets": 183
-  }
- ],
- "inputs": {
-  "date": "2026-12-06",
-  "attempts": 998092,
-  "top_users": [
-   {
-    "value": "root",
-    "count": 350036
-   },
-   {
-    "value": "admin",
-    "count": 85092
-   },
-   {
-    "value": "ubuntu",
-    "count": 29675
-   },
-   {
-    "value": "user",
-    "count": 17369
-   },
-   {
-    "value": "support",
-    "count": 8573
-   },
-   {
-    "value": "guest",
-    "count": 5856
-   },
-   {
-    "value": "deploy",
-    "count": 5756
-   },
-   {
-    "value": "test",
-    "count": 5110
-   },
-   {
-    "value": "sh\\x00",
-    "count": 4613
-   },
-   {
-    "value": "default",
-    "count": 3388
-   }
-  ],
-  "top_passwords": [
-   {
-    "value": "123456",
-    "count": 62752
-   },
-   {
-    "value": "admin",
-    "count": 25230
-   },
-   {
-    "value": "123",
-    "count": 23944
-   },
-   {
-    "value": "1234",
-    "count": 19208
-   },
-   {
-    "value": "111111",
-    "count": 18962
-   },
-   {
-    "value": "password",
-    "count": 11111
-   },
-   {
-    "value": "1",
-    "count": 8484
-   },
-   {
-    "value": "12345678",
-    "count": 8442
-   },
-   {
-    "value": "12345",
-    "count": 7623
-   },
-   {
-    "value": "root",
-    "count": 7537
-   }
-  ],
-  "top_pairs": [
-   {
-    "user": "root",
-    "password": "admin",
-    "count": 12269
-   },
-   {
-    "user": "admin",
-    "password": "admin",
-    "count": 9190
-   },
-   {
-    "user": "support",
-    "password": "support",
-    "count": 4926
-   },
-   {
-    "user": "sh\\x00",
-    "password": "/bin/busybox UNSTABLE\\x00",
-    "count": 4608
-   },
-   {
-    "user": "root",
-    "password": "1234",
-    "count": 4316
-   },
-   {
-    "user": "root",
-    "password": "root",
-    "count": 3948
-   },
-   {
-    "user": "root",
-    "password": "123456",
-    "count": 3399
-   },
-   {
-    "user": "admin",
-    "password": "1234",
-    "count": 3341
-   }
-  ]
- },
+ "topports": [],
+ "inputs": null,
  "top_countries": [
   {
    "cc": "CN",
    "name": "中国",
-   "total": 13209,
-   "ssh": 2934,
-   "telnet": 10275
-  },
-  {
-   "cc": "PK",
-   "name": "パキスタン",
-   "total": 4403,
-   "ssh": 52,
-   "telnet": 4351
-  },
-  {
-   "cc": "US",
-   "name": "アメリカ",
-   "total": 4279,
-   "ssh": 1419,
-   "telnet": 2860
+   "total": 13120,
+   "ssh": 2930,
+   "telnet": 10190
   },
   {
    "cc": "RU",
    "name": "ロシア",
-   "total": 4277,
-   "ssh": 283,
-   "telnet": 3994
+   "total": 4419,
+   "ssh": 281,
+   "telnet": 4138
+  },
+  {
+   "cc": "PK",
+   "name": "パキスタン",
+   "total": 4412,
+   "ssh": 49,
+   "telnet": 4363
+  },
+  {
+   "cc": "US",
+   "name": "アメリカ",
+   "total": 4172,
+   "ssh": 1405,
+   "telnet": 2767
   },
   {
    "cc": "UA",
    "name": "ウクライナ",
-   "total": 3601,
-   "ssh": 16,
-   "telnet": 3585
+   "total": 3579,
+   "ssh": 17,
+   "telnet": 3562
   },
   {
    "cc": "BR",
    "name": "ブラジル",
-   "total": 2506,
-   "ssh": 427,
-   "telnet": 2079
+   "total": 2610,
+   "ssh": 482,
+   "telnet": 2128
   },
   {
    "cc": "GB",
    "name": "イギリス",
-   "total": 1687,
-   "ssh": 521,
-   "telnet": 1166
+   "total": 1649,
+   "ssh": 524,
+   "telnet": 1125
   },
   {
    "cc": "IN",
    "name": "インド",
-   "total": 1467,
-   "ssh": 588,
-   "telnet": 879
+   "total": 1507,
+   "ssh": 604,
+   "telnet": 903
   },
   {
    "cc": "KR",
    "name": "韓国",
-   "total": 1094,
-   "ssh": 348,
-   "telnet": 746
+   "total": 1068,
+   "ssh": 350,
+   "telnet": 718
   },
   {
    "cc": "AR",
    "name": "アルゼンチン",
-   "total": 1087,
-   "ssh": 63,
-   "telnet": 1024
+   "total": 1065,
+   "ssh": 54,
+   "telnet": 1011
   }
  ],
  "country_all": [
   {
    "cc": "CN",
    "name": "中国",
-   "total": 13209,
-   "ssh": 2934,
-   "telnet": 10275
-  },
-  {
-   "cc": "PK",
-   "name": "パキスタン",
-   "total": 4403,
-   "ssh": 52,
-   "telnet": 4351
-  },
-  {
-   "cc": "US",
-   "name": "アメリカ",
-   "total": 4279,
-   "ssh": 1419,
-   "telnet": 2860
+   "total": 13120,
+   "ssh": 2930,
+   "telnet": 10190
   },
   {
    "cc": "RU",
    "name": "ロシア",
-   "total": 4277,
-   "ssh": 283,
-   "telnet": 3994
+   "total": 4419,
+   "ssh": 281,
+   "telnet": 4138
+  },
+  {
+   "cc": "PK",
+   "name": "パキスタン",
+   "total": 4412,
+   "ssh": 49,
+   "telnet": 4363
+  },
+  {
+   "cc": "US",
+   "name": "アメリカ",
+   "total": 4172,
+   "ssh": 1405,
+   "telnet": 2767
   },
   {
    "cc": "UA",
    "name": "ウクライナ",
-   "total": 3601,
-   "ssh": 16,
-   "telnet": 3585
+   "total": 3579,
+   "ssh": 17,
+   "telnet": 3562
   },
   {
    "cc": "BR",
    "name": "ブラジル",
-   "total": 2506,
-   "ssh": 427,
-   "telnet": 2079
+   "total": 2610,
+   "ssh": 482,
+   "telnet": 2128
   },
   {
    "cc": "GB",
    "name": "イギリス",
-   "total": 1687,
-   "ssh": 521,
-   "telnet": 1166
+   "total": 1649,
+   "ssh": 524,
+   "telnet": 1125
   },
   {
    "cc": "IN",
    "name": "インド",
-   "total": 1467,
-   "ssh": 588,
-   "telnet": 879
+   "total": 1507,
+   "ssh": 604,
+   "telnet": 903
   },
   {
    "cc": "KR",
    "name": "韓国",
-   "total": 1094,
-   "ssh": 348,
-   "telnet": 746
+   "total": 1068,
+   "ssh": 350,
+   "telnet": 718
   },
   {
    "cc": "AR",
    "name": "アルゼンチン",
-   "total": 1087,
-   "ssh": 63,
-   "telnet": 1024
+   "total": 1065,
+   "ssh": 54,
+   "telnet": 1011
   },
   {
    "cc": "TW",
    "name": "台湾",
-   "total": 1036,
-   "ssh": 90,
-   "telnet": 946
-  },
-  {
-   "cc": "MX",
-   "name": "メキシコ",
-   "total": 864,
-   "ssh": 87,
-   "telnet": 777
+   "total": 1023,
+   "ssh": 89,
+   "telnet": 934
   },
   {
    "cc": "ID",
    "name": "インドネシア",
-   "total": 851,
-   "ssh": 291,
-   "telnet": 560
+   "total": 860,
+   "ssh": 298,
+   "telnet": 562
+  },
+  {
+   "cc": "MX",
+   "name": "メキシコ",
+   "total": 813,
+   "ssh": 85,
+   "telnet": 728
   },
   {
    "cc": "TH",
    "name": "タイ",
-   "total": 844,
+   "total": 785,
    "ssh": 71,
-   "telnet": 773
+   "telnet": 714
   },
   {
    "cc": "SG",
    "name": "シンガポール",
-   "total": 784,
-   "ssh": 600,
-   "telnet": 184
-  },
-  {
-   "cc": "MY",
-   "name": "マレーシア",
-   "total": 699,
-   "ssh": 55,
-   "telnet": 644
+   "total": 778,
+   "ssh": 592,
+   "telnet": 186
   },
   {
    "cc": "IR",
    "name": "イラン",
-   "total": 693,
-   "ssh": 113,
-   "telnet": 580
+   "total": 761,
+   "ssh": 126,
+   "telnet": 635
   },
   {
    "cc": "DE",
    "name": "ドイツ",
-   "total": 684,
-   "ssh": 349,
-   "telnet": 335
+   "total": 719,
+   "ssh": 368,
+   "telnet": 351
   },
   {
    "cc": "HK",
    "name": "香港",
-   "total": 668,
-   "ssh": 440,
-   "telnet": 228
+   "total": 705,
+   "ssh": 464,
+   "telnet": 241
+  },
+  {
+   "cc": "MY",
+   "name": "マレーシア",
+   "total": 678,
+   "ssh": 59,
+   "telnet": 619
   },
   {
    "cc": "NL",
    "name": "オランダ",
-   "total": 631,
-   "ssh": 471,
-   "telnet": 160
+   "total": 633,
+   "ssh": 466,
+   "telnet": 167
   },
   {
    "cc": "VN",
    "name": "ベトナム",
-   "total": 532,
-   "ssh": 370,
-   "telnet": 162
+   "total": 601,
+   "ssh": 433,
+   "telnet": 168
   },
   {
    "cc": "TR",
    "name": "トルコ",
-   "total": 524,
+   "total": 534,
    "ssh": 55,
-   "telnet": 469
+   "telnet": 479
   },
   {
    "cc": "JP",
    "name": "日本",
-   "total": 491,
-   "ssh": 164,
-   "telnet": 327
+   "total": 490,
+   "ssh": 169,
+   "telnet": 321
   },
   {
    "cc": "CA",
    "name": "カナダ",
-   "total": 484,
-   "ssh": 71,
-   "telnet": 413
+   "total": 483,
+   "ssh": 75,
+   "telnet": 408
   },
   {
    "cc": "IT",
    "name": "イタリア",
-   "total": 433,
-   "ssh": 98,
-   "telnet": 335
+   "total": 413,
+   "ssh": 87,
+   "telnet": 326
   },
   {
    "cc": "BE",
    "name": "ベルギー",
-   "total": 416,
-   "ssh": 152,
-   "telnet": 264
+   "total": 403,
+   "ssh": 148,
+   "telnet": 255
   },
   {
    "cc": "UZ",
    "name": "ウズベキスタン",
-   "total": 400,
-   "ssh": 20,
-   "telnet": 380
-  },
-  {
-   "cc": "AU",
-   "name": "オーストラリア",
-   "total": 374,
-   "ssh": 75,
-   "telnet": 299
+   "total": 402,
+   "ssh": 21,
+   "telnet": 381
   },
   {
    "cc": "FR",
    "name": "フランス",
-   "total": 373,
-   "ssh": 123,
-   "telnet": 250
+   "total": 391,
+   "ssh": 138,
+   "telnet": 253
   },
   {
    "cc": "ZA",
    "name": "南アフリカ",
-   "total": 356,
-   "ssh": 21,
-   "telnet": 335
+   "total": 368,
+   "ssh": 24,
+   "telnet": 344
+  },
+  {
+   "cc": "AU",
+   "name": "オーストラリア",
+   "total": 353,
+   "ssh": 76,
+   "telnet": 277
   },
   {
    "cc": "ES",
    "name": "スペイン",
-   "total": 351,
-   "ssh": 71,
-   "telnet": 280
+   "total": 353,
+   "ssh": 76,
+   "telnet": 277
   },
   {
    "cc": "CL",
    "name": "チリ",
-   "total": 337,
-   "ssh": 37,
-   "telnet": 300
+   "total": 339,
+   "ssh": 34,
+   "telnet": 305
   },
   {
    "cc": "VE",
    "name": "ベネズエラ",
-   "total": 300,
-   "ssh": 22,
-   "telnet": 278
-  },
-  {
-   "cc": "GR",
-   "name": "ギリシャ",
-   "total": 284,
-   "ssh": 6,
-   "telnet": 278
+   "total": 322,
+   "ssh": 23,
+   "telnet": 299
   },
   {
    "cc": "AZ",
    "name": "アゼルバイジャン",
-   "total": 275,
+   "total": 287,
    "ssh": 3,
-   "telnet": 272
+   "telnet": 284
   },
   {
    "cc": "CO",
    "name": "コロンビア",
-   "total": 273,
-   "ssh": 72,
-   "telnet": 201
+   "total": 271,
+   "ssh": 77,
+   "telnet": 194
+  },
+  {
+   "cc": "GR",
+   "name": "ギリシャ",
+   "total": 252,
+   "ssh": 6,
+   "telnet": 246
   },
   {
    "cc": "MA",
    "name": "モロッコ",
-   "total": 250,
-   "ssh": 25,
+   "total": 249,
+   "ssh": 24,
    "telnet": 225
-  },
-  {
-   "cc": "PL",
-   "name": "ポーランド",
-   "total": 241,
-   "ssh": 79,
-   "telnet": 162
-  },
-  {
-   "cc": "SE",
-   "name": "スウェーデン",
-   "total": 232,
-   "ssh": 104,
-   "telnet": 128
   },
   {
    "cc": "MM",
    "name": "ミャンマー",
-   "total": 229,
-   "ssh": 9,
-   "telnet": 220
+   "total": 237,
+   "ssh": 6,
+   "telnet": 231
+  },
+  {
+   "cc": "SE",
+   "name": "スウェーデン",
+   "total": 233,
+   "ssh": 109,
+   "telnet": 124
+  },
+  {
+   "cc": "PL",
+   "name": "ポーランド",
+   "total": 233,
+   "ssh": 78,
+   "telnet": 155
   },
   {
    "cc": "IQ",
    "name": "イラク",
-   "total": 222,
-   "ssh": 25,
-   "telnet": 197
+   "total": 224,
+   "ssh": 28,
+   "telnet": 196
+  },
+  {
+   "cc": "BD",
+   "name": "バングラデシュ",
+   "total": 215,
+   "ssh": 141,
+   "telnet": 74
   },
   {
    "cc": "IL",
    "name": "イスラエル",
    "total": 202,
-   "ssh": 12,
-   "telnet": 190
-  },
-  {
-   "cc": "BD",
-   "name": "バングラデシュ",
-   "total": 191,
-   "ssh": 116,
-   "telnet": 75
-  },
-  {
-   "cc": "EC",
-   "name": "エクアドル",
-   "total": 184,
-   "ssh": 24,
-   "telnet": 160
+   "ssh": 14,
+   "telnet": 188
   },
   {
    "cc": "PH",
    "name": "フィリピン",
+   "total": 184,
+   "ssh": 29,
+   "telnet": 155
+  },
+  {
+   "cc": "EC",
+   "name": "エクアドル",
    "total": 181,
-   "ssh": 31,
-   "telnet": 150
+   "ssh": 24,
+   "telnet": 157
   },
   {
    "cc": "EG",
    "name": "エジプト",
-   "total": 168,
+   "total": 155,
    "ssh": 38,
-   "telnet": 130
+   "telnet": 117
   },
   {
    "cc": "BG",
    "name": "ブルガリア",
-   "total": 161,
-   "ssh": 37,
-   "telnet": 124
+   "total": 152,
+   "ssh": 33,
+   "telnet": 119
   },
   {
    "cc": "KZ",
    "name": "カザフスタン",
-   "total": 146,
-   "ssh": 15,
-   "telnet": 131
+   "total": 149,
+   "ssh": 16,
+   "telnet": 133
   },
   {
    "cc": "KE",
    "name": "ケニア",
-   "total": 144,
+   "total": 133,
    "ssh": 20,
-   "telnet": 124
+   "telnet": 113
   },
   {
    "cc": "HU",
    "name": "ハンガリー",
-   "total": 115,
-   "ssh": 15,
-   "telnet": 100
+   "total": 110,
+   "ssh": 14,
+   "telnet": 96
   },
   {
    "cc": "GE",
    "name": "ジョージア",
-   "total": 112,
+   "total": 108,
    "ssh": 3,
-   "telnet": 109
+   "telnet": 105
   },
   {
    "cc": "NG",
    "name": "ナイジェリア",
-   "total": 106,
-   "ssh": 40,
+   "total": 105,
+   "ssh": 39,
    "telnet": 66
   },
   {
    "cc": "PE",
    "name": "ペルー",
-   "total": 102,
-   "ssh": 26,
-   "telnet": 76
+   "total": 99,
+   "ssh": 25,
+   "telnet": 74
+  },
+  {
+   "cc": "LV",
+   "name": "ラトビア",
+   "total": 92,
+   "ssh": 5,
+   "telnet": 87
+  },
+  {
+   "cc": "BY",
+   "name": "ベラルーシ",
+   "total": 92,
+   "ssh": 2,
+   "telnet": 90
   },
   {
    "cc": "MD",
    "name": "モルドバ",
    "total": 90,
-   "ssh": 9,
-   "telnet": 81
+   "ssh": 6,
+   "telnet": 84
   },
   {
-   "cc": "BY",
-   "name": "ベラルーシ",
-   "total": 90,
-   "ssh": 1,
-   "telnet": 89
+   "cc": "AE",
+   "name": "UAE",
+   "total": 89,
+   "ssh": 31,
+   "telnet": 58
   },
   {
    "cc": "KH",
    "name": "カンボジア",
-   "total": 90,
+   "total": 87,
    "ssh": 3,
-   "telnet": 87
-  },
-  {
-   "cc": "LV",
-   "name": "ラトビア",
-   "total": 84,
-   "ssh": 4,
-   "telnet": 80
+   "telnet": 84
   },
   {
    "cc": "NP",
    "name": "ネパール",
    "total": 83,
-   "ssh": 4,
-   "telnet": 79
-  },
-  {
-   "cc": "AE",
-   "name": "UAE",
-   "total": 82,
-   "ssh": 25,
-   "telnet": 57
+   "ssh": 5,
+   "telnet": 78
   },
   {
    "cc": "ET",
    "name": "エチオピア",
-   "total": 82,
-   "ssh": 26,
+   "total": 83,
+   "ssh": 27,
    "telnet": 56
   },
   {
    "cc": "RS",
    "name": "セルビア",
    "total": 81,
-   "ssh": 2,
-   "telnet": 79
+   "ssh": 3,
+   "telnet": 78
+  },
+  {
+   "cc": "IE",
+   "name": "アイルランド",
+   "total": 78,
+   "ssh": 14,
+   "telnet": 64
   },
   {
    "cc": "HR",
    "name": "クロアチア",
+   "total": 78,
+   "ssh": 1,
+   "telnet": 77
+  },
+  {
+   "cc": "BO",
+   "name": "ボリビア",
+   "total": 76,
+   "ssh": 22,
+   "telnet": 54
+  },
+  {
+   "cc": "PR",
+   "name": "PR",
    "total": 76,
    "ssh": 0,
    "telnet": 76
   },
   {
-   "cc": "PR",
-   "name": "PR",
-   "total": 74,
-   "ssh": 0,
-   "telnet": 74
+   "cc": "MZ",
+   "name": "モザンビーク",
+   "total": 72,
+   "ssh": 1,
+   "telnet": 71
   },
   {
-   "cc": "SA",
-   "name": "サウジアラビア",
-   "total": 73,
-   "ssh": 7,
-   "telnet": 66
+   "cc": "KG",
+   "name": "キルギス",
+   "total": 72,
+   "ssh": 1,
+   "telnet": 71
   },
   {
    "cc": "PT",
    "name": "ポルトガル",
-   "total": 71,
-   "ssh": 11,
-   "telnet": 60
+   "total": 70,
+   "ssh": 13,
+   "telnet": 57
+  },
+  {
+   "cc": "SA",
+   "name": "サウジアラビア",
+   "total": 69,
+   "ssh": 8,
+   "telnet": 61
   },
   {
    "cc": "DK",
    "name": "デンマーク",
-   "total": 70,
-   "ssh": 15,
-   "telnet": 55
-  },
-  {
-   "cc": "MZ",
-   "name": "モザンビーク",
    "total": 66,
-   "ssh": 1,
-   "telnet": 65
+   "ssh": 15,
+   "telnet": 51
   },
   {
-   "cc": "IE",
-   "name": "アイルランド",
-   "total": 63,
-   "ssh": 9,
-   "telnet": 54
-  },
-  {
-   "cc": "BO",
-   "name": "ボリビア",
-   "total": 63,
-   "ssh": 18,
-   "telnet": 45
+   "cc": "FI",
+   "name": "フィンランド",
+   "total": 62,
+   "ssh": 43,
+   "telnet": 19
   },
   {
    "cc": "DO",
    "name": "ドミニカ共和国",
-   "total": 61,
-   "ssh": 9,
-   "telnet": 52
+   "total": 60,
+   "ssh": 7,
+   "telnet": 53
   },
   {
-   "cc": "UY",
-   "name": "ウルグアイ",
-   "total": 57,
-   "ssh": 1,
+   "cc": "AL",
+   "name": "アルバニア",
+   "total": 60,
+   "ssh": 4,
    "telnet": 56
-  },
-  {
-   "cc": "AT",
-   "name": "オーストリア",
-   "total": 57,
-   "ssh": 41,
-   "telnet": 16
-  },
-  {
-   "cc": "NZ",
-   "name": "ニュージーランド",
-   "total": 57,
-   "ssh": 6,
-   "telnet": 51
   },
   {
    "cc": "MK",
    "name": "北マケドニア",
    "total": 57,
-   "ssh": 4,
-   "telnet": 53
-  },
-  {
-   "cc": "FI",
-   "name": "フィンランド",
-   "total": 55,
-   "ssh": 40,
-   "telnet": 15
+   "ssh": 3,
+   "telnet": 54
   },
   {
    "cc": "AM",
    "name": "アルメニア",
-   "total": 55,
-   "ssh": 3,
+   "total": 56,
+   "ssh": 4,
    "telnet": 52
-  },
-  {
-   "cc": "SN",
-   "name": "セネガル",
-   "total": 54,
-   "ssh": 8,
-   "telnet": 46
-  },
-  {
-   "cc": "AL",
-   "name": "アルバニア",
-   "total": 53,
-   "ssh": 2,
-   "telnet": 51
-  },
-  {
-   "cc": "RO",
-   "name": "ルーマニア",
-   "total": 49,
-   "ssh": 12,
-   "telnet": 37
-  },
-  {
-   "cc": "LT",
-   "name": "リトアニア",
-   "total": 47,
-   "ssh": 10,
-   "telnet": 37
   },
   {
    "cc": "SI",
    "name": "スロベニア",
-   "total": 45,
-   "ssh": 18,
-   "telnet": 27
+   "total": 54,
+   "ssh": 26,
+   "telnet": 28
   },
   {
-   "cc": "CZ",
-   "name": "チェコ",
-   "total": 43,
-   "ssh": 11,
-   "telnet": 32
+   "cc": "SN",
+   "name": "セネガル",
+   "total": 53,
+   "ssh": 9,
+   "telnet": 44
+  },
+  {
+   "cc": "UY",
+   "name": "ウルグアイ",
+   "total": 52,
+   "ssh": 1,
+   "telnet": 51
+  },
+  {
+   "cc": "NZ",
+   "name": "ニュージーランド",
+   "total": 52,
+   "ssh": 6,
+   "telnet": 46
+  },
+  {
+   "cc": "AT",
+   "name": "オーストリア",
+   "total": 51,
+   "ssh": 36,
+   "telnet": 15
+  },
+  {
+   "cc": "LT",
+   "name": "リトアニア",
+   "total": 49,
+   "ssh": 13,
+   "telnet": 36
+  },
+  {
+   "cc": "RO",
+   "name": "ルーマニア",
+   "total": 46,
+   "ssh": 12,
+   "telnet": 34
   },
   {
    "cc": "PY",
    "name": "パラグアイ",
-   "total": 42,
+   "total": 43,
    "ssh": 8,
-   "telnet": 34
+   "telnet": 35
   },
   {
-   "cc": "MT",
-   "name": "マルタ",
-   "total": 38,
-   "ssh": 1,
-   "telnet": 37
+   "cc": "CZ",
+   "name": "チェコ",
+   "total": 42,
+   "ssh": 10,
+   "telnet": 32
   },
   {
    "cc": "KW",
    "name": "クウェート",
-   "total": 38,
+   "total": 41,
    "ssh": 2,
-   "telnet": 36
+   "telnet": 39
+  },
+  {
+   "cc": "BA",
+   "name": "ボスニア",
+   "total": 39,
+   "ssh": 2,
+   "telnet": 37
+  },
+  {
+   "cc": "TN",
+   "name": "チュニジア",
+   "total": 37,
+   "ssh": 16,
+   "telnet": 21
   },
   {
    "cc": "GH",
    "name": "ガーナ",
-   "total": 38,
-   "ssh": 3,
-   "telnet": 35
+   "total": 37,
+   "ssh": 4,
+   "telnet": 33
   },
   {
    "cc": "DZ",
    "name": "アルジェリア",
-   "total": 38,
-   "ssh": 8,
-   "telnet": 30
-  },
-  {
-   "cc": "KG",
-   "name": "キルギス",
    "total": 36,
-   "ssh": 1,
-   "telnet": 35
+   "ssh": 6,
+   "telnet": 30
   },
   {
    "cc": "PS",
@@ -1088,18 +885,11 @@ const SNAPSHOT = {
    "telnet": 35
   },
   {
-   "cc": "TN",
-   "name": "チュニジア",
+   "cc": "MT",
+   "name": "マルタ",
    "total": 34,
-   "ssh": 15,
-   "telnet": 19
-  },
-  {
-   "cc": "PA",
-   "name": "パナマ",
-   "total": 33,
-   "ssh": 5,
-   "telnet": 28
+   "ssh": 1,
+   "telnet": 33
   },
   {
    "cc": "SK",
@@ -1109,53 +899,60 @@ const SNAPSHOT = {
    "telnet": 26
   },
   {
-   "cc": "BA",
-   "name": "ボスニア",
+   "cc": "PA",
+   "name": "パナマ",
    "total": 32,
-   "ssh": 2,
-   "telnet": 30
+   "ssh": 4,
+   "telnet": 28
   },
   {
-   "cc": "CR",
-   "name": "コスタリカ",
+   "cc": "BH",
+   "name": "バーレーン",
    "total": 32,
    "ssh": 1,
    "telnet": 31
-  },
-  {
-   "cc": "MU",
-   "name": "モーリシャス",
-   "total": 31,
-   "ssh": 4,
-   "telnet": 27
-  },
-  {
-   "cc": "XK",
-   "name": "XK",
-   "total": 31,
-   "ssh": 0,
-   "telnet": 31
-  },
-  {
-   "cc": "CM",
-   "name": "カメルーン",
-   "total": 28,
-   "ssh": 12,
-   "telnet": 16
   },
   {
    "cc": "CH",
    "name": "スイス",
-   "total": 27,
-   "ssh": 13,
-   "telnet": 14
+   "total": 31,
+   "ssh": 18,
+   "telnet": 13
+  },
+  {
+   "cc": "CR",
+   "name": "コスタリカ",
+   "total": 30,
+   "ssh": 1,
+   "telnet": 29
   },
   {
    "cc": "OM",
    "name": "オマーン",
-   "total": 27,
-   "ssh": 1,
-   "telnet": 26
+   "total": 30,
+   "ssh": 2,
+   "telnet": 28
+  },
+  {
+   "cc": "XK",
+   "name": "XK",
+   "total": 30,
+   "ssh": 0,
+   "telnet": 30
+  },
+  {
+   "cc": "CM",
+   "name": "カメルーン",
+   "total": 29,
+   "ssh": 13,
+   "telnet": 16
+  },
+  {
+   "cc": "MU",
+   "name": "モーリシャス",
+   "total": 29,
+   "ssh": 4,
+   "telnet": 25
   },
   {
    "cc": "AD",
@@ -1167,37 +964,23 @@ const SNAPSHOT = {
   {
    "cc": "NO",
    "name": "ノルウェー",
-   "total": 25,
-   "ssh": 4,
+   "total": 26,
+   "ssh": 5,
    "telnet": 21
   },
   {
-   "cc": "BH",
-   "name": "バーレーン",
-   "total": 25,
-   "ssh": 1,
+   "cc": "TG",
+   "name": "TG",
+   "total": 24,
+   "ssh": 0,
    "telnet": 24
   },
   {
    "cc": "HN",
    "name": "ホンジュラス",
-   "total": 23,
-   "ssh": 8,
-   "telnet": 15
-  },
-  {
-   "cc": "TG",
-   "name": "TG",
    "total": 21,
-   "ssh": 0,
-   "telnet": 21
-  },
-  {
-   "cc": "BF",
-   "name": "ブルキナファソ",
-   "total": 20,
-   "ssh": 2,
-   "telnet": 18
+   "ssh": 7,
+   "telnet": 14
   },
   {
    "cc": "TZ",
@@ -1209,51 +992,44 @@ const SNAPSHOT = {
   {
    "cc": "JO",
    "name": "ヨルダン",
-   "total": 19,
-   "ssh": 1,
-   "telnet": 18
-  },
-  {
-   "cc": "ME",
-   "name": "モンテネグロ",
    "total": 18,
-   "ssh": 0,
-   "telnet": 18
-  },
-  {
-   "cc": "LK",
-   "name": "スリランカ",
-   "total": 17,
-   "ssh": 11,
-   "telnet": 6
-  },
-  {
-   "cc": "GT",
-   "name": "グアテマラ",
-   "total": 17,
-   "ssh": 5,
-   "telnet": 12
-  },
-  {
-   "cc": "SV",
-   "name": "エルサルバドル",
-   "total": 17,
    "ssh": 1,
-   "telnet": 16
+   "telnet": 17
   },
   {
-   "cc": "JM",
-   "name": "ジャマイカ",
+   "cc": "MO",
+   "name": "MO",
    "total": 17,
-   "ssh": 0,
-   "telnet": 17
+   "ssh": 4,
+   "telnet": 13
   },
   {
    "cc": "QA",
    "name": "カタール",
+   "total": 17,
+   "ssh": 4,
+   "telnet": 13
+  },
+  {
+   "cc": "LK",
+   "name": "スリランカ",
+   "total": 16,
+   "ssh": 11,
+   "telnet": 5
+  },
+  {
+   "cc": "GT",
+   "name": "グアテマラ",
    "total": 16,
    "ssh": 4,
    "telnet": 12
+  },
+  {
+   "cc": "BF",
+   "name": "ブルキナファソ",
+   "total": 16,
+   "ssh": 2,
+   "telnet": 14
   },
   {
    "cc": "SY",
@@ -1263,8 +1039,8 @@ const SNAPSHOT = {
    "telnet": 14
   },
   {
-   "cc": "ML",
-   "name": "マリ",
+   "cc": "JM",
+   "name": "ジャマイカ",
    "total": 16,
    "ssh": 0,
    "telnet": 16
@@ -1277,43 +1053,43 @@ const SNAPSHOT = {
    "telnet": 12
   },
   {
-   "cc": "CY",
-   "name": "キプロス",
+   "cc": "SV",
+   "name": "エルサルバドル",
    "total": 15,
    "ssh": 1,
    "telnet": 14
   },
   {
-   "cc": "EE",
-   "name": "エストニア",
-   "total": 14,
-   "ssh": 4,
-   "telnet": 10
+   "cc": "ME",
+   "name": "モンテネグロ",
+   "total": 15,
+   "ssh": 0,
+   "telnet": 15
   },
   {
-   "cc": "MO",
-   "name": "MO",
+   "cc": "CY",
+   "name": "キプロス",
    "total": 14,
-   "ssh": 4,
-   "telnet": 10
+   "ssh": 2,
+   "telnet": 12
   },
   {
    "cc": "CI",
    "name": "コートジボワール",
    "total": 13,
-   "ssh": 2,
-   "telnet": 11
-  },
-  {
-   "cc": "LS",
-   "name": "LS",
-   "total": 13,
-   "ssh": 1,
-   "telnet": 12
+   "ssh": 3,
+   "telnet": 10
   },
   {
    "cc": "GP",
    "name": "GP",
+   "total": 13,
+   "ssh": 0,
+   "telnet": 13
+  },
+  {
+   "cc": "TT",
+   "name": "トリニダード",
    "total": 13,
    "ssh": 0,
    "telnet": 13
@@ -1324,6 +1100,13 @@ const SNAPSHOT = {
    "total": 13,
    "ssh": 0,
    "telnet": 13
+  },
+  {
+   "cc": "EE",
+   "name": "エストニア",
+   "total": 12,
+   "ssh": 3,
+   "telnet": 9
   },
   {
    "cc": "AO",
@@ -1340,8 +1123,8 @@ const SNAPSHOT = {
    "telnet": 12
   },
   {
-   "cc": "TT",
-   "name": "トリニダード",
+   "cc": "ML",
+   "name": "マリ",
    "total": 12,
    "ssh": 0,
    "telnet": 12
@@ -1354,18 +1137,18 @@ const SNAPSHOT = {
    "telnet": 5
   },
   {
-   "cc": "PF",
-   "name": "PF",
+   "cc": "FJ",
+   "name": "フィジー",
    "total": 11,
    "ssh": 0,
    "telnet": 11
   },
   {
-   "cc": "FJ",
-   "name": "フィジー",
+   "cc": "LS",
+   "name": "LS",
    "total": 10,
-   "ssh": 0,
-   "telnet": 10
+   "ssh": 1,
+   "telnet": 9
   },
   {
    "cc": "LU",
@@ -1375,11 +1158,32 @@ const SNAPSHOT = {
    "telnet": 2
   },
   {
+   "cc": "PF",
+   "name": "PF",
+   "total": 9,
+   "ssh": 0,
+   "telnet": 9
+  },
+  {
+   "cc": "CV",
+   "name": "CV",
+   "total": 9,
+   "ssh": 0,
+   "telnet": 9
+  },
+  {
    "cc": "ZM",
    "name": "ザンビア",
-   "total": 9,
+   "total": 8,
    "ssh": 2,
-   "telnet": 7
+   "telnet": 6
+  },
+  {
+   "cc": "BI",
+   "name": "BI",
+   "total": 8,
+   "ssh": 0,
+   "telnet": 8
   },
   {
    "cc": "RE",
@@ -1389,18 +1193,11 @@ const SNAPSHOT = {
    "telnet": 7
   },
   {
-   "cc": "BI",
-   "name": "BI",
-   "total": 7,
-   "ssh": 0,
-   "telnet": 7
-  },
-  {
-   "cc": "CV",
-   "name": "CV",
-   "total": 7,
-   "ssh": 0,
-   "telnet": 7
+   "cc": "TM",
+   "name": "トルクメニスタン",
+   "total": 6,
+   "ssh": 4,
+   "telnet": 2
   },
   {
    "cc": "LY",
@@ -1417,13 +1214,6 @@ const SNAPSHOT = {
    "telnet": 5
   },
   {
-   "cc": "VI",
-   "name": "VI",
-   "total": 6,
-   "ssh": 0,
-   "telnet": 6
-  },
-  {
    "cc": "TJ",
    "name": "タジキスタン",
    "total": 5,
@@ -1438,20 +1228,6 @@ const SNAPSHOT = {
    "telnet": 4
   },
   {
-   "cc": "MN",
-   "name": "モンゴル",
-   "total": 5,
-   "ssh": 1,
-   "telnet": 4
-  },
-  {
-   "cc": "TM",
-   "name": "トルクメニスタン",
-   "total": 5,
-   "ssh": 4,
-   "telnet": 1
-  },
-  {
    "cc": "NA",
    "name": "NA",
    "total": 5,
@@ -1464,6 +1240,13 @@ const SNAPSHOT = {
    "total": 5,
    "ssh": 1,
    "telnet": 4
+  },
+  {
+   "cc": "IS",
+   "name": "アイスランド",
+   "total": 5,
+   "ssh": 2,
+   "telnet": 3
   },
   {
    "cc": "LB",
@@ -1487,8 +1270,22 @@ const SNAPSHOT = {
    "telnet": 5
   },
   {
+   "cc": "BZ",
+   "name": "ベリーズ",
+   "total": 5,
+   "ssh": 0,
+   "telnet": 5
+  },
+  {
    "cc": "MR",
    "name": "MR",
+   "total": 5,
+   "ssh": 0,
+   "telnet": 5
+  },
+  {
+   "cc": "GM",
+   "name": "GM",
    "total": 5,
    "ssh": 0,
    "telnet": 5
@@ -1508,6 +1305,13 @@ const SNAPSHOT = {
    "telnet": 1
   },
   {
+   "cc": "SC",
+   "name": "セーシェル",
+   "total": 4,
+   "ssh": 2,
+   "telnet": 2
+  },
+  {
    "cc": "CD",
    "name": "CD",
    "total": 4,
@@ -1515,29 +1319,22 @@ const SNAPSHOT = {
    "telnet": 2
   },
   {
-   "cc": "IS",
-   "name": "アイスランド",
-   "total": 4,
-   "ssh": 2,
-   "telnet": 2
-  },
-  {
-   "cc": "BZ",
-   "name": "ベリーズ",
+   "cc": "MN",
+   "name": "モンゴル",
    "total": 4,
    "ssh": 0,
    "telnet": 4
   },
   {
-   "cc": "NI",
-   "name": "ニカラグア",
+   "cc": "VI",
+   "name": "VI",
    "total": 4,
    "ssh": 0,
    "telnet": 4
   },
   {
-   "cc": "GM",
-   "name": "GM",
+   "cc": "MW",
+   "name": "MW",
    "total": 4,
    "ssh": 0,
    "telnet": 4
@@ -1550,13 +1347,6 @@ const SNAPSHOT = {
    "telnet": 2
   },
   {
-   "cc": "SC",
-   "name": "セーシェル",
-   "total": 3,
-   "ssh": 2,
-   "telnet": 1
-  },
-  {
    "cc": "ZW",
    "name": "ジンバブエ",
    "total": 3,
@@ -1566,20 +1356,6 @@ const SNAPSHOT = {
   {
    "cc": "MF",
    "name": "MF",
-   "total": 3,
-   "ssh": 0,
-   "telnet": 3
-  },
-  {
-   "cc": "BN",
-   "name": "ブルネイ",
-   "total": 3,
-   "ssh": 0,
-   "telnet": 3
-  },
-  {
-   "cc": "CW",
-   "name": "CW",
    "total": 3,
    "ssh": 0,
    "telnet": 3
@@ -1599,8 +1375,8 @@ const SNAPSHOT = {
    "telnet": 3
   },
   {
-   "cc": "NC",
-   "name": "NC",
+   "cc": "NI",
+   "name": "ニカラグア",
    "total": 3,
    "ssh": 0,
    "telnet": 3
@@ -1634,8 +1410,8 @@ const SNAPSHOT = {
    "telnet": 2
   },
   {
-   "cc": "JE",
-   "name": "JE",
+   "cc": "BN",
+   "name": "ブルネイ",
    "total": 2,
    "ssh": 0,
    "telnet": 2
@@ -1648,27 +1424,6 @@ const SNAPSHOT = {
    "telnet": 2
   },
   {
-   "cc": "MG",
-   "name": "マダガスカル",
-   "total": 2,
-   "ssh": 0,
-   "telnet": 2
-  },
-  {
-   "cc": "BJ",
-   "name": "BJ",
-   "total": 2,
-   "ssh": 0,
-   "telnet": 2
-  },
-  {
-   "cc": "MW",
-   "name": "MW",
-   "total": 2,
-   "ssh": 0,
-   "telnet": 2
-  },
-  {
    "cc": "SB",
    "name": "SB",
    "total": 2,
@@ -1676,8 +1431,8 @@ const SNAPSHOT = {
    "telnet": 2
   },
   {
-   "cc": "SD",
-   "name": "スーダン",
+   "cc": "MV",
+   "name": "モルディブ",
    "total": 1,
    "ssh": 1,
    "telnet": 0
@@ -1725,6 +1480,20 @@ const SNAPSHOT = {
    "telnet": 1
   },
   {
+   "cc": "JE",
+   "name": "JE",
+   "total": 1,
+   "ssh": 0,
+   "telnet": 1
+  },
+  {
+   "cc": "CW",
+   "name": "CW",
+   "total": 1,
+   "ssh": 0,
+   "telnet": 1
+  },
+  {
    "cc": "AG",
    "name": "AG",
    "total": 1,
@@ -1760,6 +1529,20 @@ const SNAPSHOT = {
    "telnet": 1
   },
   {
+   "cc": "LC",
+   "name": "LC",
+   "total": 1,
+   "ssh": 0,
+   "telnet": 1
+  },
+  {
+   "cc": "BJ",
+   "name": "BJ",
+   "total": 1,
+   "ssh": 0,
+   "telnet": 1
+  },
+  {
    "cc": "VC",
    "name": "VC",
    "total": 1,
@@ -1774,8 +1557,8 @@ const SNAPSHOT = {
    "telnet": 1
   },
   {
-   "cc": "MV",
-   "name": "モルディブ",
+   "cc": "NC",
+   "name": "NC",
    "total": 1,
    "ssh": 0,
    "telnet": 1
@@ -1783,6 +1566,13 @@ const SNAPSHOT = {
   {
    "cc": "PG",
    "name": "パプアニューギニア",
+   "total": 1,
+   "ssh": 0,
+   "telnet": 1
+  },
+  {
+   "cc": "MG",
+   "name": "マダガスカル",
    "total": 1,
    "ssh": 0,
    "telnet": 1
@@ -1794,360 +1584,369 @@ const SNAPSHOT = {
    "name": "中国",
    "lat": 35.0,
    "lon": 105.0,
-   "total": 13209,
-   "ssh": 2934,
-   "telnet": 10275
-  },
-  {
-   "cc": "PK",
-   "name": "パキスタン",
-   "lat": 30.4,
-   "lon": 69.3,
-   "total": 4403,
-   "ssh": 52,
-   "telnet": 4351
-  },
-  {
-   "cc": "US",
-   "name": "アメリカ",
-   "lat": 39.8,
-   "lon": -98.6,
-   "total": 4279,
-   "ssh": 1419,
-   "telnet": 2860
+   "total": 13120,
+   "ssh": 2930,
+   "telnet": 10190
   },
   {
    "cc": "RU",
    "name": "ロシア",
    "lat": 60.0,
    "lon": 90.0,
-   "total": 4277,
-   "ssh": 283,
-   "telnet": 3994
+   "total": 4419,
+   "ssh": 281,
+   "telnet": 4138
+  },
+  {
+   "cc": "PK",
+   "name": "パキスタン",
+   "lat": 30.4,
+   "lon": 69.3,
+   "total": 4412,
+   "ssh": 49,
+   "telnet": 4363
+  },
+  {
+   "cc": "US",
+   "name": "アメリカ",
+   "lat": 39.8,
+   "lon": -98.6,
+   "total": 4172,
+   "ssh": 1405,
+   "telnet": 2767
   },
   {
    "cc": "UA",
    "name": "ウクライナ",
    "lat": 48.4,
    "lon": 31.2,
-   "total": 3601,
-   "ssh": 16,
-   "telnet": 3585
+   "total": 3579,
+   "ssh": 17,
+   "telnet": 3562
   },
   {
    "cc": "BR",
    "name": "ブラジル",
    "lat": -10.8,
    "lon": -52.9,
-   "total": 2506,
-   "ssh": 427,
-   "telnet": 2079
+   "total": 2610,
+   "ssh": 482,
+   "telnet": 2128
   },
   {
    "cc": "GB",
    "name": "イギリス",
    "lat": 54.0,
    "lon": -2.5,
-   "total": 1687,
-   "ssh": 521,
-   "telnet": 1166
+   "total": 1649,
+   "ssh": 524,
+   "telnet": 1125
   },
   {
    "cc": "IN",
    "name": "インド",
    "lat": 21.1,
    "lon": 78.4,
-   "total": 1467,
-   "ssh": 588,
-   "telnet": 879
+   "total": 1507,
+   "ssh": 604,
+   "telnet": 903
   },
   {
    "cc": "KR",
    "name": "韓国",
    "lat": 36.5,
    "lon": 127.9,
-   "total": 1094,
-   "ssh": 348,
-   "telnet": 746
+   "total": 1068,
+   "ssh": 350,
+   "telnet": 718
   },
   {
    "cc": "AR",
    "name": "アルゼンチン",
    "lat": -38.4,
    "lon": -63.6,
-   "total": 1087,
-   "ssh": 63,
-   "telnet": 1024
+   "total": 1065,
+   "ssh": 54,
+   "telnet": 1011
   },
   {
    "cc": "TW",
    "name": "台湾",
    "lat": 23.7,
    "lon": 121.0,
-   "total": 1036,
-   "ssh": 90,
-   "telnet": 946
-  },
-  {
-   "cc": "MX",
-   "name": "メキシコ",
-   "lat": 23.6,
-   "lon": -102.6,
-   "total": 864,
-   "ssh": 87,
-   "telnet": 777
+   "total": 1023,
+   "ssh": 89,
+   "telnet": 934
   },
   {
    "cc": "ID",
    "name": "インドネシア",
    "lat": -2.5,
    "lon": 118.0,
-   "total": 851,
-   "ssh": 291,
-   "telnet": 560
+   "total": 860,
+   "ssh": 298,
+   "telnet": 562
+  },
+  {
+   "cc": "MX",
+   "name": "メキシコ",
+   "lat": 23.6,
+   "lon": -102.6,
+   "total": 813,
+   "ssh": 85,
+   "telnet": 728
   },
   {
    "cc": "TH",
    "name": "タイ",
    "lat": 15.9,
    "lon": 101.0,
-   "total": 844,
+   "total": 785,
    "ssh": 71,
-   "telnet": 773
+   "telnet": 714
   },
   {
    "cc": "SG",
    "name": "シンガポール",
    "lat": 1.35,
    "lon": 103.8,
-   "total": 784,
-   "ssh": 600,
-   "telnet": 184
-  },
-  {
-   "cc": "MY",
-   "name": "マレーシア",
-   "lat": 4.2,
-   "lon": 102.2,
-   "total": 699,
-   "ssh": 55,
-   "telnet": 644
+   "total": 778,
+   "ssh": 592,
+   "telnet": 186
   },
   {
    "cc": "IR",
    "name": "イラン",
    "lat": 32.4,
    "lon": 53.7,
-   "total": 693,
-   "ssh": 113,
-   "telnet": 580
+   "total": 761,
+   "ssh": 126,
+   "telnet": 635
   },
   {
    "cc": "DE",
    "name": "ドイツ",
    "lat": 51.1,
    "lon": 10.4,
-   "total": 684,
-   "ssh": 349,
-   "telnet": 335
+   "total": 719,
+   "ssh": 368,
+   "telnet": 351
   },
   {
    "cc": "HK",
    "name": "香港",
    "lat": 22.3,
    "lon": 114.2,
-   "total": 668,
-   "ssh": 440,
-   "telnet": 228
+   "total": 705,
+   "ssh": 464,
+   "telnet": 241
+  },
+  {
+   "cc": "MY",
+   "name": "マレーシア",
+   "lat": 4.2,
+   "lon": 102.2,
+   "total": 678,
+   "ssh": 59,
+   "telnet": 619
   },
   {
    "cc": "NL",
    "name": "オランダ",
    "lat": 52.1,
    "lon": 5.3,
-   "total": 631,
-   "ssh": 471,
-   "telnet": 160
+   "total": 633,
+   "ssh": 466,
+   "telnet": 167
   },
   {
    "cc": "VN",
    "name": "ベトナム",
    "lat": 14.1,
    "lon": 108.3,
-   "total": 532,
-   "ssh": 370,
-   "telnet": 162
+   "total": 601,
+   "ssh": 433,
+   "telnet": 168
   },
   {
    "cc": "TR",
    "name": "トルコ",
    "lat": 39.0,
    "lon": 35.2,
-   "total": 524,
+   "total": 534,
    "ssh": 55,
-   "telnet": 469
+   "telnet": 479
   },
   {
    "cc": "CA",
    "name": "カナダ",
    "lat": 56.1,
    "lon": -106.3,
-   "total": 484,
-   "ssh": 71,
-   "telnet": 413
+   "total": 483,
+   "ssh": 75,
+   "telnet": 408
   },
   {
    "cc": "IT",
    "name": "イタリア",
    "lat": 42.8,
    "lon": 12.8,
-   "total": 433,
-   "ssh": 98,
-   "telnet": 335
+   "total": 413,
+   "ssh": 87,
+   "telnet": 326
   },
   {
    "cc": "BE",
    "name": "ベルギー",
    "lat": 50.5,
    "lon": 4.5,
-   "total": 416,
-   "ssh": 152,
-   "telnet": 264
+   "total": 403,
+   "ssh": 148,
+   "telnet": 255
   },
   {
    "cc": "UZ",
    "name": "ウズベキスタン",
    "lat": 41.4,
    "lon": 64.6,
-   "total": 400,
-   "ssh": 20,
-   "telnet": 380
-  },
-  {
-   "cc": "AU",
-   "name": "オーストラリア",
-   "lat": -25.3,
-   "lon": 133.8,
-   "total": 374,
-   "ssh": 75,
-   "telnet": 299
+   "total": 402,
+   "ssh": 21,
+   "telnet": 381
   },
   {
    "cc": "FR",
    "name": "フランス",
    "lat": 46.6,
    "lon": 2.5,
-   "total": 373,
-   "ssh": 123,
-   "telnet": 250
+   "total": 391,
+   "ssh": 138,
+   "telnet": 253
   },
   {
    "cc": "ZA",
    "name": "南アフリカ",
    "lat": -29.0,
    "lon": 25.0,
-   "total": 356,
-   "ssh": 21,
-   "telnet": 335
+   "total": 368,
+   "ssh": 24,
+   "telnet": 344
+  },
+  {
+   "cc": "AU",
+   "name": "オーストラリア",
+   "lat": -25.3,
+   "lon": 133.8,
+   "total": 353,
+   "ssh": 76,
+   "telnet": 277
   },
   {
    "cc": "ES",
    "name": "スペイン",
    "lat": 40.2,
    "lon": -3.6,
-   "total": 351,
-   "ssh": 71,
-   "telnet": 280
+   "total": 353,
+   "ssh": 76,
+   "telnet": 277
   },
   {
    "cc": "CL",
    "name": "チリ",
    "lat": -31.8,
    "lon": -71.0,
-   "total": 337,
-   "ssh": 37,
-   "telnet": 300
+   "total": 339,
+   "ssh": 34,
+   "telnet": 305
   },
   {
    "cc": "VE",
    "name": "ベネズエラ",
    "lat": 7.5,
    "lon": -66.0,
-   "total": 300,
-   "ssh": 22,
-   "telnet": 278
-  },
-  {
-   "cc": "GR",
-   "name": "ギリシャ",
-   "lat": 39.1,
-   "lon": 21.8,
-   "total": 284,
-   "ssh": 6,
-   "telnet": 278
+   "total": 322,
+   "ssh": 23,
+   "telnet": 299
   },
   {
    "cc": "AZ",
    "name": "アゼルバイジャン",
    "lat": 40.1,
    "lon": 47.6,
-   "total": 275,
+   "total": 287,
    "ssh": 3,
-   "telnet": 272
+   "telnet": 284
   },
   {
    "cc": "CO",
    "name": "コロンビア",
    "lat": 4.6,
    "lon": -74.1,
-   "total": 273,
-   "ssh": 72,
-   "telnet": 201
+   "total": 271,
+   "ssh": 77,
+   "telnet": 194
+  },
+  {
+   "cc": "GR",
+   "name": "ギリシャ",
+   "lat": 39.1,
+   "lon": 21.8,
+   "total": 252,
+   "ssh": 6,
+   "telnet": 246
   },
   {
    "cc": "MA",
    "name": "モロッコ",
    "lat": 31.8,
    "lon": -6.0,
-   "total": 250,
-   "ssh": 25,
+   "total": 249,
+   "ssh": 24,
    "telnet": 225
-  },
-  {
-   "cc": "PL",
-   "name": "ポーランド",
-   "lat": 51.9,
-   "lon": 19.1,
-   "total": 241,
-   "ssh": 79,
-   "telnet": 162
-  },
-  {
-   "cc": "SE",
-   "name": "スウェーデン",
-   "lat": 60.1,
-   "lon": 18.6,
-   "total": 232,
-   "ssh": 104,
-   "telnet": 128
   },
   {
    "cc": "MM",
    "name": "ミャンマー",
    "lat": 21.9,
    "lon": 96.0,
-   "total": 229,
-   "ssh": 9,
-   "telnet": 220
+   "total": 237,
+   "ssh": 6,
+   "telnet": 231
+  },
+  {
+   "cc": "SE",
+   "name": "スウェーデン",
+   "lat": 60.1,
+   "lon": 18.6,
+   "total": 233,
+   "ssh": 109,
+   "telnet": 124
+  },
+  {
+   "cc": "PL",
+   "name": "ポーランド",
+   "lat": 51.9,
+   "lon": 19.1,
+   "total": 233,
+   "ssh": 78,
+   "telnet": 155
   },
   {
    "cc": "IQ",
    "name": "イラク",
    "lat": 33.2,
    "lon": 43.7,
-   "total": 222,
-   "ssh": 25,
-   "telnet": 197
+   "total": 224,
+   "ssh": 28,
+   "telnet": 196
+  },
+  {
+   "cc": "BD",
+   "name": "バングラデシュ",
+   "lat": 23.7,
+   "lon": 90.4,
+   "total": 215,
+   "ssh": 141,
+   "telnet": 74
   },
   {
    "cc": "IL",
@@ -2155,97 +1954,88 @@ const SNAPSHOT = {
    "lat": 31.0,
    "lon": 34.9,
    "total": 202,
-   "ssh": 12,
-   "telnet": 190
-  },
-  {
-   "cc": "BD",
-   "name": "バングラデシュ",
-   "lat": 23.7,
-   "lon": 90.4,
-   "total": 191,
-   "ssh": 116,
-   "telnet": 75
-  },
-  {
-   "cc": "EC",
-   "name": "エクアドル",
-   "lat": -1.8,
-   "lon": -78.2,
-   "total": 184,
-   "ssh": 24,
-   "telnet": 160
+   "ssh": 14,
+   "telnet": 188
   },
   {
    "cc": "PH",
    "name": "フィリピン",
    "lat": 12.9,
    "lon": 121.8,
+   "total": 184,
+   "ssh": 29,
+   "telnet": 155
+  },
+  {
+   "cc": "EC",
+   "name": "エクアドル",
+   "lat": -1.8,
+   "lon": -78.2,
    "total": 181,
-   "ssh": 31,
-   "telnet": 150
+   "ssh": 24,
+   "telnet": 157
   },
   {
    "cc": "EG",
    "name": "エジプト",
    "lat": 26.8,
    "lon": 30.8,
-   "total": 168,
+   "total": 155,
    "ssh": 38,
-   "telnet": 130
+   "telnet": 117
   },
   {
    "cc": "BG",
    "name": "ブルガリア",
    "lat": 42.7,
    "lon": 25.5,
-   "total": 161,
-   "ssh": 37,
-   "telnet": 124
+   "total": 152,
+   "ssh": 33,
+   "telnet": 119
   },
   {
    "cc": "KZ",
    "name": "カザフスタン",
    "lat": 48.0,
    "lon": 67.0,
-   "total": 146,
-   "ssh": 15,
-   "telnet": 131
+   "total": 149,
+   "ssh": 16,
+   "telnet": 133
   },
   {
    "cc": "KE",
    "name": "ケニア",
    "lat": 0.5,
    "lon": 37.9,
-   "total": 144,
+   "total": 133,
    "ssh": 20,
-   "telnet": 124
+   "telnet": 113
   },
   {
    "cc": "HU",
    "name": "ハンガリー",
    "lat": 47.2,
    "lon": 19.5,
-   "total": 115,
-   "ssh": 15,
-   "telnet": 100
+   "total": 110,
+   "ssh": 14,
+   "telnet": 96
   },
   {
    "cc": "GE",
    "name": "ジョージア",
    "lat": 42.3,
    "lon": 43.7,
-   "total": 112,
+   "total": 108,
    "ssh": 3,
-   "telnet": 109
+   "telnet": 105
   },
   {
    "cc": "NG",
    "name": "ナイジェリア",
    "lat": 9.1,
    "lon": 8.7,
-   "total": 106,
-   "ssh": 40,
+   "total": 105,
+   "ssh": 39,
    "telnet": 66
   },
   {
@@ -2253,9 +2043,27 @@ const SNAPSHOT = {
    "name": "ペルー",
    "lat": -9.2,
    "lon": -75.0,
-   "total": 102,
-   "ssh": 26,
-   "telnet": 76
+   "total": 99,
+   "ssh": 25,
+   "telnet": 74
+  },
+  {
+   "cc": "LV",
+   "name": "ラトビア",
+   "lat": 56.9,
+   "lon": 24.6,
+   "total": 92,
+   "ssh": 5,
+   "telnet": 87
+  },
+  {
+   "cc": "BY",
+   "name": "ベラルーシ",
+   "lat": 53.7,
+   "lon": 27.9,
+   "total": 92,
+   "ssh": 2,
+   "telnet": 90
   },
   {
    "cc": "MD",
@@ -2263,35 +2071,26 @@ const SNAPSHOT = {
    "lat": 47.4,
    "lon": 28.4,
    "total": 90,
-   "ssh": 9,
-   "telnet": 81
+   "ssh": 6,
+   "telnet": 84
   },
   {
-   "cc": "BY",
-   "name": "ベラルーシ",
-   "lat": 53.7,
-   "lon": 27.9,
-   "total": 90,
-   "ssh": 1,
-   "telnet": 89
+   "cc": "AE",
+   "name": "UAE",
+   "lat": 24.2,
+   "lon": 53.8,
+   "total": 89,
+   "ssh": 31,
+   "telnet": 58
   },
   {
    "cc": "KH",
    "name": "カンボジア",
    "lat": 12.7,
    "lon": 105.0,
-   "total": 90,
+   "total": 87,
    "ssh": 3,
-   "telnet": 87
-  },
-  {
-   "cc": "LV",
-   "name": "ラトビア",
-   "lat": 56.9,
-   "lon": 24.6,
-   "total": 84,
-   "ssh": 4,
-   "telnet": 80
+   "telnet": 84
   },
   {
    "cc": "NP",
@@ -2299,25 +2098,16 @@ const SNAPSHOT = {
    "lat": 28.4,
    "lon": 84.1,
    "total": 83,
-   "ssh": 4,
-   "telnet": 79
-  },
-  {
-   "cc": "AE",
-   "name": "UAE",
-   "lat": 24.2,
-   "lon": 53.8,
-   "total": 82,
-   "ssh": 25,
-   "telnet": 57
+   "ssh": 5,
+   "telnet": 78
   },
   {
    "cc": "ET",
    "name": "エチオピア",
    "lat": 9.1,
    "lon": 40.5,
-   "total": 82,
-   "ssh": 26,
+   "total": 83,
+   "ssh": 27,
    "telnet": 56
   },
   {
@@ -2326,107 +2116,107 @@ const SNAPSHOT = {
    "lat": 44.0,
    "lon": 20.8,
    "total": 81,
-   "ssh": 2,
-   "telnet": 79
-  },
-  {
-   "cc": "HR",
-   "name": "クロアチア",
-   "lat": 45.1,
-   "lon": 15.2,
-   "total": 76,
-   "ssh": 0,
-   "telnet": 76
-  },
-  {
-   "cc": "SA",
-   "name": "サウジアラビア",
-   "lat": 24.6,
-   "lon": 46.7,
-   "total": 73,
-   "ssh": 7,
-   "telnet": 66
-  },
-  {
-   "cc": "PT",
-   "name": "ポルトガル",
-   "lat": 39.4,
-   "lon": -8.2,
-   "total": 71,
-   "ssh": 11,
-   "telnet": 60
-  },
-  {
-   "cc": "DK",
-   "name": "デンマーク",
-   "lat": 56.3,
-   "lon": 9.5,
-   "total": 70,
-   "ssh": 15,
-   "telnet": 55
-  },
-  {
-   "cc": "MZ",
-   "name": "モザンビーク",
-   "lat": -17.3,
-   "lon": 35.5,
-   "total": 66,
-   "ssh": 1,
-   "telnet": 65
+   "ssh": 3,
+   "telnet": 78
   },
   {
    "cc": "IE",
    "name": "アイルランド",
    "lat": 53.4,
    "lon": -8.2,
-   "total": 63,
-   "ssh": 9,
-   "telnet": 54
+   "total": 78,
+   "ssh": 14,
+   "telnet": 64
+  },
+  {
+   "cc": "HR",
+   "name": "クロアチア",
+   "lat": 45.1,
+   "lon": 15.2,
+   "total": 78,
+   "ssh": 1,
+   "telnet": 77
   },
   {
    "cc": "BO",
    "name": "ボリビア",
    "lat": -16.3,
    "lon": -64.0,
-   "total": 63,
-   "ssh": 18,
-   "telnet": 45
+   "total": 76,
+   "ssh": 22,
+   "telnet": 54
+  },
+  {
+   "cc": "MZ",
+   "name": "モザンビーク",
+   "lat": -17.3,
+   "lon": 35.5,
+   "total": 72,
+   "ssh": 1,
+   "telnet": 71
+  },
+  {
+   "cc": "KG",
+   "name": "キルギス",
+   "lat": 41.2,
+   "lon": 74.8,
+   "total": 72,
+   "ssh": 1,
+   "telnet": 71
+  },
+  {
+   "cc": "PT",
+   "name": "ポルトガル",
+   "lat": 39.4,
+   "lon": -8.2,
+   "total": 70,
+   "ssh": 13,
+   "telnet": 57
+  },
+  {
+   "cc": "SA",
+   "name": "サウジアラビア",
+   "lat": 24.6,
+   "lon": 46.7,
+   "total": 69,
+   "ssh": 8,
+   "telnet": 61
+  },
+  {
+   "cc": "DK",
+   "name": "デンマーク",
+   "lat": 56.3,
+   "lon": 9.5,
+   "total": 66,
+   "ssh": 15,
+   "telnet": 51
+  },
+  {
+   "cc": "FI",
+   "name": "フィンランド",
+   "lat": 61.9,
+   "lon": 25.7,
+   "total": 62,
+   "ssh": 43,
+   "telnet": 19
   },
   {
    "cc": "DO",
    "name": "ドミニカ共和国",
    "lat": 18.7,
    "lon": -70.2,
-   "total": 61,
-   "ssh": 9,
-   "telnet": 52
+   "total": 60,
+   "ssh": 7,
+   "telnet": 53
   },
   {
-   "cc": "UY",
-   "name": "ウルグアイ",
-   "lat": -32.5,
-   "lon": -55.8,
-   "total": 57,
-   "ssh": 1,
+   "cc": "AL",
+   "name": "アルバニア",
+   "lat": 41.2,
+   "lon": 20.2,
+   "total": 60,
+   "ssh": 4,
    "telnet": 56
-  },
-  {
-   "cc": "AT",
-   "name": "オーストリア",
-   "lat": 47.6,
-   "lon": 14.1,
-   "total": 57,
-   "ssh": 41,
-   "telnet": 16
-  },
-  {
-   "cc": "NZ",
-   "name": "ニュージーランド",
-   "lat": -41.8,
-   "lon": 172.8,
-   "total": 57,
-   "ssh": 6,
-   "telnet": 51
   },
   {
    "cc": "MK",
@@ -2434,134 +2224,143 @@ const SNAPSHOT = {
    "lat": 41.6,
    "lon": 21.7,
    "total": 57,
-   "ssh": 4,
-   "telnet": 53
-  },
-  {
-   "cc": "FI",
-   "name": "フィンランド",
-   "lat": 61.9,
-   "lon": 25.7,
-   "total": 55,
-   "ssh": 40,
-   "telnet": 15
+   "ssh": 3,
+   "telnet": 54
   },
   {
    "cc": "AM",
    "name": "アルメニア",
    "lat": 40.1,
    "lon": 45.0,
-   "total": 55,
-   "ssh": 3,
+   "total": 56,
+   "ssh": 4,
    "telnet": 52
-  },
-  {
-   "cc": "SN",
-   "name": "セネガル",
-   "lat": 14.4,
-   "lon": -14.5,
-   "total": 54,
-   "ssh": 8,
-   "telnet": 46
-  },
-  {
-   "cc": "AL",
-   "name": "アルバニア",
-   "lat": 41.2,
-   "lon": 20.2,
-   "total": 53,
-   "ssh": 2,
-   "telnet": 51
-  },
-  {
-   "cc": "RO",
-   "name": "ルーマニア",
-   "lat": 45.9,
-   "lon": 25.0,
-   "total": 49,
-   "ssh": 12,
-   "telnet": 37
-  },
-  {
-   "cc": "LT",
-   "name": "リトアニア",
-   "lat": 56.0,
-   "lon": 23.9,
-   "total": 47,
-   "ssh": 10,
-   "telnet": 37
   },
   {
    "cc": "SI",
    "name": "スロベニア",
    "lat": 46.2,
    "lon": 14.8,
-   "total": 45,
-   "ssh": 18,
-   "telnet": 27
+   "total": 54,
+   "ssh": 26,
+   "telnet": 28
   },
   {
-   "cc": "CZ",
-   "name": "チェコ",
-   "lat": 49.8,
-   "lon": 15.5,
-   "total": 43,
-   "ssh": 11,
-   "telnet": 32
+   "cc": "SN",
+   "name": "セネガル",
+   "lat": 14.4,
+   "lon": -14.5,
+   "total": 53,
+   "ssh": 9,
+   "telnet": 44
+  },
+  {
+   "cc": "UY",
+   "name": "ウルグアイ",
+   "lat": -32.5,
+   "lon": -55.8,
+   "total": 52,
+   "ssh": 1,
+   "telnet": 51
+  },
+  {
+   "cc": "NZ",
+   "name": "ニュージーランド",
+   "lat": -41.8,
+   "lon": 172.8,
+   "total": 52,
+   "ssh": 6,
+   "telnet": 46
+  },
+  {
+   "cc": "AT",
+   "name": "オーストリア",
+   "lat": 47.6,
+   "lon": 14.1,
+   "total": 51,
+   "ssh": 36,
+   "telnet": 15
+  },
+  {
+   "cc": "LT",
+   "name": "リトアニア",
+   "lat": 56.0,
+   "lon": 23.9,
+   "total": 49,
+   "ssh": 13,
+   "telnet": 36
+  },
+  {
+   "cc": "RO",
+   "name": "ルーマニア",
+   "lat": 45.9,
+   "lon": 25.0,
+   "total": 46,
+   "ssh": 12,
+   "telnet": 34
   },
   {
    "cc": "PY",
    "name": "パラグアイ",
    "lat": -23.4,
    "lon": -58.4,
-   "total": 42,
+   "total": 43,
    "ssh": 8,
-   "telnet": 34
+   "telnet": 35
   },
   {
-   "cc": "MT",
-   "name": "マルタ",
-   "lat": 35.9,
-   "lon": 14.4,
-   "total": 38,
-   "ssh": 1,
-   "telnet": 37
+   "cc": "CZ",
+   "name": "チェコ",
+   "lat": 49.8,
+   "lon": 15.5,
+   "total": 42,
+   "ssh": 10,
+   "telnet": 32
   },
   {
    "cc": "KW",
    "name": "クウェート",
    "lat": 29.3,
    "lon": 47.5,
-   "total": 38,
+   "total": 41,
    "ssh": 2,
-   "telnet": 36
+   "telnet": 39
+  },
+  {
+   "cc": "BA",
+   "name": "ボスニア",
+   "lat": 43.9,
+   "lon": 17.7,
+   "total": 39,
+   "ssh": 2,
+   "telnet": 37
+  },
+  {
+   "cc": "TN",
+   "name": "チュニジア",
+   "lat": 33.9,
+   "lon": 9.6,
+   "total": 37,
+   "ssh": 16,
+   "telnet": 21
   },
   {
    "cc": "GH",
    "name": "ガーナ",
    "lat": 7.9,
    "lon": -1.2,
-   "total": 38,
-   "ssh": 3,
-   "telnet": 35
+   "total": 37,
+   "ssh": 4,
+   "telnet": 33
   },
   {
    "cc": "DZ",
    "name": "アルジェリア",
    "lat": 28.0,
    "lon": 2.6,
-   "total": 38,
-   "ssh": 8,
-   "telnet": 30
-  },
-  {
-   "cc": "KG",
-   "name": "キルギス",
-   "lat": 41.2,
-   "lon": 74.8,
    "total": 36,
-   "ssh": 1,
-   "telnet": 35
+   "ssh": 6,
+   "telnet": 30
   },
   {
    "cc": "PS",
@@ -2573,22 +2372,13 @@ const SNAPSHOT = {
    "telnet": 35
   },
   {
-   "cc": "TN",
-   "name": "チュニジア",
-   "lat": 33.9,
-   "lon": 9.6,
+   "cc": "MT",
+   "name": "マルタ",
+   "lat": 35.9,
+   "lon": 14.4,
    "total": 34,
-   "ssh": 15,
-   "telnet": 19
-  },
-  {
-   "cc": "PA",
-   "name": "パナマ",
-   "lat": 8.4,
-   "lon": -80.8,
-   "total": 33,
-   "ssh": 5,
-   "telnet": 28
+   "ssh": 1,
+   "telnet": 33
   },
   {
    "cc": "SK",
@@ -2600,94 +2390,85 @@ const SNAPSHOT = {
    "telnet": 26
   },
   {
-   "cc": "BA",
-   "name": "ボスニア",
-   "lat": 43.9,
-   "lon": 17.7,
+   "cc": "PA",
+   "name": "パナマ",
+   "lat": 8.4,
+   "lon": -80.8,
    "total": 32,
-   "ssh": 2,
-   "telnet": 30
-  },
-  {
-   "cc": "CR",
-   "name": "コスタリカ",
-   "lat": 9.7,
-   "lon": -84.0,
-   "total": 32,
-   "ssh": 1,
-   "telnet": 31
-  },
-  {
-   "cc": "MU",
-   "name": "モーリシャス",
-   "lat": -20.3,
-   "lon": 57.6,
-   "total": 31,
    "ssh": 4,
-   "telnet": 27
-  },
-  {
-   "cc": "CM",
-   "name": "カメルーン",
-   "lat": 7.4,
-   "lon": 12.3,
-   "total": 28,
-   "ssh": 12,
-   "telnet": 16
-  },
-  {
-   "cc": "CH",
-   "name": "スイス",
-   "lat": 46.8,
-   "lon": 8.2,
-   "total": 27,
-   "ssh": 13,
-   "telnet": 14
-  },
-  {
-   "cc": "OM",
-   "name": "オマーン",
-   "lat": 21.5,
-   "lon": 57.0,
-   "total": 27,
-   "ssh": 1,
-   "telnet": 26
-  },
-  {
-   "cc": "NO",
-   "name": "ノルウェー",
-   "lat": 60.5,
-   "lon": 8.5,
-   "total": 25,
-   "ssh": 4,
-   "telnet": 21
+   "telnet": 28
   },
   {
    "cc": "BH",
    "name": "バーレーン",
    "lat": 26.1,
    "lon": 50.6,
-   "total": 25,
+   "total": 32,
    "ssh": 1,
-   "telnet": 24
+   "telnet": 31
+  },
+  {
+   "cc": "CH",
+   "name": "スイス",
+   "lat": 46.8,
+   "lon": 8.2,
+   "total": 31,
+   "ssh": 18,
+   "telnet": 13
+  },
+  {
+   "cc": "CR",
+   "name": "コスタリカ",
+   "lat": 9.7,
+   "lon": -84.0,
+   "total": 30,
+   "ssh": 1,
+   "telnet": 29
+  },
+  {
+   "cc": "OM",
+   "name": "オマーン",
+   "lat": 21.5,
+   "lon": 57.0,
+   "total": 30,
+   "ssh": 2,
+   "telnet": 28
+  },
+  {
+   "cc": "CM",
+   "name": "カメルーン",
+   "lat": 7.4,
+   "lon": 12.3,
+   "total": 29,
+   "ssh": 13,
+   "telnet": 16
+  },
+  {
+   "cc": "MU",
+   "name": "モーリシャス",
+   "lat": -20.3,
+   "lon": 57.6,
+   "total": 29,
+   "ssh": 4,
+   "telnet": 25
+  },
+  {
+   "cc": "NO",
+   "name": "ノルウェー",
+   "lat": 60.5,
+   "lon": 8.5,
+   "total": 26,
+   "ssh": 5,
+   "telnet": 21
   },
   {
    "cc": "HN",
    "name": "ホンジュラス",
    "lat": 15.2,
    "lon": -86.2,
-   "total": 23,
-   "ssh": 8,
-   "telnet": 15
-  },
-  {
-   "cc": "BF",
-   "name": "ブルキナファソ",
-   "lat": 12.2,
-   "lon": -1.7,
-   "total": 20,
-   "ssh": 2,
-   "telnet": 18
+   "total": 21,
+   "ssh": 7,
+   "telnet": 14
   },
   {
    "cc": "TZ",
@@ -2703,53 +2484,8 @@ const SNAPSHOT = {
    "name": "ヨルダン",
    "lat": 31.2,
    "lon": 36.6,
-   "total": 19,
-   "ssh": 1,
-   "telnet": 18
-  },
-  {
-   "cc": "ME",
-   "name": "モンテネグロ",
-   "lat": 42.7,
-   "lon": 19.4,
    "total": 18,
-   "ssh": 0,
-   "telnet": 18
-  },
-  {
-   "cc": "LK",
-   "name": "スリランカ",
-   "lat": 7.9,
-   "lon": 80.8,
-   "total": 17,
-   "ssh": 11,
-   "telnet": 6
-  },
-  {
-   "cc": "GT",
-   "name": "グアテマラ",
-   "lat": 15.5,
-   "lon": -90.3,
-   "total": 17,
-   "ssh": 5,
-   "telnet": 12
-  },
-  {
-   "cc": "SV",
-   "name": "エルサルバドル",
-   "lat": 13.8,
-   "lon": -88.9,
-   "total": 17,
    "ssh": 1,
-   "telnet": 16
-  },
-  {
-   "cc": "JM",
-   "name": "ジャマイカ",
-   "lat": 18.1,
-   "lon": -77.3,
-   "total": 17,
-   "ssh": 0,
    "telnet": 17
   },
   {
@@ -2757,9 +2493,36 @@ const SNAPSHOT = {
    "name": "カタール",
    "lat": 25.4,
    "lon": 51.2,
+   "total": 17,
+   "ssh": 4,
+   "telnet": 13
+  },
+  {
+   "cc": "LK",
+   "name": "スリランカ",
+   "lat": 7.9,
+   "lon": 80.8,
+   "total": 16,
+   "ssh": 11,
+   "telnet": 5
+  },
+  {
+   "cc": "GT",
+   "name": "グアテマラ",
+   "lat": 15.5,
+   "lon": -90.3,
    "total": 16,
    "ssh": 4,
    "telnet": 12
+  },
+  {
+   "cc": "BF",
+   "name": "ブルキナファソ",
+   "lat": 12.2,
+   "lon": -1.7,
+   "total": 16,
+   "ssh": 2,
+   "telnet": 14
   },
   {
    "cc": "SY",
@@ -2771,31 +2534,40 @@ const SNAPSHOT = {
    "telnet": 14
   },
   {
-   "cc": "ML",
-   "name": "マリ",
-   "lat": 17.6,
-   "lon": -2.0,
+   "cc": "JM",
+   "name": "ジャマイカ",
+   "lat": 18.1,
+   "lon": -77.3,
    "total": 16,
    "ssh": 0,
    "telnet": 16
+  },
+  {
+   "cc": "SV",
+   "name": "エルサルバドル",
+   "lat": 13.8,
+   "lon": -88.9,
+   "total": 15,
+   "ssh": 1,
+   "telnet": 14
+  },
+  {
+   "cc": "ME",
+   "name": "モンテネグロ",
+   "lat": 42.7,
+   "lon": 19.4,
+   "total": 15,
+   "ssh": 0,
+   "telnet": 15
   },
   {
    "cc": "CY",
    "name": "キプロス",
    "lat": 35.0,
    "lon": 33.0,
-   "total": 15,
-   "ssh": 1,
-   "telnet": 14
-  },
-  {
-   "cc": "EE",
-   "name": "エストニア",
-   "lat": 58.6,
-   "lon": 25.0,
    "total": 14,
-   "ssh": 4,
-   "telnet": 10
+   "ssh": 2,
+   "telnet": 12
   },
   {
    "cc": "CI",
@@ -2803,8 +2575,26 @@ const SNAPSHOT = {
    "lat": 7.6,
    "lon": -5.6,
    "total": 13,
-   "ssh": 2,
-   "telnet": 11
+   "ssh": 3,
+   "telnet": 10
+  },
+  {
+   "cc": "TT",
+   "name": "トリニダード",
+   "lat": 10.7,
+   "lon": -61.3,
+   "total": 13,
+   "ssh": 0,
+   "telnet": 13
+  },
+  {
+   "cc": "EE",
+   "name": "エストニア",
+   "lat": 58.6,
+   "lon": 25.0,
+   "total": 12,
+   "ssh": 3,
+   "telnet": 9
   },
   {
    "cc": "AO",
@@ -2816,10 +2606,10 @@ const SNAPSHOT = {
    "telnet": 8
   },
   {
-   "cc": "TT",
-   "name": "トリニダード",
-   "lat": 10.7,
-   "lon": -61.3,
+   "cc": "ML",
+   "name": "マリ",
+   "lat": 17.6,
+   "lon": -2.0,
    "total": 12,
    "ssh": 0,
    "telnet": 12
@@ -2838,9 +2628,9 @@ const SNAPSHOT = {
    "name": "フィジー",
    "lat": -17.7,
    "lon": 178.1,
-   "total": 10,
+   "total": 11,
    "ssh": 0,
-   "telnet": 10
+   "telnet": 11
   },
   {
    "cc": "LU",
@@ -2856,9 +2646,18 @@ const SNAPSHOT = {
    "name": "ザンビア",
    "lat": -13.1,
    "lon": 27.8,
-   "total": 9,
+   "total": 8,
    "ssh": 2,
-   "telnet": 7
+   "telnet": 6
+  },
+  {
+   "cc": "TM",
+   "name": "トルクメニスタン",
+   "lat": 39.1,
+   "lon": 59.6,
+   "total": 6,
+   "ssh": 4,
+   "telnet": 2
   },
   {
    "cc": "LY",
@@ -2897,22 +2696,13 @@ const SNAPSHOT = {
    "telnet": 4
   },
   {
-   "cc": "MN",
-   "name": "モンゴル",
-   "lat": 46.9,
-   "lon": 103.8,
+   "cc": "IS",
+   "name": "アイスランド",
+   "lat": 65.0,
+   "lon": -18.7,
    "total": 5,
-   "ssh": 1,
-   "telnet": 4
-  },
-  {
-   "cc": "TM",
-   "name": "トルクメニスタン",
-   "lat": 39.1,
-   "lon": 59.6,
-   "total": 5,
-   "ssh": 4,
-   "telnet": 1
+   "ssh": 2,
+   "telnet": 3
   },
   {
    "cc": "LB",
@@ -2933,6 +2723,15 @@ const SNAPSHOT = {
    "telnet": 2
   },
   {
+   "cc": "BZ",
+   "name": "ベリーズ",
+   "lat": 17.2,
+   "lon": -88.7,
+   "total": 5,
+   "ssh": 0,
+   "telnet": 5
+  },
+  {
    "cc": "LA",
    "name": "ラオス",
    "lat": 19.9,
@@ -2942,40 +2741,22 @@ const SNAPSHOT = {
    "telnet": 1
   },
   {
-   "cc": "IS",
-   "name": "アイスランド",
-   "lat": 65.0,
-   "lon": -18.7,
+   "cc": "SC",
+   "name": "セーシェル",
+   "lat": -4.7,
+   "lon": 55.5,
    "total": 4,
    "ssh": 2,
    "telnet": 2
   },
   {
-   "cc": "BZ",
-   "name": "ベリーズ",
-   "lat": 17.2,
-   "lon": -88.7,
+   "cc": "MN",
+   "name": "モンゴル",
+   "lat": 46.9,
+   "lon": 103.8,
    "total": 4,
    "ssh": 0,
    "telnet": 4
-  },
-  {
-   "cc": "NI",
-   "name": "ニカラグア",
-   "lat": 12.9,
-   "lon": -85.0,
-   "total": 4,
-   "ssh": 0,
-   "telnet": 4
-  },
-  {
-   "cc": "SC",
-   "name": "セーシェル",
-   "lat": -4.7,
-   "lon": 55.5,
-   "total": 3,
-   "ssh": 2,
-   "telnet": 1
   },
   {
    "cc": "ZW",
@@ -2987,19 +2768,19 @@ const SNAPSHOT = {
    "telnet": 1
   },
   {
-   "cc": "BN",
-   "name": "ブルネイ",
-   "lat": 4.9,
-   "lon": 114.9,
+   "cc": "SR",
+   "name": "スリナム",
+   "lat": 3.9,
+   "lon": -56.0,
    "total": 3,
    "ssh": 0,
    "telnet": 3
   },
   {
-   "cc": "SR",
-   "name": "スリナム",
-   "lat": 3.9,
-   "lon": -56.0,
+   "cc": "NI",
+   "name": "ニカラグア",
+   "lat": 12.9,
+   "lon": -85.0,
    "total": 3,
    "ssh": 0,
    "telnet": 3
@@ -3014,19 +2795,19 @@ const SNAPSHOT = {
    "telnet": 0
   },
   {
-   "cc": "MG",
-   "name": "マダガスカル",
-   "lat": -19.0,
-   "lon": 46.9,
+   "cc": "BN",
+   "name": "ブルネイ",
+   "lat": 4.9,
+   "lon": 114.9,
    "total": 2,
    "ssh": 0,
    "telnet": 2
   },
   {
-   "cc": "SD",
-   "name": "スーダン",
-   "lat": 12.9,
-   "lon": 30.2,
+   "cc": "MV",
+   "name": "モルディブ",
+   "lat": 3.2,
+   "lon": 73.2,
    "total": 1,
    "ssh": 1,
    "telnet": 0
@@ -3059,19 +2840,19 @@ const SNAPSHOT = {
    "telnet": 1
   },
   {
-   "cc": "MV",
-   "name": "モルディブ",
-   "lat": 3.2,
-   "lon": 73.2,
+   "cc": "PG",
+   "name": "パプアニューギニア",
+   "lat": -6.3,
+   "lon": 147.0,
    "total": 1,
    "ssh": 0,
    "telnet": 1
   },
   {
-   "cc": "PG",
-   "name": "パプアニューギニア",
-   "lat": -6.3,
-   "lon": 147.0,
+   "cc": "MG",
+   "name": "マダガスカル",
+   "lat": -19.0,
+   "lon": 46.9,
    "total": 1,
    "ssh": 0,
    "telnet": 1
@@ -3084,9 +2865,9 @@ const SNAPSHOT = {
    "country": "パキスタン",
    "lat": 31.564,
    "lon": 74.341,
-   "total": 1889,
-   "ssh": 8,
-   "telnet": 1881
+   "total": 1896,
+   "ssh": 9,
+   "telnet": 1887
   },
   {
    "city": "カラチ",
@@ -3094,9 +2875,9 @@ const SNAPSHOT = {
    "country": "パキスタン",
    "lat": 24.879,
    "lon": 67.029,
-   "total": 849,
-   "ssh": 13,
-   "telnet": 836
+   "total": 853,
+   "ssh": 10,
+   "telnet": 843
   },
   {
    "city": "シンガポール",
@@ -3105,18 +2886,8 @@ const SNAPSHOT = {
    "lat": 1.293,
    "lon": 103.829,
    "total": 598,
-   "ssh": 512,
-   "telnet": 86
-  },
-  {
-   "city": "杭州市",
-   "cc": "CN",
-   "country": "中国",
-   "lat": 30.294,
-   "lon": 120.166,
-   "total": 447,
-   "ssh": 79,
-   "telnet": 368
+   "ssh": 503,
+   "telnet": 95
   },
   {
    "city": "広州",
@@ -3124,39 +2895,19 @@ const SNAPSHOT = {
    "country": "中国",
    "lat": 23.118,
    "lon": 113.254,
-   "total": 443,
-   "ssh": 208,
-   "telnet": 235
+   "total": 444,
+   "ssh": 217,
+   "telnet": 227
   },
   {
-   "city": "ブリュッセル",
-   "cc": "BE",
-   "country": "ベルギー",
-   "lat": 50.853,
-   "lon": 4.347,
-   "total": 379,
-   "ssh": 144,
-   "telnet": 235
-  },
-  {
-   "city": "キーウ",
-   "cc": "UA",
-   "country": "ウクライナ",
-   "lat": 50.458,
-   "lon": 30.53,
-   "total": 374,
-   "ssh": 5,
-   "telnet": 369
-  },
-  {
-   "city": "上海",
+   "city": "杭州市",
    "cc": "CN",
    "country": "中国",
-   "lat": 31.222,
-   "lon": 121.458,
-   "total": 368,
-   "ssh": 328,
-   "telnet": 40
+   "lat": 30.294,
+   "lon": 120.166,
+   "total": 441,
+   "ssh": 77,
+   "telnet": 364
   },
   {
    "city": "フランクフルト・アム・マイン",
@@ -3164,9 +2915,49 @@ const SNAPSHOT = {
    "country": "ドイツ",
    "lat": 50.116,
    "lon": 8.682,
-   "total": 352,
+   "total": 379,
    "ssh": 129,
-   "telnet": 223
+   "telnet": 250
+  },
+  {
+   "city": "キーウ",
+   "cc": "UA",
+   "country": "ウクライナ",
+   "lat": 50.458,
+   "lon": 30.53,
+   "total": 377,
+   "ssh": 5,
+   "telnet": 372
+  },
+  {
+   "city": "上海",
+   "cc": "CN",
+   "country": "中国",
+   "lat": 31.222,
+   "lon": 121.458,
+   "total": 370,
+   "ssh": 333,
+   "telnet": 37
+  },
+  {
+   "city": "ブリュッセル",
+   "cc": "BE",
+   "country": "ベルギー",
+   "lat": 50.853,
+   "lon": 4.347,
+   "total": 365,
+   "ssh": 139,
+   "telnet": 226
+  },
+  {
+   "city": "アッシュバーン",
+   "cc": "US",
+   "country": "アメリカ",
+   "lat": 39.045,
+   "lon": -77.494,
+   "total": 355,
+   "ssh": 119,
+   "telnet": 236
   },
   {
    "city": "タシュケント",
@@ -3174,9 +2965,9 @@ const SNAPSHOT = {
    "country": "ウズベキスタン",
    "lat": 41.262,
    "lon": 69.218,
-   "total": 347,
-   "ssh": 12,
-   "telnet": 335
+   "total": 345,
+   "ssh": 11,
+   "telnet": 334
   },
   {
    "city": "北京市",
@@ -3184,19 +2975,9 @@ const SNAPSHOT = {
    "country": "中国",
    "lat": 39.911,
    "lon": 116.395,
-   "total": 333,
-   "ssh": 242,
-   "telnet": 91
-  },
-  {
-   "city": "ハリコフ",
-   "cc": "UA",
-   "country": "ウクライナ",
-   "lat": 49.979,
-   "lon": 36.257,
-   "total": 305,
-   "ssh": 0,
-   "telnet": 305
+   "total": 320,
+   "ssh": 226,
+   "telnet": 94
   }
  ],
  "city_arcs": [
@@ -3206,9 +2987,9 @@ const SNAPSHOT = {
    "country": "パキスタン",
    "lat": 31.564,
    "lon": 74.341,
-   "total": 1889,
-   "ssh": 8,
-   "telnet": 1881
+   "total": 1896,
+   "ssh": 9,
+   "telnet": 1887
   },
   {
    "city": "カラチ",
@@ -3216,9 +2997,9 @@ const SNAPSHOT = {
    "country": "パキスタン",
    "lat": 24.879,
    "lon": 67.029,
-   "total": 849,
-   "ssh": 13,
-   "telnet": 836
+   "total": 853,
+   "ssh": 10,
+   "telnet": 843
   },
   {
    "city": "シンガポール",
@@ -3227,18 +3008,8 @@ const SNAPSHOT = {
    "lat": 1.293,
    "lon": 103.829,
    "total": 598,
-   "ssh": 512,
-   "telnet": 86
-  },
-  {
-   "city": "杭州市",
-   "cc": "CN",
-   "country": "中国",
-   "lat": 30.294,
-   "lon": 120.166,
-   "total": 447,
-   "ssh": 79,
-   "telnet": 368
+   "ssh": 503,
+   "telnet": 95
   },
   {
    "city": "広州",
@@ -3246,39 +3017,19 @@ const SNAPSHOT = {
    "country": "中国",
    "lat": 23.118,
    "lon": 113.254,
-   "total": 443,
-   "ssh": 208,
-   "telnet": 235
+   "total": 444,
+   "ssh": 217,
+   "telnet": 227
   },
   {
-   "city": "ブリュッセル",
-   "cc": "BE",
-   "country": "ベルギー",
-   "lat": 50.853,
-   "lon": 4.347,
-   "total": 379,
-   "ssh": 144,
-   "telnet": 235
-  },
-  {
-   "city": "キーウ",
-   "cc": "UA",
-   "country": "ウクライナ",
-   "lat": 50.458,
-   "lon": 30.53,
-   "total": 374,
-   "ssh": 5,
-   "telnet": 369
-  },
-  {
-   "city": "上海",
+   "city": "杭州市",
    "cc": "CN",
    "country": "中国",
-   "lat": 31.222,
-   "lon": 121.458,
-   "total": 368,
-   "ssh": 328,
-   "telnet": 40
+   "lat": 30.294,
+   "lon": 120.166,
+   "total": 441,
+   "ssh": 77,
+   "telnet": 364
   },
   {
    "city": "フランクフルト・アム・マイン",
@@ -3286,9 +3037,49 @@ const SNAPSHOT = {
    "country": "ドイツ",
    "lat": 50.116,
    "lon": 8.682,
-   "total": 352,
+   "total": 379,
    "ssh": 129,
-   "telnet": 223
+   "telnet": 250
+  },
+  {
+   "city": "キーウ",
+   "cc": "UA",
+   "country": "ウクライナ",
+   "lat": 50.458,
+   "lon": 30.53,
+   "total": 377,
+   "ssh": 5,
+   "telnet": 372
+  },
+  {
+   "city": "上海",
+   "cc": "CN",
+   "country": "中国",
+   "lat": 31.222,
+   "lon": 121.458,
+   "total": 370,
+   "ssh": 333,
+   "telnet": 37
+  },
+  {
+   "city": "ブリュッセル",
+   "cc": "BE",
+   "country": "ベルギー",
+   "lat": 50.853,
+   "lon": 4.347,
+   "total": 365,
+   "ssh": 139,
+   "telnet": 226
+  },
+  {
+   "city": "アッシュバーン",
+   "cc": "US",
+   "country": "アメリカ",
+   "lat": 39.045,
+   "lon": -77.494,
+   "total": 355,
+   "ssh": 119,
+   "telnet": 236
   },
   {
    "city": "タシュケント",
@@ -3296,9 +3087,9 @@ const SNAPSHOT = {
    "country": "ウズベキスタン",
    "lat": 41.262,
    "lon": 69.218,
-   "total": 347,
-   "ssh": 12,
-   "telnet": 335
+   "total": 345,
+   "ssh": 11,
+   "telnet": 334
   },
   {
    "city": "北京市",
@@ -3306,39 +3097,9 @@ const SNAPSHOT = {
    "country": "中国",
    "lat": 39.911,
    "lon": 116.395,
-   "total": 333,
-   "ssh": 242,
-   "telnet": 91
-  },
-  {
-   "city": "ハリコフ",
-   "cc": "UA",
-   "country": "ウクライナ",
-   "lat": 49.979,
-   "lon": 36.257,
-   "total": 305,
-   "ssh": 0,
-   "telnet": 305
-  },
-  {
-   "city": "オデッサ",
-   "cc": "UA",
-   "country": "ウクライナ",
-   "lat": 46.475,
-   "lon": 30.734,
-   "total": 297,
-   "ssh": 0,
-   "telnet": 297
-  },
-  {
-   "city": "Amusuterudamu",
-   "cc": "NL",
-   "country": "オランダ",
-   "lat": 52.36,
-   "lon": 4.917,
-   "total": 287,
-   "ssh": 242,
-   "telnet": 45
+   "total": 320,
+   "ssh": 226,
+   "telnet": 94
   },
   {
    "city": "香港",
@@ -3346,119 +3107,59 @@ const SNAPSHOT = {
    "country": "香港",
    "lat": 22.284,
    "lon": 114.176,
-   "total": 268,
-   "ssh": 251,
-   "telnet": 17
+   "total": 298,
+   "ssh": 280,
+   "telnet": 18
+  },
+  {
+   "city": "オデッサ",
+   "cc": "UA",
+   "country": "ウクライナ",
+   "lat": 46.475,
+   "lon": 30.734,
+   "total": 292,
+   "ssh": 0,
+   "telnet": 292
+  },
+  {
+   "city": "ハリコフ",
+   "cc": "UA",
+   "country": "ウクライナ",
+   "lat": 49.979,
+   "lon": 36.257,
+   "total": 289,
+   "ssh": 0,
+   "telnet": 289
+  },
+  {
+   "city": "サンパウロ",
+   "cc": "BR",
+   "country": "ブラジル",
+   "lat": -23.574,
+   "lon": -46.636,
+   "total": 285,
+   "ssh": 81,
+   "telnet": 204
+  },
+  {
+   "city": "Amusuterudamu",
+   "cc": "NL",
+   "country": "オランダ",
+   "lat": 52.36,
+   "lon": 4.917,
+   "total": 270,
+   "ssh": 228,
+   "telnet": 42
   },
   {
    "city": "クアラルンプール",
    "cc": "MY",
    "country": "マレーシア",
    "lat": 3.142,
-   "lon": 101.683,
-   "total": 264,
-   "ssh": 27,
-   "telnet": 237
-  },
-  {
-   "city": "台北市",
-   "cc": "TW",
-   "country": "台湾",
-   "lat": 25.053,
-   "lon": 121.526,
-   "total": 251,
-   "ssh": 34,
-   "telnet": 217
-  },
-  {
-   "city": "Bahawalpur",
-   "cc": "PK",
-   "country": "パキスタン",
-   "lat": 29.419,
-   "lon": 71.691,
-   "total": 248,
-   "ssh": 0,
-   "telnet": 248
-  },
-  {
-   "city": "モスクワ",
-   "cc": "RU",
-   "country": "ロシア",
-   "lat": 55.749,
-   "lon": 37.619,
-   "total": 244,
-   "ssh": 100,
-   "telnet": 144
-  },
-  {
-   "city": "サンパウロ",
-   "cc": "BR",
-   "country": "ブラジル",
-   "lat": -23.578,
-   "lon": -46.637,
-   "total": 244,
-   "ssh": 78,
-   "telnet": 166
-  },
-  {
-   "city": "バンコク",
-   "cc": "TH",
-   "country": "タイ",
-   "lat": 13.741,
-   "lon": 100.504,
-   "total": 242,
-   "ssh": 22,
-   "telnet": 220
-  },
-  {
-   "city": "アッシュバーン",
-   "cc": "US",
-   "country": "アメリカ",
-   "lat": 39.046,
-   "lon": -77.492,
-   "total": 237,
-   "ssh": 41,
-   "telnet": 196
-  },
-  {
-   "city": "ヴィーンヌィツャ",
-   "cc": "UA",
-   "country": "ウクライナ",
-   "lat": 49.233,
-   "lon": 28.482,
-   "total": 223,
-   "ssh": 2,
-   "telnet": 221
-  },
-  {
-   "city": "リヴィウ",
-   "cc": "UA",
-   "country": "ウクライナ",
-   "lat": 49.839,
-   "lon": 24.019,
-   "total": 209,
-   "ssh": 2,
-   "telnet": 207
-  },
-  {
-   "city": "シドニー",
-   "cc": "AU",
-   "country": "オーストラリア",
-   "lat": -33.871,
-   "lon": 151.129,
-   "total": 206,
-   "ssh": 23,
-   "telnet": 183
-  },
-  {
-   "city": "バクー",
-   "cc": "AZ",
-   "country": "アゼルバイジャン",
-   "lat": 40.377,
-   "lon": 49.888,
-   "total": 204,
-   "ssh": 8,
-   "telnet": 196
+   "lon": 101.684,
+   "total": 259,
+   "ssh": 30,
+   "telnet": 229
   },
   {
    "city": "シンフェロポリ",
@@ -3466,9 +3167,89 @@ const SNAPSHOT = {
    "country": "ウクライナ",
    "lat": 44.961,
    "lon": 34.105,
-   "total": 192,
+   "total": 250,
    "ssh": 1,
-   "telnet": 191
+   "telnet": 249
+  },
+  {
+   "city": "台北市",
+   "cc": "TW",
+   "country": "台湾",
+   "lat": 25.053,
+   "lon": 121.526,
+   "total": 249,
+   "ssh": 35,
+   "telnet": 214
+  },
+  {
+   "city": "モスクワ",
+   "cc": "RU",
+   "country": "ロシア",
+   "lat": 55.749,
+   "lon": 37.619,
+   "total": 245,
+   "ssh": 97,
+   "telnet": 148
+  },
+  {
+   "city": "Bahawalpur",
+   "cc": "PK",
+   "country": "パキスタン",
+   "lat": 29.419,
+   "lon": 71.691,
+   "total": 244,
+   "ssh": 0,
+   "telnet": 244
+  },
+  {
+   "city": "バンコク",
+   "cc": "TH",
+   "country": "タイ",
+   "lat": 13.742,
+   "lon": 100.505,
+   "total": 231,
+   "ssh": 22,
+   "telnet": 209
+  },
+  {
+   "city": "バクー",
+   "cc": "AZ",
+   "country": "アゼルバイジャン",
+   "lat": 40.377,
+   "lon": 49.888,
+   "total": 214,
+   "ssh": 8,
+   "telnet": 206
+  },
+  {
+   "city": "ヴィーンヌィツャ",
+   "cc": "UA",
+   "country": "ウクライナ",
+   "lat": 49.233,
+   "lon": 28.482,
+   "total": 214,
+   "ssh": 2,
+   "telnet": 212
+  },
+  {
+   "city": "シドニー",
+   "cc": "AU",
+   "country": "オーストラリア",
+   "lat": -33.873,
+   "lon": 151.136,
+   "total": 204,
+   "ssh": 29,
+   "telnet": 175
+  },
+  {
+   "city": "リヴィウ",
+   "cc": "UA",
+   "country": "ウクライナ",
+   "lat": 49.839,
+   "lon": 24.019,
+   "total": 203,
+   "ssh": 3,
+   "telnet": 200
   },
   {
    "city": "ロストフ・ナ・ドヌ",
@@ -3476,149 +3257,29 @@ const SNAPSHOT = {
    "country": "ロシア",
    "lat": 47.235,
    "lon": 39.713,
-   "total": 191,
+   "total": 197,
    "ssh": 2,
-   "telnet": 189
-  },
-  {
-   "city": "ブエノスアイレス",
-   "cc": "AR",
-   "country": "アルゼンチン",
-   "lat": -34.614,
-   "lon": -58.381,
-   "total": 180,
-   "ssh": 7,
-   "telnet": 173
+   "telnet": 195
   },
   {
    "city": "イスタンブール",
    "cc": "TR",
    "country": "トルコ",
-   "lat": 41.024,
-   "lon": 28.954,
-   "total": 179,
+   "lat": 41.025,
+   "lon": 28.955,
+   "total": 188,
    "ssh": 20,
-   "telnet": 159
-  },
-  {
-   "city": "ロサンゼルス",
-   "cc": "US",
-   "country": "アメリカ",
-   "lat": 34.05,
-   "lon": -118.251,
-   "total": 162,
-   "ssh": 94,
-   "telnet": 68
-  },
-  {
-   "city": "アテネ",
-   "cc": "GR",
-   "country": "ギリシャ",
-   "lat": 37.984,
-   "lon": 23.735,
-   "total": 157,
-   "ssh": 5,
-   "telnet": 152
-  },
-  {
-   "city": "ドニプロペトロウシク",
-   "cc": "UA",
-   "country": "ウクライナ",
-   "lat": 48.46,
-   "lon": 35.033,
-   "total": 157,
-   "ssh": 0,
-   "telnet": 157
-  },
-  {
-   "city": "ピッサヌロック",
-   "cc": "TH",
-   "country": "タイ",
-   "lat": 16.836,
-   "lon": 100.252,
-   "total": 156,
-   "ssh": 0,
-   "telnet": 156
-  },
-  {
-   "city": "ヨハネスブルグ",
-   "cc": "ZA",
-   "country": "南アフリカ",
-   "lat": -26.231,
-   "lon": 28.058,
-   "total": 155,
-   "ssh": 9,
-   "telnet": 146
-  },
-  {
-   "city": "チュメニ",
-   "cc": "RU",
-   "country": "ロシア",
-   "lat": 57.153,
-   "lon": 65.542,
-   "total": 154,
-   "ssh": 0,
-   "telnet": 154
-  },
-  {
-   "city": "North Bergen",
-   "cc": "US",
-   "country": "アメリカ",
-   "lat": 40.796,
-   "lon": -74.02,
-   "total": 147,
-   "ssh": 111,
-   "telnet": 36
-  },
-  {
-   "city": "ニューデリー",
-   "cc": "IN",
-   "country": "インド",
-   "lat": 28.633,
-   "lon": 77.22,
-   "total": 139,
-   "ssh": 50,
-   "telnet": 89
-  },
-  {
-   "city": "ニジニ・ノヴゴロド",
-   "cc": "RU",
-   "country": "ロシア",
-   "lat": 56.333,
-   "lon": 44.001,
-   "total": 133,
-   "ssh": 2,
-   "telnet": 131
-  },
-  {
-   "city": "台中市",
-   "cc": "TW",
-   "country": "台湾",
-   "lat": 24.144,
-   "lon": 120.684,
-   "total": 131,
-   "ssh": 3,
-   "telnet": 128
-  },
-  {
-   "city": "Shikarpur",
-   "cc": "PK",
-   "country": "パキスタン",
-   "lat": 27.906,
-   "lon": 68.518,
-   "total": 129,
-   "ssh": 0,
-   "telnet": 129
+   "telnet": 168
   },
   {
    "city": "ノヴォシビルスク",
    "cc": "RU",
    "country": "ロシア",
-   "lat": 55.027,
-   "lon": 82.952,
-   "total": 128,
+   "lat": 55.03,
+   "lon": 82.949,
+   "total": 185,
    "ssh": 3,
-   "telnet": 125
+   "telnet": 182
   },
   {
    "city": "ホーチミン市",
@@ -3626,18 +3287,128 @@ const SNAPSHOT = {
    "country": "ベトナム",
    "lat": 10.822,
    "lon": 106.626,
-   "total": 127,
-   "ssh": 65,
-   "telnet": 62
+   "total": 179,
+   "ssh": 112,
+   "telnet": 67
   },
   {
-   "city": "シアールコート",
+   "city": "ブエノスアイレス",
+   "cc": "AR",
+   "country": "アルゼンチン",
+   "lat": -34.614,
+   "lon": -58.381,
+   "total": 175,
+   "ssh": 7,
+   "telnet": 168
+  },
+  {
+   "city": "ドニプロペトロウシク",
+   "cc": "UA",
+   "country": "ウクライナ",
+   "lat": 48.46,
+   "lon": 35.033,
+   "total": 156,
+   "ssh": 0,
+   "telnet": 156
+  },
+  {
+   "city": "チュメニ",
+   "cc": "RU",
+   "country": "ロシア",
+   "lat": 57.153,
+   "lon": 65.542,
+   "total": 155,
+   "ssh": 0,
+   "telnet": 155
+  },
+  {
+   "city": "ロサンゼルス",
+   "cc": "US",
+   "country": "アメリカ",
+   "lat": 34.053,
+   "lon": -118.249,
+   "total": 152,
+   "ssh": 83,
+   "telnet": 69
+  },
+  {
+   "city": "サンタクララ",
+   "cc": "US",
+   "country": "アメリカ",
+   "lat": 37.362,
+   "lon": -121.96,
+   "total": 147,
+   "ssh": 80,
+   "telnet": 67
+  },
+  {
+   "city": "ヨハネスブルグ",
+   "cc": "ZA",
+   "country": "南アフリカ",
+   "lat": -26.231,
+   "lon": 28.058,
+   "total": 145,
+   "ssh": 9,
+   "telnet": 136
+  },
+  {
+   "city": "ニューデリー",
+   "cc": "IN",
+   "country": "インド",
+   "lat": 28.633,
+   "lon": 77.22,
+   "total": 144,
+   "ssh": 50,
+   "telnet": 94
+  },
+  {
+   "city": "アテネ",
+   "cc": "GR",
+   "country": "ギリシャ",
+   "lat": 37.984,
+   "lon": 23.735,
+   "total": 137,
+   "ssh": 5,
+   "telnet": 132
+  },
+  {
+   "city": "ニジニ・ノヴゴロド",
+   "cc": "RU",
+   "country": "ロシア",
+   "lat": 56.333,
+   "lon": 44.001,
+   "total": 137,
+   "ssh": 2,
+   "telnet": 135
+  },
+  {
+   "city": "ピッサヌロック",
+   "cc": "TH",
+   "country": "タイ",
+   "lat": 16.836,
+   "lon": 100.252,
+   "total": 135,
+   "ssh": 0,
+   "telnet": 135
+  },
+  {
+   "city": "Shikarpur",
    "cc": "PK",
    "country": "パキスタン",
-   "lat": 32.429,
-   "lon": 74.374,
-   "total": 123,
+   "lat": 27.906,
+   "lon": 68.518,
+   "total": 132,
    "ssh": 0,
+   "telnet": 132
+  },
+  {
+   "city": "台中市",
+   "cc": "TW",
+   "country": "台湾",
+   "lat": 24.144,
+   "lon": 120.684,
+   "total": 125,
+   "ssh": 2,
    "telnet": 123
   },
   {
@@ -3646,19 +3417,29 @@ const SNAPSHOT = {
    "country": "ロシア",
    "lat": 45.038,
    "lon": 38.976,
-   "total": 118,
+   "total": 120,
    "ssh": 0,
-   "telnet": 118
+   "telnet": 120
+  },
+  {
+   "city": "シアールコート",
+   "cc": "PK",
+   "country": "パキスタン",
+   "lat": 32.429,
+   "lon": 74.373,
+   "total": 120,
+   "ssh": 0,
+   "telnet": 120
   },
   {
    "city": "トロント",
    "cc": "CA",
    "country": "カナダ",
    "lat": 43.705,
-   "lon": -79.432,
-   "total": 114,
+   "lon": -79.435,
+   "total": 112,
    "ssh": 22,
-   "telnet": 92
+   "telnet": 90
   },
   {
    "city": "深セン市",
@@ -3667,8 +3448,8 @@ const SNAPSHOT = {
    "lat": 22.546,
    "lon": 114.068,
    "total": 110,
-   "ssh": 73,
-   "telnet": 37
+   "ssh": 72,
+   "telnet": 38
   },
   {
    "city": "テルアビブ",
@@ -3686,213 +3467,213 @@ const SNAPSHOT = {
    "country": "台湾",
    "lat": 25.069,
    "lon": 121.463,
-   "total": 108,
+   "total": 107,
    "ssh": 5,
-   "telnet": 103
+   "telnet": 102
   },
   {
-   "city": "サンタクララ",
-   "cc": "US",
-   "country": "アメリカ",
-   "lat": 37.365,
-   "lon": -121.96,
-   "total": 106,
-   "ssh": 54,
-   "telnet": 52
+   "city": "サンティアゴ",
+   "cc": "CL",
+   "country": "チリ",
+   "lat": -33.452,
+   "lon": -70.654,
+   "total": 103,
+   "ssh": 12,
+   "telnet": 91
   }
  ],
  "latest": [
   {
-   "time_jst": "12-07 17:00",
+   "time_jst": "12-08 10:00",
+   "proto": "Telnet",
+   "cc": "MX",
+   "country": "メキシコ",
+   "asname": "NA",
+   "ip_masked": "187.193.56.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "BR",
+   "country": "ブラジル",
+   "asname": "AS22689 - SERCOMTEL S/A TELE",
+   "ip_masked": "200.155.38.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "Telnet",
+   "cc": "CA",
+   "country": "カナダ",
+   "asname": "ROGERS-COMMUNICATIONS - Roge",
+   "ip_masked": "99.254.239.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "Telnet",
+   "cc": "BR",
+   "country": "ブラジル",
+   "asname": "AS263099 - STIW Sistema de T",
+   "ip_masked": "186.225.180.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
    "proto": "Telnet",
    "cc": "TW",
    "country": "台湾",
    "asname": "HINET - Data Communication B",
-   "ip_masked": "36.228.214.x"
+   "ip_masked": "59.127.189.x"
   },
   {
-   "time_jst": "12-07 17:00",
-   "proto": "Telnet",
-   "cc": "IR",
-   "country": "イラン",
-   "asname": "TCI Iran Telecommunication C",
-   "ip_masked": "37.255.203.x"
-  },
-  {
-   "time_jst": "12-07 17:00",
-   "proto": "Telnet",
-   "cc": "SG",
-   "country": "シンガポール",
-   "asname": "HWCLOUDS-AS-AP - HUAWEI CLOU",
-   "ip_masked": "188.239.19.x"
-  },
-  {
-   "time_jst": "12-07 16:59",
-   "proto": "Telnet",
-   "cc": "GR",
-   "country": "ギリシャ",
-   "asname": "OTENET-GR Ote SA (Hellenic T",
-   "ip_masked": "85.75.232.x"
-  },
-  {
-   "time_jst": "12-07 16:58",
-   "proto": "Telnet",
-   "cc": "CN",
-   "country": "中国",
-   "asname": "CHINANET-BACKBONE - No.31,Ji",
-   "ip_masked": "115.212.103.x"
-  },
-  {
-   "time_jst": "12-07 16:51",
-   "proto": "Telnet",
-   "cc": "CN",
-   "country": "中国",
-   "asname": "CHINA169-Backbone - CHINA UN",
-   "ip_masked": "42.177.15.x"
-  },
-  {
-   "time_jst": "12-07 16:48",
-   "proto": "Telnet",
-   "cc": "MY",
-   "country": "マレーシア",
-   "asname": "ALIBABA-CN-NET - Alibaba (US",
-   "ip_masked": "47.250.123.x"
-  },
-  {
-   "time_jst": "12-07 16:47",
-   "proto": "Telnet",
-   "cc": "IT",
-   "country": "イタリア",
-   "asname": "ASN-IBSNAZ Telecom Italia S.",
-   "ip_masked": "95.235.84.x"
-  },
-  {
-   "time_jst": "12-07 16:43",
-   "proto": "Telnet",
-   "cc": "MY",
-   "country": "マレーシア",
-   "asname": "TTSSB-MY - TM TECHNOLOGY SER",
-   "ip_masked": "60.49.63.x"
-  },
-  {
-   "time_jst": "12-07 16:41",
-   "proto": "Telnet",
-   "cc": "RU",
-   "country": "ロシア",
-   "asname": "TULA-AS JSC \"ER-Telecom Hold",
-   "ip_masked": "109.195.186.x"
-  },
-  {
-   "time_jst": "12-07 16:37",
-   "proto": "Telnet",
-   "cc": "TW",
-   "country": "台湾",
-   "asname": "HINET - Data Communication B",
-   "ip_masked": "36.230.94.x"
-  },
-  {
-   "time_jst": "12-07 16:37",
-   "proto": "Telnet",
-   "cc": "KR",
-   "country": "韓国",
-   "asname": "LGDACOM-KR - LG DACOM Corpor",
-   "ip_masked": "115.94.252.x"
-  },
-  {
-   "time_jst": "12-07 16:32",
-   "proto": "Telnet",
-   "cc": "US",
-   "country": "アメリカ",
-   "asname": "CABLE-NET-1 - Cablevision Sy",
-   "ip_masked": "69.113.215.x"
-  },
-  {
-   "time_jst": "12-07 16:29",
-   "proto": "Telnet",
-   "cc": "BR",
-   "country": "ブラジル",
-   "asname": "AS28198 - SEMPRE TELECOMUNIC",
-   "ip_masked": "179.125.99.x"
-  },
-  {
-   "time_jst": "12-07 16:28",
-   "proto": "Telnet",
-   "cc": "HK",
-   "country": "香港",
-   "asname": "ALIBABA-CN-NET - Alibaba (US",
-   "ip_masked": "47.238.92.x"
-  },
-  {
-   "time_jst": "12-07 16:27",
-   "proto": "Telnet",
-   "cc": "CN",
-   "country": "中国",
-   "asname": "CHINA169-Backbone - CHINA UN",
-   "ip_masked": "120.12.89.x"
-  },
-  {
-   "time_jst": "12-07 16:17",
-   "proto": "Telnet",
-   "cc": "BR",
-   "country": "ブラジル",
-   "asname": "AS263033 - LINKLI TELECOMUNI",
-   "ip_masked": "177.12.180.x"
-  },
-  {
-   "time_jst": "12-07 16:15",
-   "proto": "Telnet",
-   "cc": "VE",
-   "country": "ベネズエラ",
-   "asname": "AS27889 - Telecomunicaciones",
-   "ip_masked": "201.238.1.x"
-  },
-  {
-   "time_jst": "12-07 16:15",
-   "proto": "Telnet",
-   "cc": "PK",
-   "country": "パキスタン",
-   "asname": "CYBERNET-AP - Cyber Internet",
-   "ip_masked": "139.135.43.x"
-  },
-  {
-   "time_jst": "12-07 16:11",
-   "proto": "Telnet",
-   "cc": "RU",
-   "country": "ロシア",
-   "asname": "MTS MTS PJSC",
-   "ip_masked": "178.141.243.x"
-  },
-  {
-   "time_jst": "12-07 16:11",
-   "proto": "Telnet",
-   "cc": "TT",
-   "country": "トリニダード",
-   "asname": "AS27665 - Columbus Communica",
-   "ip_masked": "181.188.51.x"
-  },
-  {
-   "time_jst": "12-07 16:03",
-   "proto": "Telnet",
-   "cc": "CN",
-   "country": "中国",
-   "asname": "CHINANET-BACKBONE - No.31,Ji",
-   "ip_masked": "58.52.86.x"
-  },
-  {
-   "time_jst": "12-07 16:00",
-   "proto": "Telnet",
-   "cc": "US",
-   "country": "アメリカ",
-   "asname": "TWC-12271-NYC - Charter Comm",
-   "ip_masked": "72.229.228.x"
-  },
-  {
-   "time_jst": "12-07 15:59",
+   "time_jst": "12-08 09:59",
    "proto": "SSH",
    "cc": "NL",
    "country": "オランダ",
    "asname": "DIGITALOCEAN-ASN - DigitalOc",
-   "ip_masked": "159.223.226.x"
+   "ip_masked": "134.122.48.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "SG",
+   "country": "シンガポール",
+   "asname": "CAPL-AS-AP - Contabo Asia Pr",
+   "ip_masked": "194.233.74.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "AM",
+   "country": "アルメニア",
+   "asname": "GNC-ALFA GNC-Alfa CJSC",
+   "ip_masked": "195.250.72.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "ID",
+   "country": "インドネシア",
+   "asname": "IDNIC-IDCLOUDHOST-AS-ID - PT",
+   "ip_masked": "103.23.199.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "US",
+   "country": "アメリカ",
+   "asname": "AS-COLOCROSSING - HostPapa",
+   "ip_masked": "104.168.35.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "US",
+   "country": "アメリカ",
+   "asname": "DIGITALOCEAN-ASN - DigitalOc",
+   "ip_masked": "147.182.173.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "VN",
+   "country": "ベトナム",
+   "asname": "VNPT-AS-VN - VNPT Corp",
+   "ip_masked": "123.20.180.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "SE",
+   "country": "スウェーデン",
+   "asname": "BAHNHOF Bahnhof AB",
+   "ip_masked": "94.254.0.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "VN",
+   "country": "ベトナム",
+   "asname": "VIETEL-AS-AP - Viettel Group",
+   "ip_masked": "27.71.27.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "US",
+   "country": "アメリカ",
+   "asname": "SERVERPOINT - ServerPoint.co",
+   "ip_masked": "216.108.237.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "IN",
+   "country": "インド",
+   "asname": "BBIL-AP - BHARTI Airtel Ltd.",
+   "ip_masked": "125.17.108.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "ID",
+   "country": "インドネシア",
+   "asname": "INTERFAST-AS-ID - PT. Kreasi",
+   "ip_masked": "202.51.214.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "US",
+   "country": "アメリカ",
+   "asname": "ATT-MOBILITY-LLC-AS20057 - A",
+   "ip_masked": "166.170.48.x"
+  },
+  {
+   "time_jst": "12-08 09:59",
+   "proto": "SSH",
+   "cc": "GB",
+   "country": "イギリス",
+   "asname": "UNMANAGED-DEDICATED-SERVERS ",
+   "ip_masked": "193.46.255.x"
+  },
+  {
+   "time_jst": "12-08 09:58",
+   "proto": "SSH",
+   "cc": "HK",
+   "country": "香港",
+   "asname": "UCLOUD-HK-AS-AP - UCLOUD INF",
+   "ip_masked": "123.58.213.x"
+  },
+  {
+   "time_jst": "12-08 09:58",
+   "proto": "SSH",
+   "cc": "RU",
+   "country": "ロシア",
+   "asname": "ROSTELECOM-AS PJSC Rosteleco",
+   "ip_masked": "95.167.225.x"
+  },
+  {
+   "time_jst": "12-08 09:58",
+   "proto": "SSH",
+   "cc": "VN",
+   "country": "ベトナム",
+   "asname": "LANIT-AS-VN - Lanit Technolo",
+   "ip_masked": "103.153.68.x"
+  },
+  {
+   "time_jst": "12-08 09:58",
+   "proto": "Telnet",
+   "cc": "BR",
+   "country": "ブラジル",
+   "asname": "AS271070 - Ailson Tavares",
+   "ip_masked": "179.48.32.x"
+  },
+  {
+   "time_jst": "12-08 09:58",
+   "proto": "Telnet",
+   "cc": "BR",
+   "country": "ブラジル",
+   "asname": "AS262685 - ScherrerNet Infor",
+   "ip_masked": "187.120.43.x"
   }
  ],
  "japan": {
@@ -3901,14 +3682,8 @@ const SNAPSHOT = {
  }
 };
 const TRENDS = {
- "snapshot_count": 17,
+ "snapshot_count": 18,
  "daily_series": [
-  {
-   "date": "2026-11-24",
-   "records": 19037568,
-   "sources": 164026,
-   "targets": 1080
-  },
   {
    "date": "2026-11-25",
    "records": 18887151,
@@ -3977,101 +3752,113 @@ const TRENDS = {
   },
   {
    "date": "2026-12-06",
-   "records": 16635867,
-   "sources": 148810,
-   "targets": 743
+   "records": 16740786,
+   "sources": 149486,
+   "targets": 818
   },
   {
    "date": "2026-12-07",
-   "records": 1041334,
-   "sources": 33978,
-   "targets": 350
+   "records": 2872984,
+   "sources": 63199,
+   "targets": 525
+  },
+  {
+   "date": "2026-12-08",
+   "records": 3161,
+   "sources": 1335,
+   "targets": 1
   }
  ],
  "last_full_day": {
-  "date": "2026-12-06",
-  "records": 16635867,
-  "records_delta_pct": -4.6,
-  "sources": 148810,
-  "sources_delta_pct": -3.2
+  "date": "2026-12-07",
+  "records": 2872984,
+  "records_delta_pct": -82.8,
+  "sources": 63199,
+  "sources_delta_pct": -57.7
  },
  "prev_compare": {
-  "prev_at": "2026-12-07 05:28 JST",
-  "now_at": "2026-12-07 17:03 JST",
-  "total_delta": -1083,
+  "prev_at": "2026-12-07 17:03 JST",
+  "now_at": "2026-12-08 10:57 JST",
+  "total_delta": 141,
   "gains": [
+   {
+    "cc": "RU",
+    "name": "ロシア",
+    "delta": 142,
+    "now": 4419,
+    "before": 4277,
+    "pct": 3.3
+   },
+   {
+    "cc": "BR",
+    "name": "ブラジル",
+    "delta": 104,
+    "now": 2610,
+    "before": 2506,
+    "pct": 4.2
+   },
    {
     "cc": "VN",
     "name": "ベトナム",
-    "delta": 31,
-    "now": 532,
-    "before": 501,
-    "pct": 6.2
+    "delta": 69,
+    "now": 601,
+    "before": 532,
+    "pct": 13.0
    },
    {
-    "cc": "EC",
-    "name": "エクアドル",
-    "delta": 8,
-    "now": 184,
-    "before": 176,
-    "pct": 4.5
+    "cc": "IR",
+    "name": "イラン",
+    "delta": 68,
+    "now": 761,
+    "before": 693,
+    "pct": 9.8
    },
    {
-    "cc": "XK",
-    "name": "XK",
-    "delta": 6,
-    "now": 31,
-    "before": 25,
-    "pct": 24.0
-   },
-   {
-    "cc": "SG",
-    "name": "シンガポール",
-    "delta": 5,
-    "now": 784,
-    "before": 779,
-    "pct": 0.6
-   },
-   {
-    "cc": "ES",
-    "name": "スペイン",
-    "delta": 5,
-    "now": 351,
-    "before": 346,
-    "pct": 1.4
+    "cc": "IN",
+    "name": "インド",
+    "delta": 40,
+    "now": 1507,
+    "before": 1467,
+    "pct": 2.7
    }
   ],
   "drops": [
    {
-    "cc": "CN",
-    "name": "中国",
-    "delta": -161,
-    "now": 13209,
-    "before": 13370,
-    "pct": -1.2
-   },
-   {
     "cc": "US",
     "name": "アメリカ",
-    "delta": -159,
-    "now": 4279,
-    "before": 4438,
-    "pct": -3.6
+    "delta": -107,
+    "now": 4172,
+    "before": 4279,
+    "pct": -2.5
    },
    {
-    "cc": "UA",
-    "name": "ウクライナ",
-    "delta": -83,
-    "now": 3601,
-    "before": 3684,
-    "pct": -2.3
+    "cc": "CN",
+    "name": "中国",
+    "delta": -89,
+    "now": 13120,
+    "before": 13209,
+    "pct": -0.7
+   },
+   {
+    "cc": "TH",
+    "name": "タイ",
+    "delta": -59,
+    "now": 785,
+    "before": 844,
+    "pct": -7.0
    }
   ],
-  "new_countries": [],
+  "new_countries": [
+   {
+    "cc": "LC",
+    "name": "LC",
+    "total": 1
+   }
+  ],
   "gone_countries": [
    {
-    "cc": "VG",
-    "name": "VG",
+    "cc": "SD",
+    "name": "スーダン",
     "total": 1
    }
   ],
@@ -4079,85 +3866,60 @@ const TRENDS = {
    {
     "port": 22,
     "service": "SSH",
-    "kind": "rank",
-    "from": 2,
-    "to": 1
+    "kind": "rank_out",
+    "rank": 1
    },
    {
     "port": 23,
     "service": "Telnet",
-    "kind": "rank",
-    "from": 3,
-    "to": 2
+    "kind": "rank_out",
+    "rank": 2
    },
    {
     "port": 443,
     "service": "HTTPS",
-    "kind": "rank",
-    "from": 1,
-    "to": 3
+    "kind": "rank_out",
+    "rank": 3
    },
    {
     "port": 8080,
     "service": "HTTP-alt",
-    "kind": "rank",
-    "from": 7,
-    "to": 4
+    "kind": "rank_out",
+    "rank": 4
    },
    {
     "port": 2222,
     "service": "SSH-alt",
-    "kind": "rank",
-    "from": 4,
-    "to": 5
+    "kind": "rank_out",
+    "rank": 5
    },
    {
     "port": 8000,
     "service": "HTTP-alt",
-    "kind": "rank",
-    "from": 9,
-    "to": 6
+    "kind": "rank_out",
+    "rank": 6
    },
    {
     "port": 9000,
     "service": "HTTP-alt",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 7
    },
    {
     "port": 80,
     "service": "HTTP",
-    "kind": "rank",
-    "from": 5,
-    "to": 8
+    "kind": "rank_out",
+    "rank": 8
    },
    {
     "port": 7547,
     "service": "port 7547",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 9
    },
    {
     "port": 5555,
     "service": "port 5555",
-    "kind": "new_rank_in",
-    "rank": 10
-   },
-   {
-    "port": 16767,
-    "service": "port 16767",
-    "kind": "rank_out",
-    "rank": 6
-   },
-   {
-    "port": 2323,
-    "service": "port 2323",
-    "kind": "rank_out",
-    "rank": 8
-   },
-   {
-    "port": 137,
-    "service": "port 137",
     "kind": "rank_out",
     "rank": 10
    }
