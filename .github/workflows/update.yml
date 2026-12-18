@@ -56,5 +56,5 @@ jobs:
             echo "no changes"
           else
             git commit -m "自動更新 $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            git push || (git pull --rebase && git push)
           fi
