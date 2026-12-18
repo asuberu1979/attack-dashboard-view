@@ -20,6 +20,7 @@ import ipaddress
 import json
 import re
 import sys
+import time
 import urllib.request
 from collections import Counter, defaultdict
 from urllib.parse import unquote
@@ -131,27 +132,43 @@ def fetch_backfill():
     today = datetime.now(timezone.utc).date()
     start = today - timedelta(days=13)
     url = f"https://isc.sans.edu/api/dailysummary/{start.isoformat()}/{today.isoformat()}?json"
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        rows = json.loads(r.read().decode("utf-8"))
-    path = DATA / "dshield_daily_history.json"
-    merged = {}
-    if path.exists():
-        for row in json.loads(path.read_text()):
-            merged[row["date"]] = row
-    for row in rows:
-        merged[row["date"]] = {
-            "date": row["date"], "records": int(row["records"]),
-            "sources": int(row["sources"]), "targets": int(row["targets"]),
-        }
-    series = [merged[d] for d in sorted(merged)]
-    path.write_text(json.dumps(series, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"backfill daily: {len(series)} days")
+    rows = None
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            rows = json.loads(r.read().decode("utf-8"))
+        if not isinstance(rows, list):
+            raise ValueError("unexpected backfill shape")
+    except Exception as ex:
+        # 範囲APIがHTMLや空応答を返すことがある。既存の履歴を守り、全体を止めない
+        print(f"backfill daily: skipped ({ex}), kept previous history")
+    if rows is not None:
+        path = DATA / "dshield_daily_history.json"
+        merged = {}
+        if path.exists():
+            for row in json.loads(path.read_text()):
+                merged[row["date"]] = row
+        for row in rows:
+            merged[row["date"]] = {
+                "date": row["date"], "records": int(row["records"]),
+                "sources": int(row["sources"]), "targets": int(row["targets"]),
+            }
+        series = [merged[d] for d in sorted(merged)]
+        path.write_text(json.dumps(series, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"backfill daily: {len(series)} days")
     if not IP2COUNTRY_FILE.exists():
-        req = urllib.request.Request(IP2COUNTRY_URL, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=120) as r:
-            IP2COUNTRY_FILE.write_bytes(r.read())
-        print("fetched ip2country")
+        for attempt in (1, 2, 3):
+            try:
+                req = urllib.request.Request(IP2COUNTRY_URL, headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    IP2COUNTRY_FILE.write_bytes(r.read())
+                print("fetched ip2country")
+                break
+            except Exception as ex:
+                print(f"ip2country download attempt {attempt} failed: {ex}")
+                if attempt == 3:
+                    raise
+                time.sleep(10)
 
 
 _PRINTABLE = re.compile(r"[\x20-\x7e]{1,40}")
