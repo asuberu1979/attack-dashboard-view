@@ -1,5 +1,5 @@
 {
- "snapshot_count": 42,
+ "snapshot_count": 43,
  "daily_series": [
   {
    "date": "2026-12-07",
@@ -94,91 +94,79 @@
   "sources_delta_pct": -15.5
  },
  "prev_compare": {
-  "prev_at": "2026-12-20 13:56 JST",
-  "now_at": "2026-12-20 21:10 JST",
-  "total_delta": 155,
+  "prev_at": "2026-12-20 21:10 JST",
+  "now_at": "2026-12-21 02:19 JST",
+  "total_delta": -291,
   "gains": [
-   {
-    "cc": "RU",
-    "name": "ロシア",
-    "delta": 74,
-    "now": 4590,
-    "before": 4516,
-    "pct": 1.6
-   },
    {
     "cc": "US",
     "name": "アメリカ",
-    "delta": 35,
-    "now": 3562,
-    "before": 3527,
-    "pct": 1.0
-   },
-   {
-    "cc": "DE",
-    "name": "ドイツ",
-    "delta": 31,
-    "now": 895,
-    "before": 864,
-    "pct": 3.6
+    "delta": 58,
+    "now": 3620,
+    "before": 3562,
+    "pct": 1.6
    },
    {
     "cc": "CN",
     "name": "中国",
-    "delta": 28,
-    "now": 11960,
-    "before": 11932,
+    "delta": 29,
+    "now": 11989,
+    "before": 11960,
     "pct": 0.2
    },
    {
-    "cc": "ZA",
-    "name": "南アフリカ",
-    "delta": 19,
-    "now": 319,
-    "before": 300,
-    "pct": 6.3
+    "cc": "RU",
+    "name": "ロシア",
+    "delta": 28,
+    "now": 4618,
+    "before": 4590,
+    "pct": 0.6
+   },
+   {
+    "cc": "IN",
+    "name": "インド",
+    "delta": 17,
+    "now": 1996,
+    "before": 1979,
+    "pct": 0.9
+   },
+   {
+    "cc": "KR",
+    "name": "韓国",
+    "delta": 15,
+    "now": 934,
+    "before": 919,
+    "pct": 1.6
    }
   ],
   "drops": [
    {
-    "cc": "AR",
-    "name": "アルゼンチン",
-    "delta": -16,
-    "now": 969,
-    "before": 985,
-    "pct": -1.6
+    "cc": "CO",
+    "name": "コロンビア",
+    "delta": -366,
+    "now": 1067,
+    "before": 1433,
+    "pct": -25.5
    },
    {
-    "cc": "PK",
-    "name": "パキスタン",
+    "cc": "KG",
+    "name": "キルギス",
     "delta": -15,
-    "now": 4543,
-    "before": 4558,
-    "pct": -0.3
+    "now": 99,
+    "before": 114,
+    "pct": -13.2
    },
    {
-    "cc": "TW",
-    "name": "台湾",
-    "delta": -12,
-    "now": 732,
-    "before": 744,
-    "pct": -1.6
+    "cc": "CA",
+    "name": "カナダ",
+    "delta": -13,
+    "now": 471,
+    "before": 484,
+    "pct": -2.7
    }
   ],
-  "new_countries": [
-   {
-    "cc": "KY",
-    "name": "KY",
-    "total": 1
-   }
-  ],
-  "gone_countries": [
-   {
-    "cc": "VU",
-    "name": "VU",
-    "total": 1
-   }
-  ],
+  "new_countries": [],
+  "gone_countries": [],
   "port_changes": []
  }
 }
