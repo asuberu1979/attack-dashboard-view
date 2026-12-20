@@ -1,5 +1,5 @@
 {
- "snapshot_count": 43,
+ "snapshot_count": 44,
  "daily_series": [
   {
    "date": "2026-12-07",
@@ -94,75 +94,75 @@
   "sources_delta_pct": -15.5
  },
  "prev_compare": {
-  "prev_at": "2026-12-20 21:10 JST",
-  "now_at": "2026-12-21 02:19 JST",
-  "total_delta": -291,
+  "prev_at": "2026-12-21 02:19 JST",
+  "now_at": "2026-12-21 06:34 JST",
+  "total_delta": -5,
   "gains": [
-   {
-    "cc": "US",
-    "name": "アメリカ",
-    "delta": 58,
-    "now": 3620,
-    "before": 3562,
-    "pct": 1.6
-   },
    {
     "cc": "CN",
     "name": "中国",
     "delta": 29,
-    "now": 11989,
-    "before": 11960,
+    "now": 12018,
+    "before": 11989,
     "pct": 0.2
    },
    {
     "cc": "RU",
     "name": "ロシア",
-    "delta": 28,
-    "now": 4618,
-    "before": 4590,
-    "pct": 0.6
+    "delta": 18,
+    "now": 4636,
+    "before": 4618,
+    "pct": 0.4
    },
    {
-    "cc": "IN",
-    "name": "インド",
-    "delta": 17,
-    "now": 1996,
-    "before": 1979,
-    "pct": 0.9
-   },
-   {
-    "cc": "KR",
-    "name": "韓国",
-    "delta": 15,
-    "now": 934,
-    "before": 919,
-    "pct": 1.6
-   }
-  ],
-  "drops": [
-   {
-    "cc": "CO",
-    "name": "コロンビア",
-    "delta": -366,
-    "now": 1067,
-    "before": 1433,
-    "pct": -25.5
-   },
-   {
-    "cc": "KG",
-    "name": "キルギス",
-    "delta": -15,
-    "now": 99,
-    "before": 114,
-    "pct": -13.2
+    "cc": "US",
+    "name": "アメリカ",
+    "delta": 16,
+    "now": 3636,
+    "before": 3620,
+    "pct": 0.4
    },
    {
     "cc": "CA",
     "name": "カナダ",
-    "delta": -13,
-    "now": 471,
-    "before": 484,
-    "pct": -2.7
+    "delta": 12,
+    "now": 483,
+    "before": 471,
+    "pct": 2.5
+   },
+   {
+    "cc": "DE",
+    "name": "ドイツ",
+    "delta": 10,
+    "now": 918,
+    "before": 908,
+    "pct": 1.1
+   }
+  ],
+  "drops": [
+   {
+    "cc": "MZ",
+    "name": "モザンビーク",
+    "delta": -28,
+    "now": 470,
+    "before": 498,
+    "pct": -5.6
+   },
+   {
+    "cc": "BG",
+    "name": "ブルガリア",
+    "delta": -16,
+    "now": 191,
+    "before": 207,
+    "pct": -7.7
+   },
+   {
+    "cc": "UA",
+    "name": "ウクライナ",
+    "delta": -15,
+    "now": 3309,
+    "before": 3324,
+    "pct": -0.5
    }
   ],
   "new_countries": [],
