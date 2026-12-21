@@ -1,5 +1,5 @@
 {
- "snapshot_count": 45,
+ "snapshot_count": 46,
  "daily_series": [
   {
    "date": "2026-12-08",
@@ -88,81 +88,81 @@
   "sources_delta_pct": -2.6
  },
  "prev_compare": {
-  "prev_at": "2026-12-21 06:34 JST",
-  "now_at": "2026-12-21 14:35 JST",
-  "total_delta": -390,
+  "prev_at": "2026-12-21 14:35 JST",
+  "now_at": "2026-12-22 00:12 JST",
+  "total_delta": 43,
   "gains": [
    {
-    "cc": "KG",
-    "name": "キルギス",
-    "delta": 26,
-    "now": 127,
-    "before": 101,
-    "pct": 25.7
+    "cc": "IN",
+    "name": "インド",
+    "delta": 52,
+    "now": 2025,
+    "before": 1973,
+    "pct": 2.6
    },
    {
-    "cc": "NL",
-    "name": "オランダ",
-    "delta": 15,
-    "now": 750,
-    "before": 735,
-    "pct": 2.0
+    "cc": "US",
+    "name": "アメリカ",
+    "delta": 50,
+    "now": 3674,
+    "before": 3624,
+    "pct": 1.4
    },
    {
-    "cc": "BE",
-    "name": "ベルギー",
-    "delta": 15,
-    "now": 296,
-    "before": 281,
-    "pct": 5.3
+    "cc": "CN",
+    "name": "中国",
+    "delta": 28,
+    "now": 11984,
+    "before": 11956,
+    "pct": 0.2
    },
    {
-    "cc": "PR",
-    "name": "PR",
-    "delta": 8,
-    "now": 88,
-    "before": 80,
-    "pct": 10.0
+    "cc": "HK",
+    "name": "香港",
+    "delta": 24,
+    "now": 679,
+    "before": 655,
+    "pct": 3.7
    },
    {
-    "cc": "MX",
-    "name": "メキシコ",
-    "delta": 6,
-    "now": 479,
-    "before": 473,
-    "pct": 1.3
+    "cc": "IR",
+    "name": "イラン",
+    "delta": 18,
+    "now": 690,
+    "before": 672,
+    "pct": 2.7
    }
   ],
   "drops": [
    {
-    "cc": "CN",
-    "name": "中国",
-    "delta": -62,
-    "now": 11956,
-    "before": 12018,
-    "pct": -0.5
-   },
-   {
-    "cc": "RU",
-    "name": "ロシア",
-    "delta": -56,
-    "now": 4580,
-    "before": 4636,
-    "pct": -1.2
-   },
-   {
     "cc": "BR",
     "name": "ブラジル",
-    "delta": -35,
-    "now": 2419,
-    "before": 2454,
-    "pct": -1.4
+    "delta": -27,
+    "now": 2392,
+    "before": 2419,
+    "pct": -1.1
+   },
+   {
+    "cc": "UA",
+    "name": "ウクライナ",
+    "delta": -24,
+    "now": 3254,
+    "before": 3278,
+    "pct": -0.7
+   },
+   {
+    "cc": "KG",
+    "name": "キルギス",
+    "delta": -19,
+    "now": 108,
+    "before": 127,
+    "pct": -15.0
    }
   ],
   "new_countries": [
    {
-    "cc": "BM",
-    "name": "BM",
+    "cc": "PG",
+    "name": "パプアニューギニア",
     "total": 1
    }
   ],
