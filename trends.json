@@ -1,5 +1,5 @@
 {
- "snapshot_count": 48,
+ "snapshot_count": 49,
  "daily_series": [
   {
    "date": "2026-12-09",
@@ -75,158 +75,118 @@
   },
   {
    "date": "2026-12-21",
-   "records": 18458992,
-   "sources": 175764,
-   "targets": 997
+   "records": 19455629,
+   "sources": 176352,
+   "targets": 1002
   },
   {
    "date": "2026-12-22",
-   "records": 2157346,
-   "sources": 60206,
-   "targets": 376
+   "records": 8513530,
+   "sources": 112241,
+   "targets": 472
   }
  ],
  "last_full_day": {
   "date": "2026-12-21",
-  "records": 18458992,
-  "records_delta_pct": -1.1,
-  "sources": 175764,
-  "sources_delta_pct": -23.4
+  "records": 19455629,
+  "records_delta_pct": 4.3,
+  "sources": 176352,
+  "sources_delta_pct": -23.2
  },
  "prev_compare": {
-  "prev_at": "2026-12-22 09:31 JST",
-  "now_at": "2026-12-22 22:57 JST",
-  "total_delta": 266,
+  "prev_at": "2026-12-22 22:57 JST",
+  "now_at": "2026-12-23 08:03 JST",
+  "total_delta": 370,
   "gains": [
-   {
-    "cc": "IN",
-    "name": "インド",
-    "delta": 107,
-    "now": 2152,
-    "before": 2045,
-    "pct": 5.2
-   },
    {
     "cc": "KR",
     "name": "韓国",
-    "delta": 50,
-    "now": 987,
-    "before": 937,
-    "pct": 5.3
+    "delta": 107,
+    "now": 1094,
+    "before": 987,
+    "pct": 10.8
    },
    {
-    "cc": "RU",
-    "name": "ロシア",
-    "delta": 33,
-    "now": 4657,
-    "before": 4624,
-    "pct": 0.7
-   },
-   {
-    "cc": "KG",
-    "name": "キルギス",
-    "delta": 32,
-    "now": 119,
-    "before": 87,
-    "pct": 36.8
-   },
-   {
-    "cc": "AU",
-    "name": "オーストラリア",
-    "delta": 18,
-    "now": 193,
-    "before": 175,
-    "pct": 10.3
-   }
-  ],
-  "drops": [
-   {
-    "cc": "CN",
-    "name": "中国",
-    "delta": -45,
-    "now": 11899,
-    "before": 11944,
-    "pct": -0.4
-   },
-   {
-    "cc": "GB",
-    "name": "イギリス",
-    "delta": -23,
-    "now": 848,
-    "before": 871,
-    "pct": -2.6
+    "cc": "IN",
+    "name": "インド",
+    "delta": 68,
+    "now": 2220,
+    "before": 2152,
+    "pct": 3.2
    },
    {
     "cc": "US",
     "name": "アメリカ",
-    "delta": -12,
-    "now": 3474,
-    "before": 3486,
-    "pct": -0.3
+    "delta": 55,
+    "now": 3529,
+    "before": 3474,
+    "pct": 1.6
+   },
+   {
+    "cc": "CN",
+    "name": "中国",
+    "delta": 38,
+    "now": 11937,
+    "before": 11899,
+    "pct": 0.3
+   },
+   {
+    "cc": "AU",
+    "name": "オーストラリア",
+    "delta": 31,
+    "now": 224,
+    "before": 193,
+    "pct": 16.1
    }
   ],
-  "new_countries": [],
+  "drops": [
+   {
+    "cc": "RU",
+    "name": "ロシア",
+    "delta": -15,
+    "now": 4642,
+    "before": 4657,
+    "pct": -0.3
+   },
+   {
+    "cc": "UA",
+    "name": "ウクライナ",
+    "delta": -12,
+    "now": 3284,
+    "before": 3296,
+    "pct": -0.4
+   },
+   {
+    "cc": "MZ",
+    "name": "モザンビーク",
+    "delta": -11,
+    "now": 439,
+    "before": 450,
+    "pct": -2.4
+   }
+  ],
+  "new_countries": [
+   {
+    "cc": "PW",
+    "name": "PW",
+    "total": 1
+   }
+  ],
   "gone_countries": [],
   "port_changes": [
    {
-    "port": 443,
-    "service": "HTTPS",
-    "kind": "new_rank_in",
-    "rank": 1
-   },
-   {
-    "port": 80,
-    "service": "HTTP",
-    "kind": "new_rank_in",
-    "rank": 2
-   },
-   {
-    "port": 22,
-    "service": "SSH",
-    "kind": "new_rank_in",
-    "rank": 3
-   },
-   {
-    "port": 23,
-    "service": "Telnet",
-    "kind": "new_rank_in",
-    "rank": 4
-   },
-   {
-    "port": 2222,
-    "service": "SSH-alt",
-    "kind": "new_rank_in",
-    "rank": 5
+    "port": 8443,
+    "service": "port 8443",
+    "kind": "rank",
+    "from": 7,
+    "to": 6
    },
    {
     "port": 16767,
     "service": "port 16767",
-    "kind": "new_rank_in",
-    "rank": 6
-   },
-   {
-    "port": 8443,
-    "service": "port 8443",
-    "kind": "new_rank_in",
-    "rank": 7
-   },
-   {
-    "port": 6881,
-    "service": "port 6881",
-    "kind": "new_rank_in",
-    "rank": 8
-   },
-   {
-    "port": 137,
-    "service": "port 137",
-    "kind": "new_rank_in",
-    "rank": 9
-   },
-   {
-    "port": 8080,
-    "service": "HTTP-alt",
-    "kind": "new_rank_in",
-    "rank": 10
+    "kind": "rank",
+    "from": 6,
+    "to": 7
    }
   ]
  }
