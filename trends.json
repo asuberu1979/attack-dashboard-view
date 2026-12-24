@@ -1,5 +1,5 @@
 {
- "snapshot_count": 53,
+ "snapshot_count": 54,
  "daily_series": [
   {
    "date": "2026-12-11",
@@ -69,165 +69,116 @@
   },
   {
    "date": "2026-12-22",
-   "records": 21180287,
-   "sources": 182764,
+   "records": 21229718,
+   "sources": 182810,
    "targets": 1044
   },
   {
    "date": "2026-12-23",
-   "records": 10575752,
-   "sources": 140741,
-   "targets": 479
+   "records": 16622005,
+   "sources": 180274,
+   "targets": 501
+  },
+  {
+   "date": "2026-12-24",
+   "records": 6577,
+   "sources": 2401,
+   "targets": 1
   }
  ],
  "last_full_day": {
-  "date": "2026-12-22",
-  "records": 21180287,
-  "records_delta_pct": 8.5,
-  "sources": 182764,
-  "sources_delta_pct": 3.5
+  "date": "2026-12-23",
+  "records": 16622005,
+  "records_delta_pct": -21.7,
+  "sources": 180274,
+  "sources_delta_pct": -1.4
  },
  "prev_compare": {
-  "prev_at": "2026-12-24 07:54 JST",
-  "now_at": "2026-12-24 14:59 JST",
-  "total_delta": -413,
+  "prev_at": "2026-12-24 14:59 JST",
+  "now_at": "2026-12-24 22:49 JST",
+  "total_delta": -79,
   "gains": [
-   {
-    "cc": "BE",
-    "name": "ベルギー",
-    "delta": 19,
-    "now": 301,
-    "before": 282,
-    "pct": 6.7
-   },
    {
     "cc": "KR",
     "name": "韓国",
-    "delta": 6,
-    "now": 1228,
-    "before": 1222,
+    "delta": 50,
+    "now": 1278,
+    "before": 1228,
+    "pct": 4.1
+   },
+   {
+    "cc": "RU",
+    "name": "ロシア",
+    "delta": 21,
+    "now": 4638,
+    "before": 4617,
     "pct": 0.5
+   },
+   {
+    "cc": "US",
+    "name": "アメリカ",
+    "delta": 20,
+    "now": 3249,
+    "before": 3229,
+    "pct": 0.6
    },
    {
     "cc": "NL",
     "name": "オランダ",
-    "delta": 6,
-    "now": 730,
-    "before": 724,
-    "pct": 0.8
+    "delta": 18,
+    "now": 748,
+    "before": 730,
+    "pct": 2.5
    },
    {
-    "cc": "EG",
-    "name": "エジプト",
-    "delta": 6,
-    "now": 319,
-    "before": 313,
-    "pct": 1.9
-   },
-   {
-    "cc": "VN",
-    "name": "ベトナム",
-    "delta": 5,
-    "now": 487,
-    "before": 482,
-    "pct": 1.0
+    "cc": "UA",
+    "name": "ウクライナ",
+    "delta": 17,
+    "now": 3323,
+    "before": 3306,
+    "pct": 0.5
    }
   ],
   "drops": [
    {
-    "cc": "CN",
-    "name": "中国",
-    "delta": -78,
-    "now": 11800,
-    "before": 11878,
-    "pct": -0.7
+    "cc": "MZ",
+    "name": "モザンビーク",
+    "delta": -57,
+    "now": 302,
+    "before": 359,
+    "pct": -15.9
    },
    {
     "cc": "IN",
     "name": "インド",
-    "delta": -53,
-    "now": 2180,
-    "before": 2233,
-    "pct": -2.4
+    "delta": -44,
+    "now": 2136,
+    "before": 2180,
+    "pct": -2.0
    },
    {
     "cc": "TR",
     "name": "トルコ",
-    "delta": -40,
-    "now": 334,
-    "before": 374,
-    "pct": -10.7
+    "delta": -30,
+    "now": 304,
+    "before": 334,
+    "pct": -9.0
    }
   ],
   "new_countries": [
    {
-    "cc": "LC",
-    "name": "LC",
+    "cc": "GN",
+    "name": "GN",
     "total": 1
    }
   ],
-  "gone_countries": [],
-  "port_changes": [
+  "gone_countries": [
    {
-    "port": 443,
-    "service": "HTTPS",
-    "kind": "rank_out",
-    "rank": 1
-   },
-   {
-    "port": 80,
-    "service": "HTTP",
-    "kind": "rank_out",
-    "rank": 2
-   },
-   {
-    "port": 23,
-    "service": "Telnet",
-    "kind": "rank_out",
-    "rank": 3
-   },
-   {
-    "port": 22,
-    "service": "SSH",
-    "kind": "rank_out",
-    "rank": 4
-   },
-   {
-    "port": 2222,
-    "service": "SSH-alt",
-    "kind": "rank_out",
-    "rank": 5
-   },
-   {
-    "port": 2323,
-    "service": "port 2323",
-    "kind": "rank_out",
-    "rank": 6
-   },
-   {
-    "port": 16767,
-    "service": "port 16767",
-    "kind": "rank_out",
-    "rank": 7
-   },
-   {
-    "port": 7680,
-    "service": "port 7680",
-    "kind": "rank_out",
-    "rank": 8
-   },
-   {
-    "port": 8080,
-    "service": "HTTP-alt",
-    "kind": "rank_out",
-    "rank": 9
-   },
-   {
-    "port": 137,
-    "service": "port 137",
-    "kind": "rank_out",
-    "rank": 10
+    "cc": "VI",
+    "name": "VI",
+    "total": 1
    }
-  ]
+  ],
+  "port_changes": []
  }
 }
