@@ -1,12 +1,6 @@
 {
- "snapshot_count": 52,
+ "snapshot_count": 53,
  "daily_series": [
-  {
-   "date": "2026-12-10",
-   "records": 17863850,
-   "sources": 183913,
-   "targets": 1193
-  },
   {
    "date": "2026-12-11",
    "records": 17144020,
@@ -94,149 +88,144 @@
   "sources_delta_pct": 3.5
  },
  "prev_compare": {
-  "prev_at": "2026-12-23 22:44 JST",
-  "now_at": "2026-12-24 07:54 JST",
-  "total_delta": -428,
+  "prev_at": "2026-12-24 07:54 JST",
+  "now_at": "2026-12-24 14:59 JST",
+  "total_delta": -413,
   "gains": [
+   {
+    "cc": "BE",
+    "name": "ベルギー",
+    "delta": 19,
+    "now": 301,
+    "before": 282,
+    "pct": 6.7
+   },
    {
     "cc": "KR",
     "name": "韓国",
-    "delta": 52,
-    "now": 1222,
-    "before": 1170,
-    "pct": 4.4
-   },
-   {
-    "cc": "UA",
-    "name": "ウクライナ",
-    "delta": 36,
-    "now": 3316,
-    "before": 3280,
-    "pct": 1.1
-   },
-   {
-    "cc": "RU",
-    "name": "ロシア",
-    "delta": 21,
-    "now": 4641,
-    "before": 4620,
+    "delta": 6,
+    "now": 1228,
+    "before": 1222,
     "pct": 0.5
-   },
-   {
-    "cc": "MY",
-    "name": "マレーシア",
-    "delta": 16,
-    "now": 613,
-    "before": 597,
-    "pct": 2.7
    },
    {
     "cc": "NL",
     "name": "オランダ",
-    "delta": 8,
-    "now": 724,
-    "before": 716,
-    "pct": 1.1
+    "delta": 6,
+    "now": 730,
+    "before": 724,
+    "pct": 0.8
+   },
+   {
+    "cc": "EG",
+    "name": "エジプト",
+    "delta": 6,
+    "now": 319,
+    "before": 313,
+    "pct": 1.9
+   },
+   {
+    "cc": "VN",
+    "name": "ベトナム",
+    "delta": 5,
+    "now": 487,
+    "before": 482,
+    "pct": 1.0
    }
   ],
   "drops": [
    {
-    "cc": "US",
-    "name": "アメリカ",
-    "delta": -295,
-    "now": 3239,
-    "before": 3534,
-    "pct": -8.3
+    "cc": "CN",
+    "name": "中国",
+    "delta": -78,
+    "now": 11800,
+    "before": 11878,
+    "pct": -0.7
    },
    {
-    "cc": "MZ",
-    "name": "モザンビーク",
-    "delta": -38,
-    "now": 388,
-    "before": 426,
-    "pct": -8.9
+    "cc": "IN",
+    "name": "インド",
+    "delta": -53,
+    "now": 2180,
+    "before": 2233,
+    "pct": -2.4
    },
    {
-    "cc": "GB",
-    "name": "イギリス",
-    "delta": -30,
-    "now": 813,
-    "before": 843,
-    "pct": -3.6
+    "cc": "TR",
+    "name": "トルコ",
+    "delta": -40,
+    "now": 334,
+    "before": 374,
+    "pct": -10.7
    }
   ],
-  "new_countries": [],
-  "gone_countries": [
+  "new_countries": [
    {
-    "cc": "TL",
-    "name": "東ティモール",
-    "total": 1
-   },
-   {
-    "cc": "MW",
-    "name": "MW",
+    "cc": "LC",
+    "name": "LC",
     "total": 1
    }
   ],
+  "gone_countries": [],
   "port_changes": [
    {
     "port": 443,
     "service": "HTTPS",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 1
    },
    {
     "port": 80,
     "service": "HTTP",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 2
    },
    {
     "port": 23,
     "service": "Telnet",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 3
    },
    {
     "port": 22,
     "service": "SSH",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 4
    },
    {
     "port": 2222,
     "service": "SSH-alt",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 5
    },
    {
     "port": 2323,
     "service": "port 2323",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 6
    },
    {
     "port": 16767,
     "service": "port 16767",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 7
    },
    {
     "port": 7680,
     "service": "port 7680",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 8
    },
    {
     "port": 8080,
     "service": "HTTP-alt",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 9
    },
    {
     "port": 137,
     "service": "port 137",
-    "kind": "new_rank_in",
+    "kind": "rank_out",
     "rank": 10
    }
   ]
