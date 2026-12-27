@@ -1,5 +1,5 @@
 {
- "snapshot_count": 63,
+ "snapshot_count": 64,
  "daily_series": [
   {
    "date": "2026-12-14",
@@ -94,146 +94,85 @@
   "sources_delta_pct": -2.2
  },
  "prev_compare": {
-  "prev_at": "2026-12-27 14:41 JST",
-  "now_at": "2026-12-27 22:12 JST",
-  "total_delta": 65,
+  "prev_at": "2026-12-27 22:12 JST",
+  "now_at": "2026-12-28 07:14 JST",
+  "total_delta": 141,
   "gains": [
-   {
-    "cc": "BR",
-    "name": "ブラジル",
-    "delta": 46,
-    "now": 2019,
-    "before": 1973,
-    "pct": 2.3
-   },
-   {
-    "cc": "IN",
-    "name": "インド",
-    "delta": 30,
-    "now": 1897,
-    "before": 1867,
-    "pct": 1.6
-   },
    {
     "cc": "KR",
     "name": "韓国",
-    "delta": 27,
-    "now": 1353,
-    "before": 1326,
-    "pct": 2.0
+    "delta": 54,
+    "now": 1407,
+    "before": 1353,
+    "pct": 4.0
    },
    {
     "cc": "PK",
     "name": "パキスタン",
-    "delta": 26,
-    "now": 4463,
-    "before": 4437,
-    "pct": 0.6
+    "delta": 32,
+    "now": 4495,
+    "before": 4463,
+    "pct": 0.7
    },
    {
-    "cc": "UA",
-    "name": "ウクライナ",
-    "delta": 18,
-    "now": 3292,
-    "before": 3274,
-    "pct": 0.5
+    "cc": "HK",
+    "name": "香港",
+    "delta": 31,
+    "now": 589,
+    "before": 558,
+    "pct": 5.6
+   },
+   {
+    "cc": "AR",
+    "name": "アルゼンチン",
+    "delta": 21,
+    "now": 763,
+    "before": 742,
+    "pct": 2.8
+   },
+   {
+    "cc": "AU",
+    "name": "オーストラリア",
+    "delta": 16,
+    "now": 276,
+    "before": 260,
+    "pct": 6.2
    }
   ],
   "drops": [
    {
     "cc": "CN",
     "name": "中国",
-    "delta": -38,
-    "now": 11129,
-    "before": 11167,
-    "pct": -0.3
+    "delta": -77,
+    "now": 11052,
+    "before": 11129,
+    "pct": -0.7
    },
    {
-    "cc": "RU",
-    "name": "ロシア",
-    "delta": -33,
-    "now": 4567,
-    "before": 4600,
-    "pct": -0.7
+    "cc": "AZ",
+    "name": "アゼルバイジャン",
+    "delta": -24,
+    "now": 265,
+    "before": 289,
+    "pct": -8.3
    },
    {
     "cc": "SG",
     "name": "シンガポール",
-    "delta": -16,
-    "now": 660,
-    "before": 676,
-    "pct": -2.4
+    "delta": -18,
+    "now": 642,
+    "before": 660,
+    "pct": -2.7
    }
   ],
-  "new_countries": [],
-  "gone_countries": [
+  "new_countries": [
    {
-    "cc": "LR",
-    "name": "LR",
-    "total": 2
+    "cc": "SR",
+    "name": "スリナム",
+    "total": 1
    }
   ],
-  "port_changes": [
-   {
-    "port": 443,
-    "service": "HTTPS",
-    "kind": "new_rank_in",
-    "rank": 1
-   },
-   {
-    "port": 2222,
-    "service": "SSH-alt",
-    "kind": "new_rank_in",
-    "rank": 2
-   },
-   {
-    "port": 80,
-    "service": "HTTP",
-    "kind": "new_rank_in",
-    "rank": 3
-   },
-   {
-    "port": 22,
-    "service": "SSH",
-    "kind": "new_rank_in",
-    "rank": 4
-   },
-   {
-    "port": 23,
-    "service": "Telnet",
-    "kind": "new_rank_in",
-    "rank": 5
-   },
-   {
-    "port": 51413,
-    "service": "port 51413",
-    "kind": "new_rank_in",
-    "rank": 6
-   },
-   {
-    "port": 7680,
-    "service": "port 7680",
-    "kind": "new_rank_in",
-    "rank": 7
-   },
-   {
-    "port": 6881,
-    "service": "port 6881",
-    "kind": "new_rank_in",
-    "rank": 8
-   },
-   {
-    "port": 137,
-    "service": "port 137",
-    "kind": "new_rank_in",
-    "rank": 9
-   },
-   {
-    "port": 8080,
-    "service": "HTTP-alt",
-    "kind": "new_rank_in",
-    "rank": 10
-   }
-  ]
+  "gone_countries": [],
+  "port_changes": []
  }
 }
