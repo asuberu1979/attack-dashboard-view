@@ -1,5 +1,5 @@
 {
- "snapshot_count": 65,
+ "snapshot_count": 66,
  "daily_series": [
   {
    "date": "2026-12-15",
@@ -69,159 +69,131 @@
   },
   {
    "date": "2026-12-26",
-   "records": 21486027,
-   "sources": 173435,
+   "records": 21577438,
+   "sources": 173688,
    "targets": 673
   },
   {
    "date": "2026-12-27",
-   "records": 7014142,
-   "sources": 96494,
-   "targets": 456
+   "records": 14468484,
+   "sources": 149167,
+   "targets": 510
+  },
+  {
+   "date": "2026-12-28",
+   "records": 6342,
+   "sources": 2498,
+   "targets": 1
   }
  ],
  "last_full_day": {
-  "date": "2026-12-26",
-  "records": 21486027,
-  "records_delta_pct": 3.3,
-  "sources": 173435,
-  "sources_delta_pct": -1.8
+  "date": "2026-12-27",
+  "records": 14468484,
+  "records_delta_pct": -32.9,
+  "sources": 149167,
+  "sources_delta_pct": -14.1
  },
  "prev_compare": {
-  "prev_at": "2026-12-28 07:14 JST",
-  "now_at": "2026-12-28 15:23 JST",
-  "total_delta": -295,
+  "prev_at": "2026-12-28 15:23 JST",
+  "now_at": "2026-12-29 07:25 JST",
+  "total_delta": 678,
   "gains": [
    {
-    "cc": "BE",
-    "name": "ベルギー",
-    "delta": 12,
-    "now": 302,
-    "before": 290,
-    "pct": 4.1
+    "cc": "US",
+    "name": "アメリカ",
+    "delta": 80,
+    "now": 3127,
+    "before": 3047,
+    "pct": 2.6
    },
    {
-    "cc": "IQ",
-    "name": "イラク",
-    "delta": 12,
-    "now": 263,
-    "before": 251,
-    "pct": 4.8
+    "cc": "RU",
+    "name": "ロシア",
+    "delta": 55,
+    "now": 4595,
+    "before": 4540,
+    "pct": 1.2
    },
    {
-    "cc": "SG",
-    "name": "シンガポール",
-    "delta": 11,
-    "now": 653,
-    "before": 642,
-    "pct": 1.7
+    "cc": "IT",
+    "name": "イタリア",
+    "delta": 55,
+    "now": 357,
+    "before": 302,
+    "pct": 18.2
    },
    {
-    "cc": "DE",
-    "name": "ドイツ",
-    "delta": 6,
-    "now": 824,
-    "before": 818,
-    "pct": 0.7
+    "cc": "AR",
+    "name": "アルゼンチン",
+    "delta": 54,
+    "now": 821,
+    "before": 767,
+    "pct": 7.0
    },
    {
-    "cc": "HK",
-    "name": "香港",
-    "delta": 6,
-    "now": 595,
-    "before": 589,
-    "pct": 1.0
+    "cc": "BR",
+    "name": "ブラジル",
+    "delta": 53,
+    "now": 2067,
+    "before": 2014,
+    "pct": 2.6
    }
   ],
   "drops": [
    {
-    "cc": "CN",
-    "name": "中国",
-    "delta": -60,
-    "now": 10992,
-    "before": 11052,
-    "pct": -0.5
-   },
-   {
-    "cc": "UA",
-    "name": "ウクライナ",
+    "cc": "IN",
+    "name": "インド",
     "delta": -35,
-    "now": 3250,
-    "before": 3285,
-    "pct": -1.1
+    "now": 1847,
+    "before": 1882,
+    "pct": -1.9
    },
    {
-    "cc": "PK",
-    "name": "パキスタン",
-    "delta": -33,
-    "now": 4462,
-    "before": 4495,
-    "pct": -0.7
+    "cc": "NL",
+    "name": "オランダ",
+    "delta": -16,
+    "now": 767,
+    "before": 783,
+    "pct": -2.0
+   },
+   {
+    "cc": "BO",
+    "name": "ボリビア",
+    "delta": -12,
+    "now": 68,
+    "before": 80,
+    "pct": -15.0
    }
   ],
-  "new_countries": [],
-  "gone_countries": [],
-  "port_changes": [
+  "new_countries": [
    {
-    "port": 443,
-    "service": "HTTPS",
-    "kind": "rank_out",
-    "rank": 1
+    "cc": "MW",
+    "name": "MW",
+    "total": 2
    },
    {
-    "port": 2222,
-    "service": "SSH-alt",
-    "kind": "rank_out",
-    "rank": 2
+    "cc": "DM",
+    "name": "DM",
+    "total": 1
    },
    {
-    "port": 80,
-    "service": "HTTP",
-    "kind": "rank_out",
-    "rank": 3
-   },
-   {
-    "port": 22,
-    "service": "SSH",
-    "kind": "rank_out",
-    "rank": 4
-   },
-   {
-    "port": 23,
-    "service": "Telnet",
-    "kind": "rank_out",
-    "rank": 5
-   },
-   {
-    "port": 51413,
-    "service": "port 51413",
-    "kind": "rank_out",
-    "rank": 6
-   },
-   {
-    "port": 7680,
-    "service": "port 7680",
-    "kind": "rank_out",
-    "rank": 7
-   },
-   {
-    "port": 6881,
-    "service": "port 6881",
-    "kind": "rank_out",
-    "rank": 8
-   },
-   {
-    "port": 137,
-    "service": "port 137",
-    "kind": "rank_out",
-    "rank": 9
-   },
-   {
-    "port": 8080,
-    "service": "HTTP-alt",
-    "kind": "rank_out",
-    "rank": 10
+    "cc": "BB",
+    "name": "BB",
+    "total": 1
    }
-  ]
+  ],
+  "gone_countries": [
+   {
+    "cc": "MG",
+    "name": "マダガスカル",
+    "total": 1
+   },
+   {
+    "cc": "PG",
+    "name": "パプアニューギニア",
+    "total": 2
+   }
+  ],
+  "port_changes": []
  }
 }
