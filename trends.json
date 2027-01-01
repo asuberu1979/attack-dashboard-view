@@ -1,5 +1,5 @@
 {
- "snapshot_count": 69,
+ "snapshot_count": 70,
  "daily_series": [
   {
    "date": "2026-12-19",
@@ -51,116 +51,129 @@
   },
   {
    "date": "2026-12-27",
-   "records": 21074760,
+   "records": 21074823,
    "sources": 174032,
    "targets": 681
   },
   {
    "date": "2026-12-28",
-   "records": 21876701,
+   "records": 21876722,
    "sources": 183090,
    "targets": 821
   },
   {
    "date": "2026-12-29",
-   "records": 22182981,
+   "records": 22183064,
    "sources": 199943,
    "targets": 823
   },
   {
    "date": "2026-12-30",
-   "records": 21454065,
-   "sources": 197005,
-   "targets": 831
+   "records": 21522583,
+   "sources": 197112,
+   "targets": 832
   },
   {
    "date": "2026-12-31",
-   "records": 7768154,
-   "sources": 108044,
-   "targets": 453
+   "records": 16358419,
+   "sources": 168996,
+   "targets": 491
+  },
+  {
+   "date": "2027-01-01",
+   "records": 4567,
+   "sources": 1537,
+   "targets": 7
   }
  ],
  "last_full_day": {
-  "date": "2026-12-30",
-  "records": 21454065,
-  "records_delta_pct": -3.3,
-  "sources": 197005,
-  "sources_delta_pct": -1.5
+  "date": "2026-12-31",
+  "records": 16358419,
+  "records_delta_pct": -24.0,
+  "sources": 168996,
+  "sources_delta_pct": -14.3
  },
  "prev_compare": {
-  "prev_at": "2027-01-01 04:48 JST",
-  "now_at": "2027-01-01 15:49 JST",
-  "total_delta": 172,
+  "prev_at": "2027-01-01 15:49 JST",
+  "now_at": "2027-01-02 04:49 JST",
+  "total_delta": 491,
   "gains": [
-   {
-    "cc": "KR",
-    "name": "韓国",
-    "delta": 140,
-    "now": 1719,
-    "before": 1579,
-    "pct": 8.9
-   },
-   {
-    "cc": "IN",
-    "name": "インド",
-    "delta": 46,
-    "now": 1742,
-    "before": 1696,
-    "pct": 2.7
-   },
    {
     "cc": "UA",
     "name": "ウクライナ",
-    "delta": 32,
-    "now": 3338,
-    "before": 3306,
-    "pct": 1.0
+    "delta": 143,
+    "now": 3481,
+    "before": 3338,
+    "pct": 4.3
+   },
+   {
+    "cc": "CN",
+    "name": "中国",
+    "delta": 95,
+    "now": 10972,
+    "before": 10877,
+    "pct": 0.9
+   },
+   {
+    "cc": "PK",
+    "name": "パキスタン",
+    "delta": 56,
+    "now": 4434,
+    "before": 4378,
+    "pct": 1.3
    },
    {
     "cc": "US",
     "name": "アメリカ",
-    "delta": 23,
-    "now": 3273,
-    "before": 3250,
-    "pct": 0.7
+    "delta": 56,
+    "now": 3329,
+    "before": 3273,
+    "pct": 1.7
    },
    {
-    "cc": "BE",
-    "name": "ベルギー",
-    "delta": 15,
-    "now": 320,
-    "before": 305,
-    "pct": 4.9
+    "cc": "CA",
+    "name": "カナダ",
+    "delta": 51,
+    "now": 415,
+    "before": 364,
+    "pct": 14.0
    }
   ],
   "drops": [
    {
-    "cc": "CN",
-    "name": "中国",
-    "delta": -62,
-    "now": 10877,
-    "before": 10939,
-    "pct": -0.6
+    "cc": "RU",
+    "name": "ロシア",
+    "delta": -40,
+    "now": 5332,
+    "before": 5372,
+    "pct": -0.7
    },
    {
     "cc": "NL",
     "name": "オランダ",
-    "delta": -35,
-    "now": 714,
-    "before": 749,
-    "pct": -4.7
+    "delta": -31,
+    "now": 683,
+    "before": 714,
+    "pct": -4.3
    },
    {
-    "cc": "RU",
-    "name": "ロシア",
-    "delta": -30,
-    "now": 5372,
-    "before": 5402,
-    "pct": -0.6
+    "cc": "BE",
+    "name": "ベルギー",
+    "delta": -17,
+    "now": 303,
+    "before": 320,
+    "pct": -5.3
    }
   ],
   "new_countries": [],
   "gone_countries": [],
-  "port_changes": []
+  "port_changes": [
+   {
+    "port": 43,
+    "service": "port 43",
+    "kind": "new_rank_in",
+    "rank": 1
+   }
+  ]
  }
 }
